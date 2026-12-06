@@ -4,7 +4,7 @@ import dash
 import dash_mantine_components as dmc
 from dash import Input, Output, callback, ctx, dcc, no_update
 from achievements import format_achievement_count
-from battle import TournamentType
+from battle import TournamentType, doubles_player_game_key
 from download_data import _winrate
 from player_profile_stats import ArmyExpertise, seasonal_trophies, unique_trophy_players
 from store import (
@@ -34,9 +34,8 @@ online_place_by_id = {r.get("player_id"): r.get("place") for r in load_online_ra
 # The master ranking has no player ids, so it is matched by display name.
 master_place_by_name = {(r.get("displayName") or "").strip(): r.get("place") for r in load_master_ranking()}
 
-# Doubles are excluded from displayed results, consistently with player profiles.
 all_battles = load_battles()
-battles = [b for b in all_battles if b.get("format") != "DOUBLES" and b.get("result") and len(b["result"]) == 2]
+battles = [b for b in all_battles if b.get("result") and len(b["result"]) == 2]
 trophies_by_player = seasonal_trophies(battles, {2026: main_ranking, 2027: load_main_ranking_2027()})
 army_expertise = ArmyExpertise(all_battles, main_ranking, load_armies())
 tournament_results_by_player = load_tournament_results()
@@ -48,6 +47,7 @@ for battle in battles:
 
 
 master_record_by_player = {}
+_seen_master_doubles = set()
 for _battle in battles:
     if _battle.get("tournament_type") != "MASTER":
         continue
@@ -55,6 +55,11 @@ for _battle in battles:
         _pid = _battle.get(f"player_{_me + 1}_id")
         if not _pid:
             continue
+        _game_key = doubles_player_game_key(_battle, _pid)
+        if _game_key is not None:
+            if _game_key in _seen_master_doubles:
+                continue
+            _seen_master_doubles.add(_game_key)
         _record = master_record_by_player.setdefault(_pid, {"games": 0, "wins": 0, "draws": 0})
         _record["games"] += 1
         if _battle["result"][_me] > _battle["result"][_opp]:

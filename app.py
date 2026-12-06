@@ -125,12 +125,12 @@ nav = dmc.Box([
                 active="exact-with-search",
             ),
             dmc.NavLink(
-                label="Center Profiles",
+                label="Centers Profiles",
                 href="/stats/center_profiles",
                 active="exact-with-search",
             ),
             dmc.NavLink(
-                label="Centers Comparison",
+                label="Center Comparison",
                 href="/stats/centers_comparison",
                 active="exact-with-search",
             ),
@@ -159,7 +159,7 @@ nav = dmc.Box([
         ],
     ),
     dmc.NavLink(label="Masters", href="/masters", active="exact"),
-    dmc.NavLink(label="Centers", href="/centers", active="exact"),
+    dmc.NavLink(label="Locations", href="/locations", active="exact"),
     dmc.NavLink(label="Articles", href="/articles", active="partial"),
 ])
 

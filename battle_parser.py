@@ -205,12 +205,17 @@ def load_manual_battle_overrides(input_directory: str = INPUT_DIRECTORY) -> dict
         raise ValueError(f"{path} must contain a 'tournaments' object")
 
     for tournament_id, override in tournaments.items():
-        if not isinstance(override, dict) or not isinstance(override.get("battles"), list):
+        if not isinstance(override, dict) or (
+            not isinstance(override.get("battles"), list)
+            and not isinstance(override.get("doubles_armies"), list)
+        ):
             raise ValueError(
-                f"Manual overrides for tournament {tournament_id} must have a 'battles' list"
+                f"Manual overrides for tournament {tournament_id} must have a 'battles' or 'doubles_armies' list"
             )
+        if "battles" in override and "doubles_armies" in override:
+            raise ValueError(f"Tournament {tournament_id} cannot mix individual and doubles overrides")
         table_ids = set()
-        for battle in override["battles"]:
+        for battle in override.get("battles", []):
             if not isinstance(battle, dict) or not isinstance(battle.get("table_id"), str):
                 raise ValueError(
                     f"Each manual battle for tournament {tournament_id} needs a string table_id"
@@ -236,6 +241,11 @@ def load_manual_battle_overrides(input_directory: str = INPUT_DIRECTORY) -> dict
                     f"Manual result for tournament {tournament_id}, table {table_id} "
                     "must be a pair of integers"
                 )
+        for correction in override.get("doubles_armies", []):
+            if not isinstance(correction, dict) or set(correction) != {
+                "table_id", "team_id", "army_id", "army_name"
+            } or not all(correction.values()) or type(correction["army_id"]) is not int:
+                raise ValueError(f"Invalid doubles army override for tournament {tournament_id}")
 
     return tournaments
 
@@ -414,10 +424,23 @@ def _team_army(submissions: dict, user_ids: list[str]) -> tuple[int, str] | None
     return armies.pop() if len(armies) == 1 else None
 
 
-def parse_doubles_battles(rows: list[dict], submissions: dict, user_teams: dict, tournament_dir: str, input_directory: str) -> list[Battle]:
+def parse_doubles_battles(rows: list[dict], submissions: dict, user_teams: dict, tournament_dir: str,
+                          input_directory: str, army_overrides: list[dict] | None = None) -> list[Battle]:
     """Every player of one team gets a battle against every player of the opposing team."""
     battles = []
-    for (_, teams), group_rows in _team_groups(rows, user_teams).items():
+    groups = _team_groups(rows, user_teams)
+    corrections = {}
+    for override in army_overrides or []:
+        matches = [(key, group) for key, group in groups.items()
+                   if any(row.get("Table ID") == override["table_id"] for row in group)]
+        if len(matches) != 1 or override["team_id"] not in matches[0][0][1]:
+            raise ValueError(f"Invalid doubles override table or team: {override['table_id']}")
+        key = (matches[0][0], override["team_id"])
+        if key in corrections:
+            raise ValueError(f"Duplicate doubles army override: {override['table_id']}")
+        corrections[key] = (override["army_id"], override["army_name"])
+    for group_key, group_rows in groups.items():
+        _, teams = group_key
         first_team, second_team = sorted(teams)
         scores = {_oriented_scores(r, user_teams, first_team) for r in group_rows}
         if len(scores) != 1:
@@ -436,7 +459,10 @@ def parse_doubles_battles(rows: list[dict], submissions: dict, user_teams: dict,
             for team in (first_team, second_team)
         }
 
-        team_armies = {team: _team_army(submissions, team_players[team]) for team in team_players}
+        team_armies = {
+            team: corrections.get((group_key, team)) or _team_army(submissions, team_players[team])
+            for team in team_players
+        }
         if any(army is None for army in team_armies.values()):
             continue
 
@@ -464,6 +490,9 @@ def parse_doubles_battles(rows: list[dict], submissions: dict, user_teams: dict,
                     tournament_type=parse_tournament_type(submissions.get("tournament_type")),
                     format=DOUBLES,
                     season=submissions["season"],
+                    round_id=first_row.get("Round ID"),
+                    team_1_id=first_team,
+                    team_2_id=second_team,
                 ))
     return battles
 
@@ -499,10 +528,11 @@ def parse_battles(
     if parse_tournament_type(submissions.get("tournament_type")) is None:
         return []
 
-    if tournament_id in manual_overrides:
+    override = manual_overrides.get(tournament_id, {})
+    if "battles" in override:
         return _parse_manual_battles(
             tournament_id,
-            manual_overrides[tournament_id],
+            override,
             rows,
             submissions,
             tournament_dir,
@@ -517,7 +547,10 @@ def parse_battles(
     if kind == TEAM_AGGREGATE:
         return []
     if kind == DOUBLES:
-        return parse_doubles_battles(rows, submissions, user_teams, tournament_dir, input_directory)
+        return parse_doubles_battles(rows, submissions, user_teams, tournament_dir, input_directory,
+                                     override.get("doubles_armies"))
+    if "doubles_armies" in override:
+        raise ValueError(f"Doubles army overrides require a doubles tournament: {tournament_id}")
 
     with open(csv_path, "r", encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
@@ -606,17 +639,23 @@ def import_battles(input_directory: str = INPUT_DIRECTORY, db_file: str = DB_FIL
                 tournament_rows = _read_finished_rows(csv_file)
                 tournament_id = tournament_rows[0].get("Tournament ID") if tournament_rows else None
                 if tournament_id in manual_overrides:
-                    kind = "MANUAL_INDIVIDUAL"
                     used_manual_overrides.add(tournament_id)
+                if "battles" in manual_overrides.get(tournament_id, {}):
+                    kind = "MANUAL_INDIVIDUAL"
                 battles = parse_battles(
                     csv_file, json_file, tournament_dir, input_directory, manual_overrides
                 )
                 print(f"Parsed {len(battles)} battles from {tournament_dir} [{kind}].")
                 raw_type = load_submissions(json_file).get("tournament_type") or ""
-                if input_id and (input_id in manual_overrides or raw_type.upper() == "DMP"):
+                if input_id and ("battles" in manual_overrides.get(input_id, {}) or raw_type.upper() == "DMP"):
                     db.battles = [
                         battle for battle in db.battles
                         if battle.tournament_id != input_id
+                    ]
+                elif input_id and kind == DOUBLES:
+                    db.battles = [
+                        battle for battle in db.battles
+                        if battle.tournament_id != input_id or battle.format != DOUBLES
                     ]
                 db.battles.extend(battles)
             else:

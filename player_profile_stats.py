@@ -29,8 +29,6 @@ def seasonal_trophies(battles, rankings_by_season):
     }
     trophies = {}
     for battle in battles:
-        if battle.get("format") == "DOUBLES":
-            continue
         result = battle.get("result")
         if not result or len(result) != 2 or result[0] == result[1]:
             continue

@@ -1,6 +1,8 @@
 import csv
 import json
 
+import pytest
+
 from battle import TournamentType
 from battle_parser import TEAM, TEAM_AGGREGATE, classify_tournament, get_tournament_kind, import_battles, parse_battles
 from pages.stats_filters import battle_matches_filters
@@ -88,6 +90,35 @@ def test_manual_tournament_battles_override_aggregate_classification(tmp_path):
     assert battles[0].result == (7, 3)
     assert battles[0].army_1_name == "Corrected Army 1"
     assert battles[0].army_2_name == "Corrected Army 2"
+
+
+def test_doubles_army_override_preserves_other_matches_and_regenerates(tmp_path):
+    event = tmp_path / "event"
+    event.mkdir()
+    csv_path, submissions_path, _, rows = _write_tournament_files(event, {})
+    submissions = json.loads(submissions_path.read_text(encoding="utf-8"))
+    submissions["points"] = "2x500"
+    for person in submissions["people"]:
+        if person["teamId"] == "team-b":
+            person["army"] = {"id": 3, "name": "Army B"}
+    submissions_path.write_text(json.dumps(submissions), encoding="utf-8")
+    config = {"tournaments": {"tournament-1": {"doubles_armies": [{
+        "table_id": "table-1", "team_id": "team-a", "army_id": 1, "army_name": "Army A1",
+    }]}}}
+    assert parse_battles(str(csv_path), str(submissions_path), "event", str(tmp_path), {}) == []
+    (tmp_path / "manual_battle_overrides.json").write_text(json.dumps(config), encoding="utf-8")
+    db_path = tmp_path / "battles.json"
+    import_battles(str(tmp_path), str(db_path))
+    import_battles(str(tmp_path), str(db_path))
+    battles = json.loads(db_path.read_text(encoding="utf-8"))
+    assert len(battles) == 4
+    assert all(b["format"] == "DOUBLES" and b["round_id"] == "round-1" for b in battles)
+    assert {b["player_1_id"] for b in battles} == {"a1", "a2"}
+    assert {b["player_2_id"] for b in battles} == {"b1", "b2"}
+    assert all(b["army_1_name"] == "Army A1" and b["army_2_name"] == "Army B" for b in battles)
+    config["tournaments"]["tournament-1"]["doubles_armies"][0]["team_id"] = "missing"
+    with pytest.raises(ValueError, match="Invalid doubles override"):
+        parse_battles(str(csv_path), str(submissions_path), "event", str(tmp_path), config["tournaments"])
 
 
 def test_reimport_replaces_corrected_and_removed_battles(tmp_path):

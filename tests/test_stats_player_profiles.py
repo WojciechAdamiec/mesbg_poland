@@ -182,9 +182,10 @@ class PlayerProfileTests(unittest.TestCase):
             battle("only-2026", 2026, result=(0, 5)), battle("only-2026", 2026, format="DOUBLES"),
         ]
         trophies = seasonal_trophies(battles, rankings)["winner"]
-        self.assertEqual([(t["player_id"], t["times_defeated"]) for t in trophies[2026]], [("shared", 2)])
+        self.assertEqual([(t["player_id"], t["times_defeated"]) for t in trophies[2026]],
+                         [("shared", 2), ("only-2026", 1)])
         self.assertEqual([t["player_id"] for t in trophies[2027]], ["shared", "only-2027"])
-        self.assertEqual(unique_trophy_players(trophies), {"shared", "only-2027"})
+        self.assertEqual(unique_trophy_players(trophies), {"shared", "only-2026", "only-2027"})
         self.assertEqual(unique_trophy_players(trophies, 10), {"shared"})
 
     @patch("dash.get_asset_url", side_effect=lambda path: "/assets/" + path)
@@ -499,7 +500,9 @@ class PlayerProfileTests(unittest.TestCase):
         self.assertEqual(cards[0].children.children[4].style["fontSize"], "1.5rem")
         self.assertIn("locked", cards[0].to_plotly_json()["props"]["aria-label"])
         self.assertIn("partially unlocked", cards[1].to_plotly_json()["props"]["aria-label"])
-        self.assertTrue(all("achievement.png" in card.children.children[0].style["maskImage"] for card in cards))
+        for achievement, card in zip(achievements.ACHIEVEMENTS, cards):
+            self.assertIn(f"/assets/icons/{achievement.icon}", card.children.children[0].style["maskImage"])
+            self.assertEqual(card.children.children[0].style["width"], "64px")
         self.assertEqual(cards[1].children.children[2].children, "Win 3 Challenger tournaments.")
         self.assertEqual(cards[1].children.children[2].style["minHeight"], "3.75rem")
         self.assertTrue(all(card.style["minHeight"] == "257px" for card in cards))
@@ -513,7 +516,8 @@ class PlayerProfileTests(unittest.TestCase):
         bar, label = card.children.children[-1].children
         self.assertEqual(bar.value, 80)
         self.assertEqual(label.children, "4 / 5")
-        self.assertEqual(label.style["fontSize"], card.children.children[3].style["fontSize"])
+        self.assertEqual(label.style["position"], "absolute")
+        self.assertEqual(bar.size, "24px")
         self.assertEqual(card.children.children[-1].style["marginTop"], "auto")
         self.assertIn("4 / 5", bar.attributes["aria-label"])
         unlocked = _achievements_section([achievement_name], progress_by_name={
@@ -594,6 +598,24 @@ class PlayerProfileTests(unittest.TestCase):
             "War Veteran": "war_veteran.png",
             "Hold my Beer": "beer.png",
             "Staff Meeting": "broom.png",
+            "Cold Reception": "cold_reception.png",
+            "Shoes Required": "shoes_required.png",
+            "There is no Light": "there_is_no_light.png",
+            "Eye Sore": "eye_sore.png",
+            "Drunken Sailor": "drunken_sailor.png",
+            "Adults Only": "adults_only.png",
+            "Dragon Slayer": "dragon_slayer.png",
+            "Capital Punishment": "capital_punishment.png",
+            "Age of Coal is Over": "age_of_coal_is_over.png",
+            "Orku Slayer": "orku_slayer.png",
+            "If you can't beat Them, join Them": "join_them.png",
+            "Vox populi, vox Dei": "vox_populi.png",
+            "Center's Frontman": "frontman.png",
+            "Strider": "strider.png",
+            "Beat the Unbeatable": "beat_unbeatable.png",
+            "Master Tactician": "master_tactician.png",
+            "Ah, Yes. The Negotiator": "negotiator.png",
+            "One-Man Army": "one_man_army.png",
         }
         selected = tuple(a for a in achievements.ACHIEVEMENTS if a.name in icons)
         self.assertEqual({a.name for a in selected}, set(icons))
@@ -657,7 +679,7 @@ class PlayerProfileTests(unittest.TestCase):
         description = card.children.children[2].children
         self.assertEqual(description.children[0], "Be or beat one of the ")
         self.assertEqual(description.children[1].children.children, "Representatives")
-        self.assertIn("Representatives: Kajoj\nKarolczi\nKrell", card.to_plotly_json()["props"]["aria-label"])
+        self.assertIn("Representatives: Babull\nEmsikej\nGadii", card.to_plotly_json()["props"]["aria-label"])
 
     @patch("dash.get_asset_url", side_effect=lambda path: "/assets/" + path)
     def test_coordinators_achievement_text_renders_tag_tooltip(self, _asset_url):
@@ -666,7 +688,8 @@ class PlayerProfileTests(unittest.TestCase):
         description = card.children.children[2].children
         self.assertEqual(description.children[0], "Be or beat one of the ")
         self.assertEqual(description.children[1].children.children, "Coordinators")
-        self.assertIn("Coordinators: Bakson\nFishPriest\nGadii\nKacik\nShogun\n", card.to_plotly_json()["props"]["aria-label"])
+        self.assertIn("Coordinators: Babull\nKacik\nKarolczi\nLeni\nMaszrumisko\nShogun\nŻaba Boży",
+                      card.to_plotly_json()["props"]["aria-label"])
 
     def test_individual_and_team_achievements_are_independent(self):
         individual = next(a for a in achievements.ACHIEVEMENTS if a.name == "One-Man Army")

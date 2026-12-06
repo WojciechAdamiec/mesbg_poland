@@ -7,8 +7,11 @@ import unittest
 from pathlib import Path
 from unittest.mock import Mock, patch
 
+import download_data
+from army_players import compute_best_players
 from download_data import (
     build_player_cities,
+    build_player_profiles,
     build_tournament_records,
     download_master_tournaments_data,
     download_tournament_battles_data,
@@ -16,9 +19,87 @@ from download_data import (
     get_polish_events,
     build_2027_rankings,
     load_cached_tournament,
+    load_closed_season_ranking,
     parse_user_tournament_data,
     transform_master_ranking_data,
 )
+from player_profile_stats import seasonal_trophies
+
+
+class ClosedSeasonRankingTests(unittest.TestCase):
+    def test_only_valid_post_season_snapshots_are_reused(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "ranking.json"
+            ranking = [{"player_id": "player", "place": 1, "score": 42}]
+            closed = datetime.datetime(2026, 12, 1, tzinfo=datetime.timezone.utc)
+            path.write_text(json.dumps(ranking), encoding="utf-8")
+            with patch.object(download_data, "DATA_DIRECTORY", directory):
+                self.assertEqual(load_closed_season_ranking(path.name, closed), ranking)
+                self.assertIsNone(load_closed_season_ranking(
+                    path.name, datetime.datetime(2026, 11, 23, tzinfo=datetime.timezone.utc),
+                ))
+                path.write_text("{}", encoding="utf-8")
+                self.assertIsNone(load_closed_season_ranking(path.name, closed))
+
+    def test_refresh_reuses_all_three_closed_rankings(self):
+        ranking = [{"player_id": "player", "place": 1, "score": 42}]
+        with tempfile.TemporaryDirectory() as directory:
+            for name in ("main_ranking.json", "online_ranking.json", "master_ranking.json"):
+                (Path(directory) / name).write_text(json.dumps(ranking), encoding="utf-8")
+            (Path(directory) / "battles.json").write_text("[]", encoding="utf-8")
+            with (patch.object(download_data, "DATA_DIRECTORY", directory),
+                  patch.object(download_data, "load_metadata", return_value={"time": "2026-12-01T00:00:00+00:00"}),
+                  patch.object(download_data, "save_metadata"),
+                  patch.object(download_data, "get_main_ranking_data") as main,
+                  patch.object(download_data, "get_online_ranking_data") as online,
+                  patch.object(download_data, "get_master_ranking_data") as master,
+                  patch.object(download_data, "get_finished_events", return_value=[]),
+                  patch.object(download_data, "get_polish_events", return_value=[]),
+                  patch.object(download_data, "download_tournament_battles_data", return_value={}),
+                  patch.object(download_data, "build_2027_rankings",
+                               return_value={"main": [], "master": [], "online": []}),
+                  patch.object(download_data, "download_master_tournaments_data", return_value=[]),
+                  patch.object(download_data, "parse_and_store_battles"),
+                  patch.object(download_data, "extract_armies_data", return_value=[]),
+                  patch.object(download_data, "build_player_profiles", return_value=[]),
+                  patch("store.load_tournament_results", return_value={}),
+                  patch("achievements.calculate_achievements", return_value=[])):
+                download_data.download_data(force=True)
+            main.assert_not_called()
+            online.assert_not_called()
+            master.assert_not_called()
+
+
+class DoublesProfileTests(unittest.TestCase):
+    def test_doubles_count_once_per_player_per_round_and_keep_both_opponents(self):
+        battles = [
+            {"format": "DOUBLES", "tournament_id": "event", "round_id": round_id,
+             "player_1_id": player, "player_1_name": player,
+             "player_2_id": opponent, "player_2_name": opponent,
+             "army_1_id": 1, "army_1_name": "A", "army_2_id": 2, "army_2_name": "B",
+             "result": [6, 0]}
+            for round_id in ("round-1", "round-2")
+            for player in ("a1", "a2") for opponent in ("b1", "b2")
+        ]
+        profiles = {p["player_id"]: p for p in build_player_profiles(
+            battles, [], [], ([{"player_id": "new", "displayName": "New"}],),
+        )}
+        self.assertEqual(profiles["a1"]["games_played"], 2)
+        self.assertEqual(profiles["a2"]["wins"], 2)
+        self.assertEqual(profiles["b1"]["losses"], 2)
+        self.assertEqual(profiles["a1"]["army_lists"][0]["games"], 2)
+        self.assertEqual({p["player_id"]: p["games"] for p in profiles["a1"]["opponents"]},
+                         {"b1": 2, "b2": 2})
+        self.assertEqual(profiles["new"]["games_played"], 0)
+        army_stats = {p["player_id"]: p for p in compute_best_players(battles, 1, [])}
+        self.assertEqual(army_stats["a1"]["games"], 2)
+        trophies = seasonal_trophies(battles, {2026: [
+            {"player_id": "b1", "place": 10}, {"player_id": "b2", "place": 20},
+        ]})
+        self.assertEqual(
+            {t["player_id"]: t["times_defeated"] for t in trophies["a1"][2026]},
+            {"b1": 2, "b2": 2},
+        )
 
 
 class TournamentCacheTests(unittest.TestCase):

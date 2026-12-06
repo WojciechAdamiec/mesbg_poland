@@ -118,11 +118,12 @@ def _city_achievement(name, text, *cities, icon="achievement.png"):
     )
 
 
-def _place_tag_achievement(name, text, tag_id):
+def _place_tag_achievement(name, text, tag_id, *, icon="achievement.png"):
     place_ids = set(get_tag("places", tag_id).items)
     return _threshold_achievement(
         name, text, 5,
         lambda player: _defeated_players_in_places(player, player["_player_cities"], place_ids),
+        icon,
     )
 
 
@@ -161,14 +162,18 @@ def _army_tag_achievement(tag, wins_with):
             "Beard Trimmer": "trimmer.png",
             "Hold my Beer": "beer.png",
             "Staff Meeting": "broom.png",
+            "Cold Reception": "cold_reception.png",
+            "Shoes Required": "shoes_required.png",
+            "There is no Light": "there_is_no_light.png",
+            "Eye Sore": "eye_sore.png",
         }.get(name, "achievement.png"),
     )
 
 
-def _player_tag_achievement(name, text, tag_id):
+def _player_tag_achievement(name, text, tag_id, *, icon="achievement.png"):
     player_ids = set(get_tag("players", tag_id).items)
     return Achievement(
-        name, text, "achievement.png",
+        name, text, icon,
         lambda player, results: player.get("player_id") in player_ids or any(
             opponent.get("player_id") in player_ids and opponent.get("wins", 0) > 0
             for opponent in player.get("opponents", [])
@@ -273,7 +278,7 @@ BASE_ACHIEVEMENTS = (
             icon=icon,
         )
         for name, label, kind, icon in (
-            ("One-Man Army", "individual", INDIVIDUAL, "achievement.png"),
+            ("One-Man Army", "individual", INDIVIDUAL, "one_man_army.png"),
             ("Power of Friendship", "pair or team", TEAM, "friendship.png"),
         )
     ),
@@ -294,36 +299,36 @@ BASE_ACHIEVEMENTS = (
     ),
     _milestone_achievement("Ah, Yes. The Negotiator", (5, 10, 15),
                            lambda target: f"Draw at least {target} games.",
-                           lambda player: player["draws"]),
+                           lambda player: player["draws"], icon="negotiator.png"),
     _threshold_achievement("Jack of All Trades", "Earn at least 10 army specialties.", 10,
                            lambda player: player.get("_army_specialty_count", 0), icon="jack.png"),
     _threshold_achievement("Master Tactician", "Be the best player of an army list.", 1,
-                           lambda player: player.get("_number_one_specialty_count", 0)),
+                           lambda player: player.get("_number_one_specialty_count", 0), icon="master_tactician.png"),
     _milestone_achievement("Shapeshifter", (10, 20, 30),
                            lambda target: f"Play battles with at least {target} different armies.",
                            lambda player: player.get("_different_armies_played", 0), icon="shapeshifter.png"),
     _threshold_achievement("Headhunter", "Collect at least 10 top player trophies.", 10,
                            lambda player: player.get("_player_trophy_count", 0), icon="sniper.png"),
     _threshold_achievement("Beat the Unbeatable", "Defeat at least 3 players ranked in the top 10.", 3,
-                           lambda player: player.get("_top_ten_trophy_count", 0)),
-    Achievement("Orku Slayer", "Defeat OrkuOrku or be OrkuOrku.", "achievement.png",
+                           lambda player: player.get("_top_ten_trophy_count", 0), icon="beat_unbeatable.png"),
+    Achievement("Orku Slayer", "Defeat OrkuOrku or be OrkuOrku.", "orku_slayer.png",
                 lambda player, results: _is_orku_slayer(player)),
     Achievement("Discorded", "Link a Discord account to your ChampionsHub account.", "discord.png",
                 lambda player, results: player.get("discord_linked", False)),
     _milestone_achievement("Strider", (5, 10, 15),
                            lambda target: f"Play tournaments in at least {target} different locations.",
-                           lambda player: player["locations_count"]),
-    Achievement("Center's Frontman", "Be the best player in your center at the end of a season.", "achievement.png",
+                           lambda player: player["locations_count"], icon="strider.png"),
+    Achievement("Center's Frontman", "Be the best player in your center at the end of a season.", "frontman.png",
                 lambda player, results: player.get("_is_best_player_in_center", False)),
     _player_tag_achievement(
         "Vox populi, vox Dei",
         "Be or beat one of the [[tag:players:representatives]].",
-        "representatives",
+        "representatives", icon="vox_populi.png",
     ),
     _player_tag_achievement(
         "If you can't beat Them, join Them",
         "Be or beat one of the [[tag:players:coordinators]].",
-        "coordinators",
+        "coordinators", icon="join_them.png",
     ),
     _city_achievement("Potato Peeler", "Defeat at least 5 different players from Poznań.", "Poznań",
                       icon="potato.png"),
@@ -332,27 +337,30 @@ BASE_ACHIEVEMENTS = (
     _place_tag_achievement(
         "Age of Coal is Over",
         "Defeat at least 5 different players from [[tag:places:silesia]].",
-        "silesia",
+        "silesia", icon="age_of_coal_is_over.png",
     ),
-    _city_achievement("Capital Punishment", "Defeat at least 5 different players from Warszawa.", "Warszawa"),
+    _city_achievement("Capital Punishment", "Defeat at least 5 different players from Warszawa.", "Warszawa",
+                      icon="capital_punishment.png"),
     _place_tag_achievement(
         "Can Opener",
         "Defeat at least 5 different players from [[tag:places:galicia]].",
         "galicia",
     ),
-    _city_achievement("Dragon Slayer", "Defeat at least 5 different players from Kraków.", "Kraków"),
+    _city_achievement("Dragon Slayer", "Defeat at least 5 different players from Kraków.", "Kraków",
+                      icon="dragon_slayer.png"),
     _city_achievement("Go back to Bałuty", "Defeat at least 5 different players from Łódź.", "Łódź"),
     _place_tag_achievement(
         "Drunken Sailor",
         "Defeat at least 5 different players from [[tag:places:tricity]].",
-        "tricity",
+        "tricity", icon="drunken_sailor.png",
     ),
     _city_achievement(
         "The Gingerbread Must Flow",
         "Defeat at least 5 different players from either Bydgoszcz or Toruń.",
         "Bydgoszcz", "Toruń", icon="cookie.png",
     ),
-    _city_achievement("Adults Only", "Defeat at least 5 different players from Bielsko-Biała.", "Bielsko-Biała"),
+    _city_achievement("Adults Only", "Defeat at least 5 different players from Bielsko-Biała.", "Bielsko-Biała",
+                      icon="adults_only.png"),
     _city_achievement("Mayonnaise Enjoyer", "Defeat at least 5 different players from Kielce.", "Kielce"),
     *(_army_tag_achievement(tag, wins_with)
       for tag in load_tags("army_lists") for wins_with in (True, False)),

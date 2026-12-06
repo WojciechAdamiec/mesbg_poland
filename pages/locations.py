@@ -7,9 +7,11 @@ import math
 from functools import lru_cache
 from dash_iconify import DashIconify
 from dash import Input, Output, State, dcc, no_update, Patch
+from store import load_tournaments
+from location_stats import LOCATION_EVENT_COUNTS, build_location_player_counts
 
 
-dash.register_page(__name__, path='/centers')
+dash.register_page(__name__, path="/locations", name="Locations")
 
 
 with open('data/powiaty-min.geojson', 'r', encoding='utf-8') as f:
@@ -28,22 +30,18 @@ df = pd.DataFrame(
 )
 
 
-def get_size(raw_size):
-    return int(math.sqrt(float(raw_size)) * 3)
+def get_size(events, players):
+    return 12 + 6.75 * math.sqrt(events + players)
 
 
-def get_center_size_category(name):
-    details = centers_details.get(name, {})
-    size_val = details.get("size")
-    if size_val in ["Large", "Medium", "Small"]:
-        return size_val
-    raw_size = centers_data.get(name, 0)
-    if raw_size >= 500:
-        return "Large"
-    elif raw_size >= 100:
-        return "Medium"
-    else:
-        return "Small"
+LOCATION_SIZE_CATEGORIES = {
+    **dict.fromkeys(
+        ("Kraków", "Warszawa", "Bielsko-Biała", "Katowice", "Wrocław", "Poznań", "Trójmiasto", "Bydgoszcz"),
+        "Large",
+    ),
+    **dict.fromkeys(("Rzeszów", "ONLINE", "Kielce", "Łódź"), "Medium"),
+    **dict.fromkeys(("Rybnik", "Szczecin", "Lublin", "Białystok"), "Small"),
+}
 
 
 SIZE_COLORS = {
@@ -54,10 +52,10 @@ SIZE_COLORS = {
 SELECTED_CENTER_COLOR = "#ffd43b"  # Bright Gold / Yellow highlight
 SELECTED_LINE_COLOR = "#ffffff"
 
-# Global tooltip texts for all center cards
-TOOLTIP_PLAYERS = "Number of unique players who played here in last 12 months."
-TOOLTIP_EVENTS = "Number of events held here in last 12 months."
-TOOLTIP_SIZE = "Community size tier of this center."
+# Global tooltip texts for all location cards
+TOOLTIP_PLAYERS = "Number of unique players who played local or online tournaments here in the 2026 season."
+TOOLTIP_EVENTS = "Number of events in this location in 2026 season."
+TOOLTIP_SIZE = "Community size tier of this location."
 TOOLTIP_CLUB_MEMBERS = "Total registered club members."
 CITY_COORDS = {
     "Kraków": (50.0614, 19.9366),
@@ -84,12 +82,10 @@ CITY_COORDS = {
     "Nowy Sącz": (49.6216, 20.6977),
 }
 
-with open('data/centers.json', 'r', encoding='utf-8') as f:
-    centers_data = json.load(f)
-
 with open('data/centers_details.json', 'r', encoding='utf-8') as f:
     centers_details = json.load(f)
 
+LOCATION_PLAYER_COUNTS = build_location_player_counts(load_tournaments())
 
 centers = pd.DataFrame(
     [
@@ -97,16 +93,15 @@ centers = pd.DataFrame(
             "name": name,
             "lat": CITY_COORDS.get(name, (49.0, 14.5))[0],
             "lon": CITY_COORDS.get(name, (49.0, 14.5))[1],
-            "size": size,
+            "size": get_size(event_count, LOCATION_PLAYER_COUNTS[name]),
+            "events": event_count,
+            "players": LOCATION_PLAYER_COUNTS[name],
             "desc": "",
             "url": "",
         }
-        for name, size in centers_data.items()
+        for name, event_count in LOCATION_EVENT_COUNTS.items()
     ]
 )
-
-centers["size"] = centers["size"].apply(get_size)
-
 
 def create_map_figure(selected_center=None):
     fig = px.choropleth(
@@ -137,9 +132,13 @@ def create_map_figure(selected_center=None):
             "line": {"color": style["line_colors"], "width": style["line_widths"]},
             "symbol": "circle",
         },
-        customdata=centers["name"],
-        hovertemplate="<b>%{customdata}</b><extra></extra>",
-        name="Centers",
+        customdata=centers[["name", "events", "players"]].values,
+        hovertemplate=(
+            "<b>%{customdata[0]}</b><br>"
+            "%{customdata[1]} events<br>"
+            "%{customdata[2]} unique players<extra></extra>"
+        ),
+        name="Locations",
     )
 
     fig.update_coloraxes(showscale=False)
@@ -163,7 +162,7 @@ def get_marker_style(selected_center=None):
     """Marker-only style for a selection, used to patch the map without resending the geojson."""
     return {
         "colors": [
-            SELECTED_CENTER_COLOR if name == selected_center else SIZE_COLORS.get(get_center_size_category(name), "#1971c2")
+            SELECTED_CENTER_COLOR if name == selected_center else SIZE_COLORS[LOCATION_SIZE_CATEGORIES[name]]
             for name in centers["name"]
         ],
         "line_colors": [
@@ -192,21 +191,21 @@ def create_welcome_card():
                         color="var(--neon-cyan)",
                     ),
                     dmc.Text(
-                        "MESBG Poland Centers",
+                        "MESBG Poland Locations",
                         fw=800,
                         fz="32px",
                         c="var(--mantine-color-white)",
                         ta="center",
                     ),
                     dmc.Text(
-                        "Select any town marker on the map to explore its local MESBG community, social groups, clubs, gaming venues, and tutors.",
+                        "Select any location marker on the map to explore its local MESBG community, social groups, clubs, gaming venues, and tutors.",
                         fz="md",
                         c="var(--mantine-color-gray-4)",
                         ta="center",
                         lh="md",
                     ),
                     dmc.Badge(
-                        "Click a town on the map",
+                        "Click a location on the map",
                         size="xl",
                         variant="light",
                         color="blue",
@@ -237,8 +236,6 @@ def create_center_card(town_name):
         return create_welcome_card()
 
     details = centers_details.get(town_name, {})
-    raw_size = centers_data.get(town_name, 0)
-
     card_sections = []
 
     # 1. Header Image
@@ -253,21 +250,12 @@ def create_center_card(town_name):
             )
         )
 
-    players = details.get("players", "X")
-    events = details.get("events", "Y")
-
-    size_val = details.get("size")
-    if not size_val:
-        if raw_size >= 500:
-            size_val = "Large"
-        elif raw_size >= 100:
-            size_val = "Medium"
-        else:
-            size_val = "Small"
+    players = LOCATION_PLAYER_COUNTS[town_name]
+    events = LOCATION_EVENT_COUNTS[town_name]
 
     players_label = f"{players} players" if not str(players).lower().endswith("players") else str(players)
     events_label = f"{events} events" if not str(events).lower().endswith("events") else str(events)
-    size_label = size_val if "Center" in str(size_val) else f"{size_val} Center"
+    size_label = f"{LOCATION_SIZE_CATEGORIES[town_name]} Community"
 
     badge_elements = [
         dmc.Tooltip(
@@ -604,7 +592,7 @@ def create_center_card(town_name):
 
 
 # Precompute marker styles while building each selected center card on demand.
-ALL_CENTER_NAMES = set(centers_data) | set(centers_details) | set(centers["name"])
+ALL_CENTER_NAMES = set(centers["name"])
 ALL_MARKER_STYLES = {name: get_marker_style(name) for name in ALL_CENTER_NAMES}
 ALL_MARKER_STYLES[None] = get_marker_style(None)
 INITIAL_MAP_FIGURE = create_map_figure(None)
@@ -612,14 +600,14 @@ WELCOME_CARD = create_welcome_card()
 
 
 layout = dmc.Box([
-    dcc.Location(id="centers-redirect", refresh=True),
-    dcc.Store(id="selected-center-store", data=None),
-    dmc.Text("MESBG Centers Map", style={"fontSize": "40px", "marginBottom": "20px"}),
+    dcc.Location(id="locations-redirect", refresh=True),
+    dcc.Store(id="locations-selected-center-store", data=None),
+    dmc.Text("MESBG Locations Map", style={"fontSize": "40px", "marginBottom": "20px"}),
     dmc.Grid(
         children=[
             dmc.GridCol(
                 dcc.Graph(
-                    id="centers-map",
+                    id="locations-map",
                     figure=INITIAL_MAP_FIGURE,
                     style={"height": "80vh", "width": "100%"},
                     responsive=True,
@@ -628,7 +616,7 @@ layout = dmc.Box([
             ),
             dmc.GridCol(
                 dmc.Box(
-                    id="center-card-container",
+                    id="locations-center-card-container",
                     children=WELCOME_CARD,
                     style={"width": "100%", "minWidth": 0},
                 ),
@@ -642,11 +630,11 @@ layout = dmc.Box([
 
 
 @dash.callback(
-    Output("centers-map", "figure"),
-    Output("center-card-container", "children"),
-    Output("selected-center-store", "data"),
-    Input("centers-map", "clickData"),
-    State("selected-center-store", "data"),
+    Output("locations-map", "figure"),
+    Output("locations-center-card-container", "children"),
+    Output("locations-selected-center-store", "data"),
+    Input("locations-map", "clickData"),
+    State("locations-selected-center-store", "data"),
 )
 def update_center(click_data, current_selection):
     selected = current_selection
@@ -658,10 +646,10 @@ def update_center(click_data, current_selection):
             candidate = custom[0]
         elif isinstance(custom, str):
             candidate = custom
-        elif point.get("hovertext") in centers_data:
+        elif point.get("hovertext") in LOCATION_EVENT_COUNTS:
             candidate = point.get("hovertext")
 
-        if candidate and (candidate in centers_data or candidate in CITY_COORDS or candidate in centers_details):
+        if candidate in LOCATION_EVENT_COUNTS:
             selected = candidate
 
     style = ALL_MARKER_STYLES.get(selected, ALL_MARKER_STYLES[None])

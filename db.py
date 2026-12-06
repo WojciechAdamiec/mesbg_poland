@@ -23,6 +23,7 @@ class BattleDB:
                 battle.player_1_id,
                 battle.player_2_id,
                 battle.tournament_id,
+                battle.round_id,
             )
             if key not in unique_battles:
                 unique_battles[key] = battle

@@ -101,7 +101,6 @@ class CenterStatsTests(unittest.TestCase):
         battles = [
             battle,
             {**battle, "army_2_id": 2, "army_2_name": "Other army", "result": [1, 0]},
-            {**battle, "format": "DOUBLES"},
             {**battle, "tournament_id": "e2"},
         ]
         trophies = [{
@@ -140,6 +139,21 @@ class CenterStatsTests(unittest.TestCase):
         self.assertIsNone(a["armies"][1]["faction"])
         self.assertFalse(result["B"]["events"])
         self.assertIsNone(center_for_city(cities["foreign"], mapping))
+
+    def test_doubles_armies_count_each_team_once_per_round(self):
+        events = [{"tournament_id": "e", "city": {"name": "town", "country": "PL"},
+                   "date": "2026-01-01"}]
+        battles = [
+            {"tournament_id": "e", "format": "DOUBLES", "round_id": round_id,
+             "team_1_id": "a", "team_2_id": "b",
+             "player_1_id": player, "player_2_id": opponent,
+             "army_1_id": 1, "army_1_name": "A", "army_2_id": 2, "army_2_name": "B",
+             "result": [6, 0]}
+            for round_id in ("r1", "r2") for player in ("a1", "a2") for opponent in ("b1", "b2")
+        ]
+        result = build_center_stats(["A"], {"town": "A"}, {}, [], events, battles, [], [], [])
+        armies = {army["name"]: army for army in result["A"]["armies"]}
+        self.assertEqual((armies["A"]["games"], armies["A"]["wins"], armies["B"]["games"]), (2, 2, 2))
 
     def test_individual_and_team_podiums_and_missing_results(self):
         events = [

@@ -4,6 +4,7 @@ import copy
 import csv
 import datetime
 import json
+from battle import doubles_player_game_key
 import os
 from rich import print
 
@@ -880,11 +881,14 @@ def _finalize(table, sort_key=None):
     return rows
 
 
-def build_player_profiles(battles, main_ranking, online_ranking=None):
+def build_player_profiles(battles, main_ranking, online_ranking=None, additional_rankings=()):
     """Per-player stats; winrates count each draw as half a win."""
     place_by_id = {u.get("player_id"): u.get("place") for u in main_ranking}
     discord_linked_by_id = {}
-    for ranking_player in [*main_ranking, *(online_ranking or [])]:
+    ranking_players = [*main_ranking, *(online_ranking or [])]
+    for ranking in additional_rankings:
+        ranking_players.extend(ranking)
+    for ranking_player in ranking_players:
         player_id = ranking_player.get("player_id")
         if player_id:
             discord_linked_by_id[player_id] = (
@@ -892,10 +896,9 @@ def build_player_profiles(battles, main_ranking, online_ranking=None):
             )
     names = {}
     players = {}
+    seen_doubles = set()
 
     for battle in battles:
-        if battle.get("format") == "DOUBLES":
-            continue
         result = battle.get("result")
         if not result or len(result) != 2:
             continue
@@ -916,14 +919,17 @@ def build_player_profiles(battles, main_ranking, online_ranking=None):
                 {"total": {"games": 0, "wins": 0, "draws": 0, "losses": 0},
                  "armies": {}, "opponents": {}, "opponent_armies": {}, "defeated": {}},
             )
-            total = profile["total"]
-            total["games"] += 1
-            total["wins" if won else "losses" if lost else "draws"] += 1
-
-            _bump(profile["armies"], my_army, won, lost,
-                  army_id=my_army, army_name=battle.get(f"army_{me}_name"))
-            _bump(profile["opponent_armies"], opp_army, won, lost,
-                  army_id=opp_army, army_name=battle.get(f"army_{opp}_name"))
+            game_key = doubles_player_game_key(battle, player_id)
+            if game_key is None or game_key not in seen_doubles:
+                if game_key is not None:
+                    seen_doubles.add(game_key)
+                total = profile["total"]
+                total["games"] += 1
+                total["wins" if won else "losses" if lost else "draws"] += 1
+                _bump(profile["armies"], my_army, won, lost,
+                      army_id=my_army, army_name=battle.get(f"army_{me}_name"))
+                _bump(profile["opponent_armies"], opp_army, won, lost,
+                      army_id=opp_army, army_name=battle.get(f"army_{opp}_name"))
             if opponent_id:
                 names[opponent_id] = battle.get(f"player_{opp}_name")
                 _bump(profile["opponents"], opponent_id, won, lost,
@@ -931,6 +937,15 @@ def build_player_profiles(battles, main_ranking, online_ranking=None):
                 if won:
                     _bump(profile["defeated"], opponent_id, True, False,
                           player_id=opponent_id, displayName=battle.get(f"player_{opp}_name"))
+
+    for ranking_player in ranking_players:
+        player_id = ranking_player.get("player_id")
+        if player_id:
+            names.setdefault(player_id, ranking_player.get("displayName"))
+            players.setdefault(player_id, {
+                "total": {"games": 0, "wins": 0, "draws": 0, "losses": 0},
+                "armies": {}, "opponents": {}, "opponent_armies": {}, "defeated": {},
+            })
 
     profiles = []
     for player_id, p in players.items():
@@ -984,6 +999,30 @@ def save_data(data, filename):
         json.dump(data, f, indent=4, ensure_ascii=False)
 
 
+def load_closed_season_ranking(filename, last_refresh):
+    """Reuse a ranking only if a full refresh completed after the 2026 season closed."""
+    closed_at = datetime.datetime.combine(SEASON_2027_START, datetime.time.min, tzinfo=datetime.timezone.utc)
+    if last_refresh is None or last_refresh < closed_at:
+        return None
+
+    path = os.path.join(DATA_DIRECTORY, filename)
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, encoding="utf-8") as f:
+            ranking = json.load(f)
+        if not isinstance(ranking, list) or not all(
+            isinstance(player, dict) and {"player_id", "place", "score"} <= player.keys()
+            for player in ranking
+        ):
+            raise ValueError("invalid ranking data")
+    except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as e:
+        print(f"Cannot use closed-season ranking {path}: {e}; downloading again")
+        return None
+    print(f"Using closed-season ranking from {path}")
+    return ranking
+
+
 def download_data(force=False):
     metadata = load_metadata()
     raw_time = metadata.get("time")
@@ -996,11 +1035,15 @@ def download_data(force=False):
     if is_stale:
         print(f"Data is missing or older than 24 hours, refreshing data...")
 
-        main_ranking_json = get_main_ranking_data()
-        save_data(main_ranking_json, MAIN_RANKING_FILE)
+        main_ranking_json = load_closed_season_ranking(MAIN_RANKING_FILE, load_time)
+        if main_ranking_json is None:
+            main_ranking_json = get_main_ranking_data()
+            save_data(main_ranking_json, MAIN_RANKING_FILE)
 
-        online_ranking_json = get_online_ranking_data()
-        save_data(online_ranking_json, ONLINE_RANKING_FILE)
+        online_ranking_json = load_closed_season_ranking(ONLINE_RANKING_FILE, load_time)
+        if online_ranking_json is None:
+            online_ranking_json = get_online_ranking_data()
+            save_data(online_ranking_json, ONLINE_RANKING_FILE)
 
         all_events_raw = get_finished_events()
         polish_events = get_polish_events(all_events_raw)
@@ -1015,8 +1058,10 @@ def download_data(force=False):
         master_tournaments_data = download_master_tournaments_data(polish_events, submissions_by_id)
         save_data(master_tournaments_data, MASTER_TOURNAMENTS_FILE)
 
-        master_ranking_json = get_master_ranking_data(master_tournaments_data, main_ranking_json)
-        save_data(master_ranking_json, MASTER_RANKING_FILE)
+        master_ranking_json = load_closed_season_ranking(MASTER_RANKING_FILE, load_time)
+        if master_ranking_json is None:
+            master_ranking_json = get_master_ranking_data(master_tournaments_data, main_ranking_json)
+            save_data(master_ranking_json, MASTER_RANKING_FILE)
 
         tournaments = build_tournament_records(polish_events, submissions_by_id)
         save_data(tournaments, TOURNAMENTS_FILE)
@@ -1037,7 +1082,10 @@ def download_data(force=False):
         from achievements import calculate_achievements
         from store import load_tournament_results
 
-        profiles = build_player_profiles(battles_data, main_ranking_json, online_ranking_json)
+        profiles = build_player_profiles(
+            battles_data, main_ranking_json, online_ranking_json,
+            (rankings_2027["main"], rankings_2027["online"]),
+        )
         save_data(calculate_achievements(
             profiles,
             load_tournament_results(INPUT_DIRECTORY, main_ranking_json, eligible_ids, rankings_by_season),

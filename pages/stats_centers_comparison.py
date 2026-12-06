@@ -7,11 +7,11 @@ from dash import Input, Output, callback, ctx, dcc, no_update
 from center_profile_components import center_section_blocks, centers, select_center
 
 
-dash.register_page(__name__, path="/stats/centers_comparison", name="Centers Comparison")
+dash.register_page(__name__, path="/stats/centers_comparison", name="Center Comparison")
 
 layout = dmc.Box([
     dcc.Location(id="centers-comparison-location", refresh=False),
-    dmc.Title("Centers Comparison", order=2, mb="md"),
+    dmc.Title("Center Comparison", order=2, mb="md"),
     dmc.Grid([
         dmc.GridCol(select_center("center-a", "Center A"), span={"base": 12, "md": 6}),
         dmc.GridCol(select_center("center-b", "Center B"), span={"base": 12, "md": 6}),

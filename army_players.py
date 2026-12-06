@@ -1,3 +1,6 @@
+from battle import doubles_player_game_key
+
+
 MINIMUM_GAMES = 16
 
 _indexed_battle_source = None
@@ -31,10 +34,9 @@ def compute_best_players(battles, selected_army_id, ranking):
         if player.get("player_id") and player.get("displayName")
     }
     stats_by_player = {}
+    seen_doubles = set()
 
     for battle in battles:
-        if battle.get("format") == "DOUBLES":
-            continue
         result = battle.get("result")
         if not result or len(result) != 2:
             continue
@@ -45,6 +47,11 @@ def compute_best_players(battles, selected_army_id, ranking):
             player_id = battle.get(f"player_{side}_id")
             if not player_id:
                 continue
+            game_key = doubles_player_game_key(battle, player_id)
+            if game_key is not None:
+                if game_key in seen_doubles:
+                    continue
+                seen_doubles.add(game_key)
 
             name_by_id.setdefault(
                 player_id,

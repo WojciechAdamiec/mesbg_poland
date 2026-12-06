@@ -1,5 +1,94 @@
 [
     {
+        "tournament_id": "dbbae5c7-a75d-4964-ad9f-239bfade0b00",
+        "name": "Turniej Middle Earth SBG Kielce - grudzień 2026 ",
+        "date": "2026-12-06",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 3111,
+            "name": "Kielce",
+            "country": "PL"
+        },
+        "player_ids": [
+            "1cd9909c-5aa9-41e1-adef-adc288fad817",
+            "4190b8db-c681-4013-8495-4b3853c39ccc",
+            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
+            "cbfbcd40-cbf7-4546-885f-4d061496fe8c",
+            "e193927e-381f-4695-ac85-685e297bb182",
+            "f48752fd-e96a-49e3-bb78-8c12475d82ae",
+            "f87ee71a-4154-43c7-81f7-17c08103accd",
+            "fc60a35f-b85a-4f89-a673-8bd5a653504b"
+        ]
+    },
+    {
+        "tournament_id": "51f56f40-e647-4a2e-96ed-a67cbdb3a3b6",
+        "name": "FINAŁ SMOCZEJ LIGI 2026 - Turniej Middle-earth SBG - Kraków - Grudzień - Klaster Innowacji",
+        "date": "2026-12-05",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 228,
+            "name": "Kraków",
+            "country": "PL"
+        },
+        "player_ids": [
+            "081b732c-68ef-4404-bf2c-b56519b96acd",
+            "0ad1e880-3db6-4577-84e8-1f7bb3702572",
+            "18bc28b3-714d-4a11-972d-514a54145413",
+            "22a23162-8fd8-4dcc-833c-430aafa67491",
+            "27cee916-b7e7-41cd-8af7-a9eca6b734b6",
+            "2a392470-f47d-4fff-a8b9-37d9cbbe2361",
+            "3cea7cec-91f2-4d3f-a302-55432b2ee720",
+            "448193ff-e2b4-4650-898a-1dd8dc3fd5e1",
+            "475ff286-fcbc-4c49-bac5-e3002c4bdf14",
+            "639fe636-9845-4b28-8d36-0a0ea855edeb",
+            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
+            "6a2a00f2-2511-49bb-abf4-034ba4382126",
+            "8076af08-a8fe-455c-8c1a-2e5d7f2ad3eb",
+            "83f6f224-a83f-4b8a-8284-e19085482720",
+            "88a0792c-284c-4c37-927d-76b33a4b87e3",
+            "9da2af4f-72f3-41ac-94ab-f4d0f86de13d",
+            "a812e910-ff41-480d-bf0d-9324ca8c9dbe",
+            "b228814c-d3a2-433d-9191-e37d74853312",
+            "d8b7ff67-b46c-4463-9980-748e34a09f60",
+            "f48752fd-e96a-49e3-bb78-8c12475d82ae",
+            "f9ef5a6b-7fb2-4b2f-aacb-7b10bdf4e06c",
+            "fd60fbcb-36b7-4638-9d8f-4bce3e341ccf"
+        ]
+    },
+    {
+        "tournament_id": "099425ac-a938-49cd-8d10-584f6b28f8d1",
+        "name": "Turniej mikołajkowy w Bolter 05.12.2026",
+        "date": "2026-12-05",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 236,
+            "name": "Wrocław",
+            "country": "PL"
+        },
+        "player_ids": [
+            "259a02d3-c933-40e7-b905-24653d3c6413",
+            "40eca01a-ba05-4c54-afa1-205dbb9e86dc",
+            "4f35155c-5106-464f-960a-2db734044a29",
+            "57cefe9a-fa1b-45a6-a166-3e94e0d12d49",
+            "5e87dc8e-aeb4-497b-8aa0-4f75b4c950ee",
+            "6dead819-2363-4244-ab43-933ee534235f",
+            "6f098072-b2a7-40f5-aaf8-be2d67e1fa0d",
+            "7783babb-c470-4763-80c7-8e6bd277ded8",
+            "780e8297-2cf1-4ac2-89bd-e9dd5ece6347",
+            "9357ea2e-af38-453d-9c2f-b828d5ccdfb6",
+            "9f05193d-1c9b-426c-b9b7-06281f9f887e",
+            "a10c88af-658f-4dbe-bb23-533f04cdfa24",
+            "a6fc8598-2a54-4bb6-bbe1-4501ff1cee61",
+            "ab63d4ea-e622-4b2d-8ad2-38b15679c94f",
+            "d96af431-77bb-4909-bb15-61df62e81b15",
+            "dd081a04-8bbb-4409-aed7-f6ceedf4d7d0",
+            "ec7f680b-2b74-4294-af4c-ce3e8a87c3cc",
+            "f1885250-36f8-4de4-a775-9558a0263537",
+            "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31",
+            "f99a3381-e709-4e72-a4f6-e9f96240c428"
+        ]
+    },
+    {
         "tournament_id": "05c040d4-265e-48c7-8af7-66ba309d88d9",
         "name": "Drużynowe Mistrzostwa Polski MESBG 2026",
         "date": "2026-11-20",
@@ -249,6 +338,64 @@
         ]
     },
     {
+        "tournament_id": "e12aa328-b968-4100-9754-5995a73f59a9",
+        "name": "Turniej Liga Dolnośląska - 14.11.26 - Bolter",
+        "date": "2026-11-14",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 236,
+            "name": "Wrocław",
+            "country": "PL"
+        },
+        "player_ids": [
+            "259a02d3-c933-40e7-b905-24653d3c6413",
+            "40eca01a-ba05-4c54-afa1-205dbb9e86dc",
+            "57cefe9a-fa1b-45a6-a166-3e94e0d12d49",
+            "5e87dc8e-aeb4-497b-8aa0-4f75b4c950ee",
+            "6f098072-b2a7-40f5-aaf8-be2d67e1fa0d",
+            "7783babb-c470-4763-80c7-8e6bd277ded8",
+            "780e8297-2cf1-4ac2-89bd-e9dd5ece6347",
+            "9357ea2e-af38-453d-9c2f-b828d5ccdfb6",
+            "9f05193d-1c9b-426c-b9b7-06281f9f887e",
+            "a5f615bb-a42a-4084-98e7-426a4b15d6ac",
+            "ab63d4ea-e622-4b2d-8ad2-38b15679c94f",
+            "c451779b-6172-4e1a-acbd-1b387949849d",
+            "d69a27be-2cfc-4695-9551-250b26795a4f",
+            "d96af431-77bb-4909-bb15-61df62e81b15",
+            "dd081a04-8bbb-4409-aed7-f6ceedf4d7d0",
+            "de5cbcdc-3bbc-430b-a716-53b4792437f9",
+            "f1885250-36f8-4de4-a775-9558a0263537",
+            "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31",
+            "f99a3381-e709-4e72-a4f6-e9f96240c428",
+            "fd80641a-24bf-4b30-9c81-aed2da29a389"
+        ]
+    },
+    {
+        "tournament_id": "f7e5935e-3536-4792-8f37-075b91279896",
+        "name": "TRÓJMIASTO TURNIEJ LOKALNY - 550 pkt",
+        "date": "2026-11-14",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 234,
+            "name": "Trójmiasto",
+            "country": "PL"
+        },
+        "player_ids": [
+            "06621509-feb2-4ef5-9a05-31adb11d942c",
+            "20cda92d-c8f4-48b5-bfc5-b0fb09a52c38",
+            "29ce8b19-a17a-4ba7-8e17-ddffe260e052",
+            "33c02a77-8b2d-4cfc-a72f-bd991ce0c950",
+            "3bd8cb51-dd0c-4400-9388-b3a76c4a14a1",
+            "6bf9fa42-82d2-44fd-9b51-eb81dd5201eb",
+            "708078fa-6770-4b38-a508-7bee7d0b95a2",
+            "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec",
+            "805ee8d5-3d4c-4dfa-ba93-e8f4a8949c57",
+            "de07754d-8cc5-4cb0-939f-cc83c85a314c",
+            "e2b76397-1181-45ea-8f82-66f3a07e116c",
+            "f0355a46-08b9-44fb-8a15-50c02840a25f"
+        ]
+    },
+    {
         "tournament_id": "7c0bd858-3c62-49e7-a617-bcc716a5cf1f",
         "name": "SMOCZA LIGA 2026 - Turniej Middle-earth SBG - Kraków - Listopad - Klaster Innowacji",
         "date": "2026-11-14",
@@ -329,64 +476,6 @@
         ]
     },
     {
-        "tournament_id": "e12aa328-b968-4100-9754-5995a73f59a9",
-        "name": "Turniej Liga Dolnośląska - 14.11.26 - Bolter",
-        "date": "2026-11-14",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 236,
-            "name": "Wrocław",
-            "country": "PL"
-        },
-        "player_ids": [
-            "259a02d3-c933-40e7-b905-24653d3c6413",
-            "40eca01a-ba05-4c54-afa1-205dbb9e86dc",
-            "57cefe9a-fa1b-45a6-a166-3e94e0d12d49",
-            "5e87dc8e-aeb4-497b-8aa0-4f75b4c950ee",
-            "6f098072-b2a7-40f5-aaf8-be2d67e1fa0d",
-            "7783babb-c470-4763-80c7-8e6bd277ded8",
-            "780e8297-2cf1-4ac2-89bd-e9dd5ece6347",
-            "9357ea2e-af38-453d-9c2f-b828d5ccdfb6",
-            "9f05193d-1c9b-426c-b9b7-06281f9f887e",
-            "a5f615bb-a42a-4084-98e7-426a4b15d6ac",
-            "ab63d4ea-e622-4b2d-8ad2-38b15679c94f",
-            "c451779b-6172-4e1a-acbd-1b387949849d",
-            "d69a27be-2cfc-4695-9551-250b26795a4f",
-            "d96af431-77bb-4909-bb15-61df62e81b15",
-            "dd081a04-8bbb-4409-aed7-f6ceedf4d7d0",
-            "de5cbcdc-3bbc-430b-a716-53b4792437f9",
-            "f1885250-36f8-4de4-a775-9558a0263537",
-            "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31",
-            "f99a3381-e709-4e72-a4f6-e9f96240c428",
-            "fd80641a-24bf-4b30-9c81-aed2da29a389"
-        ]
-    },
-    {
-        "tournament_id": "f7e5935e-3536-4792-8f37-075b91279896",
-        "name": "TRÓJMIASTO TURNIEJ LOKALNY - 550 pkt",
-        "date": "2026-11-14",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 234,
-            "name": "Trójmiasto",
-            "country": "PL"
-        },
-        "player_ids": [
-            "06621509-feb2-4ef5-9a05-31adb11d942c",
-            "20cda92d-c8f4-48b5-bfc5-b0fb09a52c38",
-            "29ce8b19-a17a-4ba7-8e17-ddffe260e052",
-            "33c02a77-8b2d-4cfc-a72f-bd991ce0c950",
-            "3bd8cb51-dd0c-4400-9388-b3a76c4a14a1",
-            "6bf9fa42-82d2-44fd-9b51-eb81dd5201eb",
-            "708078fa-6770-4b38-a508-7bee7d0b95a2",
-            "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec",
-            "805ee8d5-3d4c-4dfa-ba93-e8f4a8949c57",
-            "de07754d-8cc5-4cb0-939f-cc83c85a314c",
-            "e2b76397-1181-45ea-8f82-66f3a07e116c",
-            "f0355a46-08b9-44fb-8a15-50c02840a25f"
-        ]
-    },
-    {
         "tournament_id": "75741e9d-f62c-4128-ab5b-46ba88a3d90b",
         "name": "LISTOPADOWY Turniej Middle-Earth SBG w Rzeszowie",
         "date": "2026-11-08",
@@ -407,6 +496,33 @@
             "b1bfbaa2-786c-45b9-ae49-2d3958b91304",
             "c835422a-30a3-4c32-b3c7-e4adf534f128",
             "ff683689-6a31-40d7-8068-f1801f077caf"
+        ]
+    },
+    {
+        "tournament_id": "3c0bfe79-c8de-4f18-8c8f-25d61bb898de",
+        "name": "Ostatni Taniec przed DMP",
+        "date": "2026-11-07",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 224,
+            "name": "Bydgoszcz",
+            "country": "PL"
+        },
+        "player_ids": [
+            "0652fd22-7c47-4455-b080-7964135b2686",
+            "06bd3500-012a-4f24-b8f5-058fd54364af",
+            "06e08db4-eeb0-41a3-9e0c-7a8d0203bc0e",
+            "29ce8b19-a17a-4ba7-8e17-ddffe260e052",
+            "3d714876-1192-47cf-a91e-7158e7e6c608",
+            "6bbae723-3f56-4f46-b886-e4f179c50e93",
+            "774afb8c-8f87-46dc-823e-a82621336e4f",
+            "845884f6-55a1-45c5-99a4-83842b39aa8d",
+            "9c7ddcbf-c6ea-49a5-929a-58dfc77250b8",
+            "9e5a191c-e93a-436d-b7b0-95d223dd6e2e",
+            "a7f6afd7-7e8e-4a00-a3ba-fc637ca964fd",
+            "be9a970f-27e9-4fa8-bab0-9a3e1cf4e2d7",
+            "c41897f3-773e-463a-b718-819207dfd7e5",
+            "d9604cb1-9be4-4870-a49e-01dc101470ca"
         ]
     },
     {
@@ -445,6 +561,31 @@
         ]
     },
     {
+        "tournament_id": "6e77cfc4-7026-447a-a6a8-e1cc118dafc4",
+        "name": "Finał Ligi Warszawskiej 2026 - pre DMP",
+        "date": "2026-11-07",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 235,
+            "name": "Warszawa",
+            "country": "PL"
+        },
+        "player_ids": [
+            "4312b892-eb2e-491a-b14a-6f7cff1ab128",
+            "4e8fbce8-9600-4b61-af86-6731e366fce3",
+            "6f641816-8973-4f1f-b906-3b33d5710be9",
+            "73041097-fc19-45a2-a648-890f46b3c998",
+            "73423434-22bb-43c0-ae2d-3cf9b78c3de2",
+            "7ca2b5ee-c648-4e98-bcba-50d159612ecc",
+            "7d79e669-7010-4328-bbf5-3f7203dddd9a",
+            "85957767-d604-4460-ae07-03ab98459800",
+            "bbe7d7b9-232d-4b4d-a17a-5f4c72ea758b",
+            "eacb0c29-8302-462e-9e47-c61d95ce5ff3",
+            "f72a1a56-eb1c-4f5b-b69a-12317e6f1382",
+            "f99891d1-d482-4c43-b373-ff9a7faf530e"
+        ]
+    },
+    {
         "tournament_id": "519a554b-19b7-4344-8de6-407aabf5e6de",
         "name": "Liga Śląska MESBG S26E11 - 07.11.2026",
         "date": "2026-11-07",
@@ -475,58 +616,6 @@
             "d0cc3137-fab5-4977-bfac-cf0a791bd9b0",
             "ef46c5bc-e9ab-450b-85f5-4b88323ef1b8",
             "f5bcca05-14a2-4c47-8a81-379d5c4ee992"
-        ]
-    },
-    {
-        "tournament_id": "6e77cfc4-7026-447a-a6a8-e1cc118dafc4",
-        "name": "Finał Ligi Warszawskiej 2026 - pre DMP",
-        "date": "2026-11-07",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 235,
-            "name": "Warszawa",
-            "country": "PL"
-        },
-        "player_ids": [
-            "4312b892-eb2e-491a-b14a-6f7cff1ab128",
-            "4e8fbce8-9600-4b61-af86-6731e366fce3",
-            "6f641816-8973-4f1f-b906-3b33d5710be9",
-            "73041097-fc19-45a2-a648-890f46b3c998",
-            "73423434-22bb-43c0-ae2d-3cf9b78c3de2",
-            "7ca2b5ee-c648-4e98-bcba-50d159612ecc",
-            "7d79e669-7010-4328-bbf5-3f7203dddd9a",
-            "85957767-d604-4460-ae07-03ab98459800",
-            "bbe7d7b9-232d-4b4d-a17a-5f4c72ea758b",
-            "eacb0c29-8302-462e-9e47-c61d95ce5ff3",
-            "f72a1a56-eb1c-4f5b-b69a-12317e6f1382",
-            "f99891d1-d482-4c43-b373-ff9a7faf530e"
-        ]
-    },
-    {
-        "tournament_id": "3c0bfe79-c8de-4f18-8c8f-25d61bb898de",
-        "name": "Ostatni Taniec przed DMP",
-        "date": "2026-11-07",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 224,
-            "name": "Bydgoszcz",
-            "country": "PL"
-        },
-        "player_ids": [
-            "0652fd22-7c47-4455-b080-7964135b2686",
-            "06bd3500-012a-4f24-b8f5-058fd54364af",
-            "06e08db4-eeb0-41a3-9e0c-7a8d0203bc0e",
-            "29ce8b19-a17a-4ba7-8e17-ddffe260e052",
-            "3d714876-1192-47cf-a91e-7158e7e6c608",
-            "6bbae723-3f56-4f46-b886-e4f179c50e93",
-            "774afb8c-8f87-46dc-823e-a82621336e4f",
-            "845884f6-55a1-45c5-99a4-83842b39aa8d",
-            "9c7ddcbf-c6ea-49a5-929a-58dfc77250b8",
-            "9e5a191c-e93a-436d-b7b0-95d223dd6e2e",
-            "a7f6afd7-7e8e-4a00-a3ba-fc637ca964fd",
-            "be9a970f-27e9-4fa8-bab0-9a3e1cf4e2d7",
-            "c41897f3-773e-463a-b718-819207dfd7e5",
-            "d9604cb1-9be4-4870-a49e-01dc101470ca"
         ]
     },
     {
@@ -897,27 +986,6 @@
         ]
     },
     {
-        "tournament_id": "deaf505b-d0a0-4406-afbc-1e647e159ad1",
-        "name": "Turniej Middle Earth SBG Kielce - październik 2026 ",
-        "date": "2026-10-04",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 3111,
-            "name": "Kielce",
-            "country": "PL"
-        },
-        "player_ids": [
-            "4190b8db-c681-4013-8495-4b3853c39ccc",
-            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
-            "a32b1ece-37a7-4a61-a7b1-bdc43dde0456",
-            "b9991a3f-21db-4617-833e-e0341de18725",
-            "cbfbcd40-cbf7-4546-885f-4d061496fe8c",
-            "d8b7ff67-b46c-4463-9980-748e34a09f60",
-            "e193927e-381f-4695-ac85-685e297bb182",
-            "f48752fd-e96a-49e3-bb78-8c12475d82ae"
-        ]
-    },
-    {
         "tournament_id": "3d542343-7fad-41bf-b339-0f1f6562dded",
         "name": "TRÓJMIASTO TURNIEJ LOKALNY - 950 pkt ",
         "date": "2026-10-04",
@@ -941,6 +1009,27 @@
             "805ee8d5-3d4c-4dfa-ba93-e8f4a8949c57",
             "9d72f208-6933-4843-8bb1-074d485e0e76",
             "de07754d-8cc5-4cb0-939f-cc83c85a314c"
+        ]
+    },
+    {
+        "tournament_id": "deaf505b-d0a0-4406-afbc-1e647e159ad1",
+        "name": "Turniej Middle Earth SBG Kielce - październik 2026 ",
+        "date": "2026-10-04",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 3111,
+            "name": "Kielce",
+            "country": "PL"
+        },
+        "player_ids": [
+            "4190b8db-c681-4013-8495-4b3853c39ccc",
+            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
+            "a32b1ece-37a7-4a61-a7b1-bdc43dde0456",
+            "b9991a3f-21db-4617-833e-e0341de18725",
+            "cbfbcd40-cbf7-4546-885f-4d061496fe8c",
+            "d8b7ff67-b46c-4463-9980-748e34a09f60",
+            "e193927e-381f-4695-ac85-685e297bb182",
+            "f48752fd-e96a-49e3-bb78-8c12475d82ae"
         ]
     },
     {
@@ -1012,59 +1101,6 @@
         ]
     },
     {
-        "tournament_id": "0110747e-6d6a-4b6e-a941-51b249130203",
-        "name": "Liga Śląska MESBG S26E09 - 26.09.2026",
-        "date": "2026-09-26",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 227,
-            "name": "Katowice",
-            "country": "PL"
-        },
-        "player_ids": [
-            "08219a4e-e2d0-4904-b18d-f0320cd8d48b",
-            "1279e92f-2cd2-4ab8-855a-9630a43d2c60",
-            "76870d30-055b-4a89-a141-78ef032269f2",
-            "9d5bc521-d1ac-416e-952c-926b6aef9e60",
-            "b6f0e023-257d-472b-af43-78e56d559cae",
-            "cb67ea1b-6562-48e3-99e2-c7d66c880c28",
-            "cd36b01c-87a1-47c9-b877-a65940b24b12",
-            "d1219f2e-d585-4ce6-979c-9b1ba239894a",
-            "ef46c5bc-e9ab-450b-85f5-4b88323ef1b8"
-        ]
-    },
-    {
-        "tournament_id": "94483730-dadb-40ff-bff0-04ee72a78e13",
-        "name": "Middle-Earth SBG Turniej w STRFEIE 600 pkt",
-        "date": "2026-09-26",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 223,
-            "name": "Bielsko-biała",
-            "country": "PL"
-        },
-        "player_ids": [
-            "0231b3c3-fb2b-4033-8dd3-bf98d9e29410",
-            "26e6a6e5-8ef2-4c08-8e4f-b89566241f24",
-            "3723b773-cadb-46d3-8758-e1260476e981",
-            "5587f9c3-e27b-41f9-99ce-eaccfd5412b7",
-            "83253c68-f02c-46cf-86c7-4e574c79154b",
-            "869300c0-1611-4a41-84e8-bb7e3afa22f9",
-            "8b598a8c-6653-4761-bf1e-6954cf967146",
-            "8cf73c83-a3a1-4dd6-8882-e8dd30912ab1",
-            "8ff29fce-8c75-4248-858e-93b2df913982",
-            "9aa518b2-55c0-4256-81fb-8a37c9451c39",
-            "b443bdaf-6c91-40ca-a80f-57f61aefd0ac",
-            "bb2a8efe-f745-4f44-94ee-831d41404935",
-            "bcef8b98-d13e-41a3-a8d0-86063d765955",
-            "cdd350b4-460e-4cc2-abcf-11d0373f846f",
-            "d9016d4a-4e74-44e5-bb25-4649d45bd694",
-            "e3be0c1a-33fa-4825-993f-8d84b55c47c0",
-            "f389357a-f3f0-4aca-b121-e0e809448b29",
-            "fc9de094-4eb1-4373-af38-1b5d3db6ca82"
-        ]
-    },
-    {
         "tournament_id": "8d89efd0-7e3c-46e9-bed5-9fcbe2e1b689",
         "name": "Mistrzostwa Warszawy 2026",
         "date": "2026-09-26",
@@ -1112,6 +1148,28 @@
         ]
     },
     {
+        "tournament_id": "0110747e-6d6a-4b6e-a941-51b249130203",
+        "name": "Liga Śląska MESBG S26E09 - 26.09.2026",
+        "date": "2026-09-26",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 227,
+            "name": "Katowice",
+            "country": "PL"
+        },
+        "player_ids": [
+            "08219a4e-e2d0-4904-b18d-f0320cd8d48b",
+            "1279e92f-2cd2-4ab8-855a-9630a43d2c60",
+            "76870d30-055b-4a89-a141-78ef032269f2",
+            "9d5bc521-d1ac-416e-952c-926b6aef9e60",
+            "b6f0e023-257d-472b-af43-78e56d559cae",
+            "cb67ea1b-6562-48e3-99e2-c7d66c880c28",
+            "cd36b01c-87a1-47c9-b877-a65940b24b12",
+            "d1219f2e-d585-4ce6-979c-9b1ba239894a",
+            "ef46c5bc-e9ab-450b-85f5-4b88323ef1b8"
+        ]
+    },
+    {
         "tournament_id": "71731883-f294-48dc-b43a-0080712386f4",
         "name": "MirkŁodź Turniej Lokalny Middle-Earth SBG - Wrzesień 2026 - zakończenie akademii MESBG",
         "date": "2026-09-26",
@@ -1136,6 +1194,37 @@
             "a487586e-54dd-4f57-bd18-2ab1f172ab7c",
             "bb676a0a-ba29-4b0c-bfc4-cc5bc98995e6",
             "c0c93d87-3a8b-4fd2-a654-f009b0226875"
+        ]
+    },
+    {
+        "tournament_id": "94483730-dadb-40ff-bff0-04ee72a78e13",
+        "name": "Middle-Earth SBG Turniej w STRFEIE 600 pkt",
+        "date": "2026-09-26",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 223,
+            "name": "Bielsko-biała",
+            "country": "PL"
+        },
+        "player_ids": [
+            "0231b3c3-fb2b-4033-8dd3-bf98d9e29410",
+            "26e6a6e5-8ef2-4c08-8e4f-b89566241f24",
+            "3723b773-cadb-46d3-8758-e1260476e981",
+            "5587f9c3-e27b-41f9-99ce-eaccfd5412b7",
+            "83253c68-f02c-46cf-86c7-4e574c79154b",
+            "869300c0-1611-4a41-84e8-bb7e3afa22f9",
+            "8b598a8c-6653-4761-bf1e-6954cf967146",
+            "8cf73c83-a3a1-4dd6-8882-e8dd30912ab1",
+            "8ff29fce-8c75-4248-858e-93b2df913982",
+            "9aa518b2-55c0-4256-81fb-8a37c9451c39",
+            "b443bdaf-6c91-40ca-a80f-57f61aefd0ac",
+            "bb2a8efe-f745-4f44-94ee-831d41404935",
+            "bcef8b98-d13e-41a3-a8d0-86063d765955",
+            "cdd350b4-460e-4cc2-abcf-11d0373f846f",
+            "d9016d4a-4e74-44e5-bb25-4649d45bd694",
+            "e3be0c1a-33fa-4825-993f-8d84b55c47c0",
+            "f389357a-f3f0-4aca-b121-e0e809448b29",
+            "fc9de094-4eb1-4373-af38-1b5d3db6ca82"
         ]
     },
     {
@@ -1488,6 +1577,27 @@
         ]
     },
     {
+        "tournament_id": "014d6c95-09d8-48e3-93c1-ddaa1051a5cc",
+        "name": "Borsuczy turniej lokalny vol.2",
+        "date": "2026-08-29",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 3178,
+            "name": "Świdnik",
+            "country": "PL"
+        },
+        "player_ids": [
+            "6732875f-9e3b-44e5-b4a1-5ce209a9b359",
+            "6bec13b2-87d9-4e6d-b7ca-06b9e90bf3ba",
+            "9641c0c9-16e9-4bb7-a7f4-e73245f48db2",
+            "ce697f2a-88d0-47e2-bdb1-d7ee33e3013b",
+            "f45e23b0-3f14-4eb8-81ca-98c70ba5931c",
+            "f48752fd-e96a-49e3-bb78-8c12475d82ae",
+            "fcf39152-b4cf-46f4-8a8d-643504ce1e05",
+            "fe2829dd-d3d5-4397-9c63-f65a285aba6e"
+        ]
+    },
+    {
         "tournament_id": "fa963035-07a7-4a78-92bb-0275d6a8f4a0",
         "name": "Turniej Middle Earth CAL 29.08",
         "date": "2026-08-29",
@@ -1511,27 +1621,6 @@
         ]
     },
     {
-        "tournament_id": "014d6c95-09d8-48e3-93c1-ddaa1051a5cc",
-        "name": "Borsuczy turniej lokalny vol.2",
-        "date": "2026-08-29",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 3178,
-            "name": "Świdnik",
-            "country": "PL"
-        },
-        "player_ids": [
-            "6732875f-9e3b-44e5-b4a1-5ce209a9b359",
-            "6bec13b2-87d9-4e6d-b7ca-06b9e90bf3ba",
-            "9641c0c9-16e9-4bb7-a7f4-e73245f48db2",
-            "ce697f2a-88d0-47e2-bdb1-d7ee33e3013b",
-            "f45e23b0-3f14-4eb8-81ca-98c70ba5931c",
-            "f48752fd-e96a-49e3-bb78-8c12475d82ae",
-            "fcf39152-b4cf-46f4-8a8d-643504ce1e05",
-            "fe2829dd-d3d5-4397-9c63-f65a285aba6e"
-        ]
-    },
-    {
         "tournament_id": "166cbe7b-7f9d-4220-b7c5-4851cc5b9fc7",
         "name": "Liga Śląska MESBG S26E08 - 29.08.2026",
         "date": "2026-08-29",
@@ -1552,6 +1641,52 @@
             "cb67ea1b-6562-48e3-99e2-c7d66c880c28",
             "d0cc3137-fab5-4977-bfac-cf0a791bd9b0",
             "ef46c5bc-e9ab-450b-85f5-4b88323ef1b8"
+        ]
+    },
+    {
+        "tournament_id": "f6d275b5-7a39-4a05-ac5d-9e8821076a68",
+        "name": "Turniej Middle Earth SBG Kielce - sierpień 2026 ",
+        "date": "2026-08-23",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 3111,
+            "name": "Kielce",
+            "country": "PL"
+        },
+        "player_ids": [
+            "4190b8db-c681-4013-8495-4b3853c39ccc",
+            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
+            "b6def41a-138b-47e9-895a-072abb419580",
+            "b9991a3f-21db-4617-833e-e0341de18725",
+            "cbfbcd40-cbf7-4546-885f-4d061496fe8c",
+            "cd36b01c-87a1-47c9-b877-a65940b24b12",
+            "e193927e-381f-4695-ac85-685e297bb182",
+            "ea7e3e0d-3a78-4a90-8ca4-a55e6505cf5a"
+        ]
+    },
+    {
+        "tournament_id": "596aceed-32a9-453a-9af4-48170d685a5c",
+        "name": "Rybnickie Łowy - Sierpień 2026",
+        "date": "2026-08-23",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 2864,
+            "name": "Rybnik",
+            "country": "PL"
+        },
+        "player_ids": [
+            "0bfb2478-4d20-4d4b-8371-cdf968ed3447",
+            "1f51b345-c749-4ebb-a4ae-cd40e4bd2b37",
+            "5de541e0-dfa6-4c41-b224-90684a3b5e1c",
+            "76870d30-055b-4a89-a141-78ef032269f2",
+            "77909618-f8dc-4991-922b-1e21528fbcde",
+            "9acacf31-d8da-4104-a8e3-5a8b19ab96f0",
+            "9d5bc521-d1ac-416e-952c-926b6aef9e60",
+            "a4179cf5-0caa-450b-8b1d-8331298d0ee1",
+            "addf7c1a-9d70-4bf7-b1fa-0dfdec7e437f",
+            "bddd8ac9-5247-4f0a-9a17-4ac7bea1812a",
+            "dd081a04-8bbb-4409-aed7-f6ceedf4d7d0",
+            "f5bcca05-14a2-4c47-8a81-379d5c4ee992"
         ]
     },
     {
@@ -1585,49 +1720,35 @@
         ]
     },
     {
-        "tournament_id": "596aceed-32a9-453a-9af4-48170d685a5c",
-        "name": "Rybnickie Łowy - Sierpień 2026",
-        "date": "2026-08-23",
+        "tournament_id": "b8ed7a2b-c184-4d43-9431-c450bd1d201b",
+        "name": "Turniej Middle-Earth SBG 800 pkt. ",
+        "date": "2026-08-22",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 2864,
-            "name": "Rybnik",
+            "id": 231,
+            "name": "Poznań",
             "country": "PL"
         },
         "player_ids": [
-            "0bfb2478-4d20-4d4b-8371-cdf968ed3447",
-            "1f51b345-c749-4ebb-a4ae-cd40e4bd2b37",
-            "5de541e0-dfa6-4c41-b224-90684a3b5e1c",
-            "76870d30-055b-4a89-a141-78ef032269f2",
-            "77909618-f8dc-4991-922b-1e21528fbcde",
-            "9acacf31-d8da-4104-a8e3-5a8b19ab96f0",
-            "9d5bc521-d1ac-416e-952c-926b6aef9e60",
-            "a4179cf5-0caa-450b-8b1d-8331298d0ee1",
-            "addf7c1a-9d70-4bf7-b1fa-0dfdec7e437f",
-            "bddd8ac9-5247-4f0a-9a17-4ac7bea1812a",
-            "dd081a04-8bbb-4409-aed7-f6ceedf4d7d0",
-            "f5bcca05-14a2-4c47-8a81-379d5c4ee992"
-        ]
-    },
-    {
-        "tournament_id": "f6d275b5-7a39-4a05-ac5d-9e8821076a68",
-        "name": "Turniej Middle Earth SBG Kielce - sierpień 2026 ",
-        "date": "2026-08-23",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 3111,
-            "name": "Kielce",
-            "country": "PL"
-        },
-        "player_ids": [
-            "4190b8db-c681-4013-8495-4b3853c39ccc",
-            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
-            "b6def41a-138b-47e9-895a-072abb419580",
-            "b9991a3f-21db-4617-833e-e0341de18725",
-            "cbfbcd40-cbf7-4546-885f-4d061496fe8c",
-            "cd36b01c-87a1-47c9-b877-a65940b24b12",
-            "e193927e-381f-4695-ac85-685e297bb182",
-            "ea7e3e0d-3a78-4a90-8ca4-a55e6505cf5a"
+            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
+            "224b8d3d-7e1f-4095-853a-088883879195",
+            "2e43426e-f985-4550-b47b-6d881ac500f5",
+            "4a3551b3-8b11-4138-b084-2fce3aa5c9f7",
+            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
+            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
+            "5f6a7ffa-1a94-4176-a2f0-42f18d04a39e",
+            "6fbfdbec-7d0c-4900-a4a5-7bdf560ca7a2",
+            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
+            "90833c00-49ca-4b47-9870-220cd7d349a5",
+            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
+            "9572bef9-c2af-4ca1-ab07-4a387aaf45cf",
+            "9e46a717-10cb-4554-92b7-a0dc972f3571",
+            "a4288b7d-1a0d-41d4-b79e-bcf007b997df",
+            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
+            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
+            "c6592721-9d53-40f9-b982-0b08fab710b9",
+            "e99aafd2-d310-49bd-b0d5-b12b6acd1600",
+            "ee9220cc-08cd-4cbe-be6d-1f510d91dfa6"
         ]
     },
     {
@@ -1699,38 +1820,6 @@
             "f9ef5a6b-7fb2-4b2f-aacb-7b10bdf4e06c",
             "fd60fbcb-36b7-4638-9d8f-4bce3e341ccf",
             "feae9d4e-3e5c-465a-ad1e-b165f644f16f"
-        ]
-    },
-    {
-        "tournament_id": "b8ed7a2b-c184-4d43-9431-c450bd1d201b",
-        "name": "Turniej Middle-Earth SBG 800 pkt. ",
-        "date": "2026-08-22",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 231,
-            "name": "Poznań",
-            "country": "PL"
-        },
-        "player_ids": [
-            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
-            "224b8d3d-7e1f-4095-853a-088883879195",
-            "2e43426e-f985-4550-b47b-6d881ac500f5",
-            "4a3551b3-8b11-4138-b084-2fce3aa5c9f7",
-            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
-            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
-            "5f6a7ffa-1a94-4176-a2f0-42f18d04a39e",
-            "6fbfdbec-7d0c-4900-a4a5-7bdf560ca7a2",
-            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
-            "90833c00-49ca-4b47-9870-220cd7d349a5",
-            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
-            "9572bef9-c2af-4ca1-ab07-4a387aaf45cf",
-            "9e46a717-10cb-4554-92b7-a0dc972f3571",
-            "a4288b7d-1a0d-41d4-b79e-bcf007b997df",
-            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
-            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
-            "c6592721-9d53-40f9-b982-0b08fab710b9",
-            "e99aafd2-d310-49bd-b0d5-b12b6acd1600",
-            "ee9220cc-08cd-4cbe-be6d-1f510d91dfa6"
         ]
     },
     {
@@ -1907,6 +1996,24 @@
         ]
     },
     {
+        "tournament_id": "383ba26e-928e-4f47-8dda-e816e91ccb6a",
+        "name": "LIPCOWY Turniej Middle-Earth SBG w Rzeszowie",
+        "date": "2026-07-25",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 252,
+            "name": "Rzeszów",
+            "country": "PL"
+        },
+        "player_ids": [
+            "0117f017-2d2b-4322-910f-c7c1b3aae435",
+            "71a6a3d5-7128-4141-adf2-43114a6ecf70",
+            "7508e7c6-6d9d-46a3-a29f-dc70f0917a46",
+            "7fc1431b-754b-4862-bb97-6f25f0ec68e3",
+            "ff683689-6a31-40d7-8068-f1801f077caf"
+        ]
+    },
+    {
         "tournament_id": "90838998-e193-4a82-ad7d-ba766eca6a46",
         "name": "Wakacyjny Turniej Ostatniego Stołu",
         "date": "2026-07-25",
@@ -1934,21 +2041,32 @@
         ]
     },
     {
-        "tournament_id": "383ba26e-928e-4f47-8dda-e816e91ccb6a",
-        "name": "LIPCOWY Turniej Middle-Earth SBG w Rzeszowie",
+        "tournament_id": "8892c797-7f1e-49e6-8422-5d6faed766c2",
+        "name": "Liga Śląska MESBG S26E07 - 25.07.2026 (PAROWY)",
         "date": "2026-07-25",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 252,
-            "name": "Rzeszów",
+            "id": 227,
+            "name": "Katowice",
             "country": "PL"
         },
         "player_ids": [
-            "0117f017-2d2b-4322-910f-c7c1b3aae435",
-            "71a6a3d5-7128-4141-adf2-43114a6ecf70",
-            "7508e7c6-6d9d-46a3-a29f-dc70f0917a46",
-            "7fc1431b-754b-4862-bb97-6f25f0ec68e3",
-            "ff683689-6a31-40d7-8068-f1801f077caf"
+            "08219a4e-e2d0-4904-b18d-f0320cd8d48b",
+            "15e5a444-91c2-43fe-8b7b-c927354ca51a",
+            "27f39acf-10d1-4e38-a140-ead046686691",
+            "457f9c1a-0e9a-4c0e-ae41-7f00e3646fba",
+            "56219f44-91ef-4e22-9ebf-1c5f1ae21933",
+            "5de541e0-dfa6-4c41-b224-90684a3b5e1c",
+            "6841eef6-931a-4375-ae1b-79843a97a82e",
+            "7129c934-aacc-4988-9527-976c04e381ac",
+            "76870d30-055b-4a89-a141-78ef032269f2",
+            "804c4802-b3bc-41ec-9f1b-de92ffe4897e",
+            "869300c0-1611-4a41-84e8-bb7e3afa22f9",
+            "b2b04871-346a-4ea1-a3c3-8990cf23b795",
+            "b802b217-7d71-4af6-bee4-c7f6e8879b94",
+            "cb67ea1b-6562-48e3-99e2-c7d66c880c28",
+            "cd36b01c-87a1-47c9-b877-a65940b24b12",
+            "ef46c5bc-e9ab-450b-85f5-4b88323ef1b8"
         ]
     },
     {
@@ -1982,35 +2100,6 @@
             "e193927e-381f-4695-ac85-685e297bb182",
             "e4cb2edf-87c5-4a13-83df-b4ae85d2b3df",
             "eacb0c29-8302-462e-9e47-c61d95ce5ff3"
-        ]
-    },
-    {
-        "tournament_id": "8892c797-7f1e-49e6-8422-5d6faed766c2",
-        "name": "Liga Śląska MESBG S26E07 - 25.07.2026 (PAROWY)",
-        "date": "2026-07-25",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 227,
-            "name": "Katowice",
-            "country": "PL"
-        },
-        "player_ids": [
-            "08219a4e-e2d0-4904-b18d-f0320cd8d48b",
-            "15e5a444-91c2-43fe-8b7b-c927354ca51a",
-            "27f39acf-10d1-4e38-a140-ead046686691",
-            "457f9c1a-0e9a-4c0e-ae41-7f00e3646fba",
-            "56219f44-91ef-4e22-9ebf-1c5f1ae21933",
-            "5de541e0-dfa6-4c41-b224-90684a3b5e1c",
-            "6841eef6-931a-4375-ae1b-79843a97a82e",
-            "7129c934-aacc-4988-9527-976c04e381ac",
-            "76870d30-055b-4a89-a141-78ef032269f2",
-            "804c4802-b3bc-41ec-9f1b-de92ffe4897e",
-            "869300c0-1611-4a41-84e8-bb7e3afa22f9",
-            "b2b04871-346a-4ea1-a3c3-8990cf23b795",
-            "b802b217-7d71-4af6-bee4-c7f6e8879b94",
-            "cb67ea1b-6562-48e3-99e2-c7d66c880c28",
-            "cd36b01c-87a1-47c9-b877-a65940b24b12",
-            "ef46c5bc-e9ab-450b-85f5-4b88323ef1b8"
         ]
     },
     {
@@ -2089,25 +2178,20 @@
         ]
     },
     {
-        "tournament_id": "7e86e6ab-fedd-433a-99df-f9d1f2aa9a7e",
-        "name": "Turniej Middle Earth SBG 800/700/600 pkt. - 18.07.2026",
+        "tournament_id": "b67db283-a908-4d56-899d-e4a165a9b6a2",
+        "name": "TRÓJMIASTO TURNIEJ LOKALNY - 777 pkt",
         "date": "2026-07-18",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 231,
-            "name": "Poznań",
+            "id": 234,
+            "name": "Trójmiasto",
             "country": "PL"
         },
         "player_ids": [
-            "224b8d3d-7e1f-4095-853a-088883879195",
-            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
-            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
-            "88eff5e1-e5fa-40df-ac60-dd5cb0c71bad",
-            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
-            "9e46a717-10cb-4554-92b7-a0dc972f3571",
-            "9e5a191c-e93a-436d-b7b0-95d223dd6e2e",
-            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
-            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc"
+            "20cda92d-c8f4-48b5-bfc5-b0fb09a52c38",
+            "23d2920b-2f16-4f75-b8e4-952544b9dfe5",
+            "33c02a77-8b2d-4cfc-a72f-bd991ce0c950",
+            "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec"
         ]
     },
     {
@@ -2156,20 +2240,25 @@
         ]
     },
     {
-        "tournament_id": "b67db283-a908-4d56-899d-e4a165a9b6a2",
-        "name": "TRÓJMIASTO TURNIEJ LOKALNY - 777 pkt",
+        "tournament_id": "7e86e6ab-fedd-433a-99df-f9d1f2aa9a7e",
+        "name": "Turniej Middle Earth SBG 800/700/600 pkt. - 18.07.2026",
         "date": "2026-07-18",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 234,
-            "name": "Trójmiasto",
+            "id": 231,
+            "name": "Poznań",
             "country": "PL"
         },
         "player_ids": [
-            "20cda92d-c8f4-48b5-bfc5-b0fb09a52c38",
-            "23d2920b-2f16-4f75-b8e4-952544b9dfe5",
-            "33c02a77-8b2d-4cfc-a72f-bd991ce0c950",
-            "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec"
+            "224b8d3d-7e1f-4095-853a-088883879195",
+            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
+            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
+            "88eff5e1-e5fa-40df-ac60-dd5cb0c71bad",
+            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
+            "9e46a717-10cb-4554-92b7-a0dc972f3571",
+            "9e5a191c-e93a-436d-b7b0-95d223dd6e2e",
+            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
+            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc"
         ]
     },
     {
@@ -2381,6 +2470,61 @@
         ]
     },
     {
+        "tournament_id": "c4e5e6da-a3c7-4c88-8e67-f035db259da9",
+        "name": "IV Turniej Lokalny w Gralni u Tolkiena",
+        "date": "2026-06-27",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 235,
+            "name": "Warszawa",
+            "country": "PL"
+        },
+        "player_ids": [
+            "20a238b0-37e6-400b-a2a1-20935ab4cc00",
+            "3d3c9443-6720-45cd-9b05-449182fcbbde",
+            "4312b892-eb2e-491a-b14a-6f7cff1ab128",
+            "4e8fbce8-9600-4b61-af86-6731e366fce3",
+            "567ef85f-784a-4f4e-90b3-852f005c8308",
+            "62553300-be05-4e64-a57e-a9d7ea1b9e88",
+            "6df80142-0804-43f3-910e-3d51131586cf",
+            "6f641816-8973-4f1f-b906-3b33d5710be9",
+            "70681c2a-582d-4fda-8a1d-1a7d4b5e4d1d",
+            "7d79e669-7010-4328-bbf5-3f7203dddd9a",
+            "9fa82917-385d-469e-84c0-8db3e5214cd5",
+            "bbe7d7b9-232d-4b4d-a17a-5f4c72ea758b",
+            "dfae3b97-3154-43b8-a7cf-26ece499fa82",
+            "eacb0c29-8302-462e-9e47-c61d95ce5ff3"
+        ]
+    },
+    {
+        "tournament_id": "4001c133-9e87-476a-ace9-12740cdf4c7f",
+        "name": "Turniej Middle-Earth SBG 615 pkt 27.06.2026 ",
+        "date": "2026-06-27",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 231,
+            "name": "Poznań",
+            "country": "PL"
+        },
+        "player_ids": [
+            "1ee45c59-1904-492a-816c-b21fdd702a2d",
+            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
+            "224b8d3d-7e1f-4095-853a-088883879195",
+            "4a3551b3-8b11-4138-b084-2fce3aa5c9f7",
+            "4e25c78d-dec8-4398-9d7b-0a362ecd7a96",
+            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
+            "6fbfdbec-7d0c-4900-a4a5-7bdf560ca7a2",
+            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
+            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
+            "97c5e5bc-7502-4f16-9c1b-53ead4fab5b2",
+            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
+            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
+            "e32e5e7c-8c0e-43a7-820d-0f1e1dff8296",
+            "e4d61c3c-2c1f-47b9-b585-d3b0f13db96e",
+            "ee9220cc-08cd-4cbe-be6d-1f510d91dfa6"
+        ]
+    },
+    {
         "tournament_id": "b980eea4-b2b2-4bd8-86d4-1f8e36093d47",
         "name": "Liga Śląska MESBG S26E06 - 27.06.2026",
         "date": "2026-06-27",
@@ -2463,58 +2607,49 @@
         ]
     },
     {
-        "tournament_id": "c4e5e6da-a3c7-4c88-8e67-f035db259da9",
-        "name": "IV Turniej Lokalny w Gralni u Tolkiena",
-        "date": "2026-06-27",
+        "tournament_id": "544380f8-d241-4736-ae06-661b41539bd4",
+        "name": "Turniej Middle Earth SBG Kielce - czerwiec 2026 ",
+        "date": "2026-06-21",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 235,
-            "name": "Warszawa",
+            "id": 3111,
+            "name": "Kielce",
             "country": "PL"
         },
         "player_ids": [
-            "20a238b0-37e6-400b-a2a1-20935ab4cc00",
-            "3d3c9443-6720-45cd-9b05-449182fcbbde",
-            "4312b892-eb2e-491a-b14a-6f7cff1ab128",
-            "4e8fbce8-9600-4b61-af86-6731e366fce3",
-            "567ef85f-784a-4f4e-90b3-852f005c8308",
-            "62553300-be05-4e64-a57e-a9d7ea1b9e88",
-            "6df80142-0804-43f3-910e-3d51131586cf",
-            "6f641816-8973-4f1f-b906-3b33d5710be9",
-            "70681c2a-582d-4fda-8a1d-1a7d4b5e4d1d",
-            "7d79e669-7010-4328-bbf5-3f7203dddd9a",
-            "9fa82917-385d-469e-84c0-8db3e5214cd5",
-            "bbe7d7b9-232d-4b4d-a17a-5f4c72ea758b",
-            "dfae3b97-3154-43b8-a7cf-26ece499fa82",
-            "eacb0c29-8302-462e-9e47-c61d95ce5ff3"
+            "1cd9909c-5aa9-41e1-adef-adc288fad817",
+            "4190b8db-c681-4013-8495-4b3853c39ccc",
+            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
+            "7fa5ba4b-28df-44e8-a4f2-d87072e98a2b",
+            "a32b1ece-37a7-4a61-a7b1-bdc43dde0456",
+            "b9991a3f-21db-4617-833e-e0341de18725",
+            "cbfbcd40-cbf7-4546-885f-4d061496fe8c",
+            "cd36b01c-87a1-47c9-b877-a65940b24b12",
+            "d1928738-701d-4759-abe9-ff1123a28015",
+            "de531847-5760-46e8-b02d-193569efdd23",
+            "e193927e-381f-4695-ac85-685e297bb182"
         ]
     },
     {
-        "tournament_id": "4001c133-9e87-476a-ace9-12740cdf4c7f",
-        "name": "Turniej Middle-Earth SBG 615 pkt 27.06.2026 ",
-        "date": "2026-06-27",
+        "tournament_id": "ff8d737c-2f77-4e99-89bb-26c0061426b6",
+        "name": "Turniej MESBG u Gryfów | Białystok Czerwiec 2026",
+        "date": "2026-06-21",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 231,
-            "name": "Poznań",
+            "id": 222,
+            "name": "Białystok",
             "country": "PL"
         },
         "player_ids": [
-            "1ee45c59-1904-492a-816c-b21fdd702a2d",
-            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
-            "224b8d3d-7e1f-4095-853a-088883879195",
-            "4a3551b3-8b11-4138-b084-2fce3aa5c9f7",
-            "4e25c78d-dec8-4398-9d7b-0a362ecd7a96",
-            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
-            "6fbfdbec-7d0c-4900-a4a5-7bdf560ca7a2",
-            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
-            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
-            "97c5e5bc-7502-4f16-9c1b-53ead4fab5b2",
-            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
-            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
-            "e32e5e7c-8c0e-43a7-820d-0f1e1dff8296",
-            "e4d61c3c-2c1f-47b9-b585-d3b0f13db96e",
-            "ee9220cc-08cd-4cbe-be6d-1f510d91dfa6"
+            "0cdb8f5b-64ad-4000-b9fa-af97dde242cd",
+            "1403a8fb-39a4-4e2f-b6cd-5d7e334df789",
+            "2cfad443-8847-46de-a012-26ce9c087035",
+            "3da7c3c2-987d-408e-b093-18bfdeb2877a",
+            "610dd47d-893e-4d57-965f-8f813c4f235c",
+            "627d904e-046e-45b7-b7ec-d237aafc54c1",
+            "6d76fd72-4dde-4033-a747-dbfcfaf62c81",
+            "96ed6358-c4b2-4183-9a5f-2fa474d7c6f8",
+            "9f900a16-db8e-4406-b310-dd395a134112"
         ]
     },
     {
@@ -2547,49 +2682,26 @@
         ]
     },
     {
-        "tournament_id": "ff8d737c-2f77-4e99-89bb-26c0061426b6",
-        "name": "Turniej MESBG u Gryfów | Białystok Czerwiec 2026",
-        "date": "2026-06-21",
+        "tournament_id": "af6b683e-650f-4b2b-a253-305fef504c94",
+        "name": "MISTRZOSTWA TRÓJMIASTA MESBG - 625 pkt",
+        "date": "2026-06-20",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 222,
-            "name": "Białystok",
+            "id": 234,
+            "name": "Trójmiasto",
             "country": "PL"
         },
         "player_ids": [
-            "0cdb8f5b-64ad-4000-b9fa-af97dde242cd",
-            "1403a8fb-39a4-4e2f-b6cd-5d7e334df789",
-            "2cfad443-8847-46de-a012-26ce9c087035",
-            "3da7c3c2-987d-408e-b093-18bfdeb2877a",
-            "610dd47d-893e-4d57-965f-8f813c4f235c",
-            "627d904e-046e-45b7-b7ec-d237aafc54c1",
-            "6d76fd72-4dde-4033-a747-dbfcfaf62c81",
-            "96ed6358-c4b2-4183-9a5f-2fa474d7c6f8",
-            "9f900a16-db8e-4406-b310-dd395a134112"
-        ]
-    },
-    {
-        "tournament_id": "544380f8-d241-4736-ae06-661b41539bd4",
-        "name": "Turniej Middle Earth SBG Kielce - czerwiec 2026 ",
-        "date": "2026-06-21",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 3111,
-            "name": "Kielce",
-            "country": "PL"
-        },
-        "player_ids": [
-            "1cd9909c-5aa9-41e1-adef-adc288fad817",
-            "4190b8db-c681-4013-8495-4b3853c39ccc",
-            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
-            "7fa5ba4b-28df-44e8-a4f2-d87072e98a2b",
-            "a32b1ece-37a7-4a61-a7b1-bdc43dde0456",
-            "b9991a3f-21db-4617-833e-e0341de18725",
-            "cbfbcd40-cbf7-4546-885f-4d061496fe8c",
-            "cd36b01c-87a1-47c9-b877-a65940b24b12",
-            "d1928738-701d-4759-abe9-ff1123a28015",
-            "de531847-5760-46e8-b02d-193569efdd23",
-            "e193927e-381f-4695-ac85-685e297bb182"
+            "06621509-feb2-4ef5-9a05-31adb11d942c",
+            "20cda92d-c8f4-48b5-bfc5-b0fb09a52c38",
+            "29c74f70-0669-4323-b29f-319ab24a6fce",
+            "29ce8b19-a17a-4ba7-8e17-ddffe260e052",
+            "33c02a77-8b2d-4cfc-a72f-bd991ce0c950",
+            "3d9c2b85-855a-4af5-9786-5280365b2d7d",
+            "708078fa-6770-4b38-a508-7bee7d0b95a2",
+            "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec",
+            "ae24bd8f-b41a-4ac3-b17a-fee9d954595c",
+            "fb74bace-d4cf-4376-9236-976b7d637026"
         ]
     },
     {
@@ -2626,29 +2738,6 @@
             "cdd350b4-460e-4cc2-abcf-11d0373f846f",
             "e3be0c1a-33fa-4825-993f-8d84b55c47c0",
             "fc9de094-4eb1-4373-af38-1b5d3db6ca82"
-        ]
-    },
-    {
-        "tournament_id": "af6b683e-650f-4b2b-a253-305fef504c94",
-        "name": "MISTRZOSTWA TRÓJMIASTA MESBG - 625 pkt",
-        "date": "2026-06-20",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 234,
-            "name": "Trójmiasto",
-            "country": "PL"
-        },
-        "player_ids": [
-            "06621509-feb2-4ef5-9a05-31adb11d942c",
-            "20cda92d-c8f4-48b5-bfc5-b0fb09a52c38",
-            "29c74f70-0669-4323-b29f-319ab24a6fce",
-            "29ce8b19-a17a-4ba7-8e17-ddffe260e052",
-            "33c02a77-8b2d-4cfc-a72f-bd991ce0c950",
-            "3d9c2b85-855a-4af5-9786-5280365b2d7d",
-            "708078fa-6770-4b38-a508-7bee7d0b95a2",
-            "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec",
-            "ae24bd8f-b41a-4ac3-b17a-fee9d954595c",
-            "fb74bace-d4cf-4376-9236-976b7d637026"
         ]
     },
     {
@@ -2854,34 +2943,6 @@
         ]
     },
     {
-        "tournament_id": "a1bea751-f1db-4954-af86-7f87f7aed723",
-        "name": "Turniej Middle-Earth SBG 535 pkt  30.05.2026 ",
-        "date": "2026-05-30",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 231,
-            "name": "Poznań",
-            "country": "PL"
-        },
-        "player_ids": [
-            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
-            "224b8d3d-7e1f-4095-853a-088883879195",
-            "4a3551b3-8b11-4138-b084-2fce3aa5c9f7",
-            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
-            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
-            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
-            "86c5f67a-7246-4ae4-95b4-1aece76a4298",
-            "88eff5e1-e5fa-40df-ac60-dd5cb0c71bad",
-            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
-            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
-            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
-            "d02f6904-35dc-4b82-9b83-fb9fa71a8871",
-            "e32e5e7c-8c0e-43a7-820d-0f1e1dff8296",
-            "e4d61c3c-2c1f-47b9-b585-d3b0f13db96e",
-            "e99aafd2-d310-49bd-b0d5-b12b6acd1600"
-        ]
-    },
-    {
         "tournament_id": "a3c4588a-257a-4eaf-b3c4-b92806177472",
         "name": "Rybnickie Łowy - Maj",
         "date": "2026-05-30",
@@ -2914,45 +2975,31 @@
         ]
     },
     {
-        "tournament_id": "49753671-d7bf-4a8f-9853-c42d84cfffcf",
-        "name": "Turniej Middle Earth SBG Kielce - maj 2026",
-        "date": "2026-05-24",
+        "tournament_id": "a1bea751-f1db-4954-af86-7f87f7aed723",
+        "name": "Turniej Middle-Earth SBG 535 pkt  30.05.2026 ",
+        "date": "2026-05-30",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 3111,
-            "name": "Kielce",
+            "id": 231,
+            "name": "Poznań",
             "country": "PL"
         },
         "player_ids": [
-            "02e912fd-a2c2-4725-a3a6-e9d4fea52a31",
-            "1cd9909c-5aa9-41e1-adef-adc288fad817",
-            "519239b5-ff05-408c-9e2a-8d8cc2d666c1",
-            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
-            "b6f0e023-257d-472b-af43-78e56d559cae",
-            "cd36b01c-87a1-47c9-b877-a65940b24b12",
-            "ea7e3e0d-3a78-4a90-8ca4-a55e6505cf5a",
-            "f48752fd-e96a-49e3-bb78-8c12475d82ae"
-        ]
-    },
-    {
-        "tournament_id": "1e35189b-7eaf-4dfb-976d-254dc939755a",
-        "name": "Turniej MESBG u Gryfów | Białystok Maj 2026",
-        "date": "2026-05-24",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 222,
-            "name": "Białystok",
-            "country": "PL"
-        },
-        "player_ids": [
-            "0cdb8f5b-64ad-4000-b9fa-af97dde242cd",
-            "1403a8fb-39a4-4e2f-b6cd-5d7e334df789",
-            "3da7c3c2-987d-408e-b093-18bfdeb2877a",
-            "610dd47d-893e-4d57-965f-8f813c4f235c",
-            "627d904e-046e-45b7-b7ec-d237aafc54c1",
-            "6bfe026e-18ff-45b8-bbfb-57f575b6f81b",
-            "96ed6358-c4b2-4183-9a5f-2fa474d7c6f8",
-            "9f900a16-db8e-4406-b310-dd395a134112"
+            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
+            "224b8d3d-7e1f-4095-853a-088883879195",
+            "4a3551b3-8b11-4138-b084-2fce3aa5c9f7",
+            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
+            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
+            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
+            "86c5f67a-7246-4ae4-95b4-1aece76a4298",
+            "88eff5e1-e5fa-40df-ac60-dd5cb0c71bad",
+            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
+            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
+            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
+            "d02f6904-35dc-4b82-9b83-fb9fa71a8871",
+            "e32e5e7c-8c0e-43a7-820d-0f1e1dff8296",
+            "e4d61c3c-2c1f-47b9-b585-d3b0f13db96e",
+            "e99aafd2-d310-49bd-b0d5-b12b6acd1600"
         ]
     },
     {
@@ -2976,6 +3023,27 @@
             "708078fa-6770-4b38-a508-7bee7d0b95a2",
             "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec",
             "805ee8d5-3d4c-4dfa-ba93-e8f4a8949c57"
+        ]
+    },
+    {
+        "tournament_id": "1e35189b-7eaf-4dfb-976d-254dc939755a",
+        "name": "Turniej MESBG u Gryfów | Białystok Maj 2026",
+        "date": "2026-05-24",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 222,
+            "name": "Białystok",
+            "country": "PL"
+        },
+        "player_ids": [
+            "0cdb8f5b-64ad-4000-b9fa-af97dde242cd",
+            "1403a8fb-39a4-4e2f-b6cd-5d7e334df789",
+            "3da7c3c2-987d-408e-b093-18bfdeb2877a",
+            "610dd47d-893e-4d57-965f-8f813c4f235c",
+            "627d904e-046e-45b7-b7ec-d237aafc54c1",
+            "6bfe026e-18ff-45b8-bbfb-57f575b6f81b",
+            "96ed6358-c4b2-4183-9a5f-2fa474d7c6f8",
+            "9f900a16-db8e-4406-b310-dd395a134112"
         ]
     },
     {
@@ -3011,58 +3079,24 @@
         ]
     },
     {
-        "tournament_id": "2da68476-0d7f-4388-a4d9-d29a85f5c503",
-        "name": "Turniej Liga Dolnośląska - 23.05.26 - Bolter",
-        "date": "2026-05-23",
+        "tournament_id": "49753671-d7bf-4a8f-9853-c42d84cfffcf",
+        "name": "Turniej Middle Earth SBG Kielce - maj 2026",
+        "date": "2026-05-24",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 236,
-            "name": "Wrocław",
+            "id": 3111,
+            "name": "Kielce",
             "country": "PL"
         },
         "player_ids": [
-            "013435de-6dfa-4aa3-b660-b670b6a245e5",
-            "056f7659-8cee-46ca-a3ef-c14448a93dc3",
-            "289932ee-6bb1-405e-b6d8-4ff67f3a7cbe",
-            "40eca01a-ba05-4c54-afa1-205dbb9e86dc",
-            "5e87dc8e-aeb4-497b-8aa0-4f75b4c950ee",
-            "654febde-bb1a-4b5a-b14f-5991e9e806b3",
-            "6f6ad631-bb1c-4478-9430-700ff7e8271c",
-            "7783babb-c470-4763-80c7-8e6bd277ded8",
-            "9357ea2e-af38-453d-9c2f-b828d5ccdfb6",
-            "9f05193d-1c9b-426c-b9b7-06281f9f887e",
-            "a6fc8598-2a54-4bb6-bbe1-4501ff1cee61",
-            "ab63d4ea-e622-4b2d-8ad2-38b15679c94f",
-            "b7041299-2d85-4243-b6f9-f0ab903a57e6",
-            "c451779b-6172-4e1a-acbd-1b387949849d",
-            "d46af0a2-c60d-45ef-9286-540bdc4ee510",
-            "d96af431-77bb-4909-bb15-61df62e81b15",
-            "dd081a04-8bbb-4409-aed7-f6ceedf4d7d0",
-            "f3cb33ec-5288-4f97-8eff-fd9bba3516fc",
-            "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31"
-        ]
-    },
-    {
-        "tournament_id": "20cd6dcb-6d7e-4cf4-9437-56e2b3a7493d",
-        "name": "Dubelek w Matisofcie 2x350pkt",
-        "date": "2026-05-23",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 235,
-            "name": "Warszawa",
-            "country": "PL"
-        },
-        "player_ids": [
-            "1403a8fb-39a4-4e2f-b6cd-5d7e334df789",
-            "1e2ff82c-8d15-489c-bbfd-dca8a2156d20",
-            "413d2513-9a1f-4e23-8a81-a6fb12922a86",
-            "4312b892-eb2e-491a-b14a-6f7cff1ab128",
-            "4e8fbce8-9600-4b61-af86-6731e366fce3",
-            "6bfe026e-18ff-45b8-bbfb-57f575b6f81b",
-            "9164ffe3-f4fa-4b55-ae97-63b67dc6499a",
-            "9fa82917-385d-469e-84c0-8db3e5214cd5",
-            "a46fa07b-c714-4a45-88f8-742a13295b30",
-            "eacb0c29-8302-462e-9e47-c61d95ce5ff3"
+            "02e912fd-a2c2-4725-a3a6-e9d4fea52a31",
+            "1cd9909c-5aa9-41e1-adef-adc288fad817",
+            "519239b5-ff05-408c-9e2a-8d8cc2d666c1",
+            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
+            "b6f0e023-257d-472b-af43-78e56d559cae",
+            "cd36b01c-87a1-47c9-b877-a65940b24b12",
+            "ea7e3e0d-3a78-4a90-8ca4-a55e6505cf5a",
+            "f48752fd-e96a-49e3-bb78-8c12475d82ae"
         ]
     },
     {
@@ -3128,6 +3162,61 @@
             "bddd8ac9-5247-4f0a-9a17-4ac7bea1812a",
             "e3be0c1a-33fa-4825-993f-8d84b55c47c0",
             "f389357a-f3f0-4aca-b121-e0e809448b29"
+        ]
+    },
+    {
+        "tournament_id": "20cd6dcb-6d7e-4cf4-9437-56e2b3a7493d",
+        "name": "Dubelek w Matisofcie 2x350pkt",
+        "date": "2026-05-23",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 235,
+            "name": "Warszawa",
+            "country": "PL"
+        },
+        "player_ids": [
+            "1403a8fb-39a4-4e2f-b6cd-5d7e334df789",
+            "1e2ff82c-8d15-489c-bbfd-dca8a2156d20",
+            "413d2513-9a1f-4e23-8a81-a6fb12922a86",
+            "4312b892-eb2e-491a-b14a-6f7cff1ab128",
+            "4e8fbce8-9600-4b61-af86-6731e366fce3",
+            "6bfe026e-18ff-45b8-bbfb-57f575b6f81b",
+            "9164ffe3-f4fa-4b55-ae97-63b67dc6499a",
+            "9fa82917-385d-469e-84c0-8db3e5214cd5",
+            "a46fa07b-c714-4a45-88f8-742a13295b30",
+            "eacb0c29-8302-462e-9e47-c61d95ce5ff3"
+        ]
+    },
+    {
+        "tournament_id": "2da68476-0d7f-4388-a4d9-d29a85f5c503",
+        "name": "Turniej Liga Dolnośląska - 23.05.26 - Bolter",
+        "date": "2026-05-23",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 236,
+            "name": "Wrocław",
+            "country": "PL"
+        },
+        "player_ids": [
+            "013435de-6dfa-4aa3-b660-b670b6a245e5",
+            "056f7659-8cee-46ca-a3ef-c14448a93dc3",
+            "289932ee-6bb1-405e-b6d8-4ff67f3a7cbe",
+            "40eca01a-ba05-4c54-afa1-205dbb9e86dc",
+            "5e87dc8e-aeb4-497b-8aa0-4f75b4c950ee",
+            "654febde-bb1a-4b5a-b14f-5991e9e806b3",
+            "6f6ad631-bb1c-4478-9430-700ff7e8271c",
+            "7783babb-c470-4763-80c7-8e6bd277ded8",
+            "9357ea2e-af38-453d-9c2f-b828d5ccdfb6",
+            "9f05193d-1c9b-426c-b9b7-06281f9f887e",
+            "a6fc8598-2a54-4bb6-bbe1-4501ff1cee61",
+            "ab63d4ea-e622-4b2d-8ad2-38b15679c94f",
+            "b7041299-2d85-4243-b6f9-f0ab903a57e6",
+            "c451779b-6172-4e1a-acbd-1b387949849d",
+            "d46af0a2-c60d-45ef-9286-540bdc4ee510",
+            "d96af431-77bb-4909-bb15-61df62e81b15",
+            "dd081a04-8bbb-4409-aed7-f6ceedf4d7d0",
+            "f3cb33ec-5288-4f97-8eff-fd9bba3516fc",
+            "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31"
         ]
     },
     {
@@ -3402,6 +3491,43 @@
         ]
     },
     {
+        "tournament_id": "eb7459d8-9834-4795-82f3-a0bd1908ef0a",
+        "name": "SMOCZA LIGA 2026 - Turniej Middle-earth SBG - Kraków - Kwiecień - Kuźnia",
+        "date": "2026-04-25",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 228,
+            "name": "Kraków",
+            "country": "PL"
+        },
+        "player_ids": [
+            "02e912fd-a2c2-4725-a3a6-e9d4fea52a31",
+            "081b732c-68ef-4404-bf2c-b56519b96acd",
+            "095ad3bd-bb04-427f-895f-fed58fe31237",
+            "18bc28b3-714d-4a11-972d-514a54145413",
+            "22a23162-8fd8-4dcc-833c-430aafa67491",
+            "2a392470-f47d-4fff-a8b9-37d9cbbe2361",
+            "448193ff-e2b4-4650-898a-1dd8dc3fd5e1",
+            "4c85220b-667f-4d0b-b719-9c9ae145792d",
+            "639fe636-9845-4b28-8d36-0a0ea855edeb",
+            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
+            "68431330-4907-4fe2-91af-e912792c5c68",
+            "6a2a00f2-2511-49bb-abf4-034ba4382126",
+            "6e8fd6ad-52e1-4877-84dc-2fce2d7ab7da",
+            "795b46a8-5f87-4929-9f90-8af5cf04da90",
+            "8076af08-a8fe-455c-8c1a-2e5d7f2ad3eb",
+            "809fc623-68b5-4bf3-933b-81f3ab3b689f",
+            "83f6f224-a83f-4b8a-8284-e19085482720",
+            "88a0792c-284c-4c37-927d-76b33a4b87e3",
+            "b0eedad6-3e96-47d3-a85d-4d3f56d1acb3",
+            "bbbe191e-78cb-42d6-acc6-fd53718b1fd2",
+            "cb518781-9079-4152-8521-cccd862ff1d3",
+            "d6fa65f5-0af3-4f67-ab45-015c121507f0",
+            "f9ef5a6b-7fb2-4b2f-aacb-7b10bdf4e06c",
+            "feae9d4e-3e5c-465a-ad1e-b165f644f16f"
+        ]
+    },
+    {
         "tournament_id": "603255b5-c86f-4d3f-bc66-6920b6ee0c6d",
         "name": " O!RzeszCon - Challenger Middle-Earth SBG w Rzeszowie",
         "date": "2026-04-25",
@@ -3473,43 +3599,6 @@
             "e2298cc6-bfb8-4887-8d53-87101ac98cfa",
             "f0b719fd-09d6-4d2a-a87c-bd6e7fcd6990",
             "f99891d1-d482-4c43-b373-ff9a7faf530e"
-        ]
-    },
-    {
-        "tournament_id": "eb7459d8-9834-4795-82f3-a0bd1908ef0a",
-        "name": "SMOCZA LIGA 2026 - Turniej Middle-earth SBG - Kraków - Kwiecień - Kuźnia",
-        "date": "2026-04-25",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 228,
-            "name": "Kraków",
-            "country": "PL"
-        },
-        "player_ids": [
-            "02e912fd-a2c2-4725-a3a6-e9d4fea52a31",
-            "081b732c-68ef-4404-bf2c-b56519b96acd",
-            "095ad3bd-bb04-427f-895f-fed58fe31237",
-            "18bc28b3-714d-4a11-972d-514a54145413",
-            "22a23162-8fd8-4dcc-833c-430aafa67491",
-            "2a392470-f47d-4fff-a8b9-37d9cbbe2361",
-            "448193ff-e2b4-4650-898a-1dd8dc3fd5e1",
-            "4c85220b-667f-4d0b-b719-9c9ae145792d",
-            "639fe636-9845-4b28-8d36-0a0ea855edeb",
-            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
-            "68431330-4907-4fe2-91af-e912792c5c68",
-            "6a2a00f2-2511-49bb-abf4-034ba4382126",
-            "6e8fd6ad-52e1-4877-84dc-2fce2d7ab7da",
-            "795b46a8-5f87-4929-9f90-8af5cf04da90",
-            "8076af08-a8fe-455c-8c1a-2e5d7f2ad3eb",
-            "809fc623-68b5-4bf3-933b-81f3ab3b689f",
-            "83f6f224-a83f-4b8a-8284-e19085482720",
-            "88a0792c-284c-4c37-927d-76b33a4b87e3",
-            "b0eedad6-3e96-47d3-a85d-4d3f56d1acb3",
-            "bbbe191e-78cb-42d6-acc6-fd53718b1fd2",
-            "cb518781-9079-4152-8521-cccd862ff1d3",
-            "d6fa65f5-0af3-4f67-ab45-015c121507f0",
-            "f9ef5a6b-7fb2-4b2f-aacb-7b10bdf4e06c",
-            "feae9d4e-3e5c-465a-ad1e-b165f644f16f"
         ]
     },
     {
@@ -3707,6 +3796,37 @@
         ]
     },
     {
+        "tournament_id": "2abbffd5-d3c4-44c4-ac8e-607935ace5a0",
+        "name": "Turniej Liga Dolnośląska - 11.04.26 - Bolter",
+        "date": "2026-04-11",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 236,
+            "name": "Wrocław",
+            "country": "PL"
+        },
+        "player_ids": [
+            "0d619d4f-3ccd-4bb4-bac5-c953cb1fabbb",
+            "27e5fd8e-fc73-48f9-802e-3546fde22d25",
+            "337cf4cf-c3db-40f2-bccb-d9d98d3928b9",
+            "40eca01a-ba05-4c54-afa1-205dbb9e86dc",
+            "57cefe9a-fa1b-45a6-a166-3e94e0d12d49",
+            "5e87dc8e-aeb4-497b-8aa0-4f75b4c950ee",
+            "64a59e06-3985-4400-b26f-6528e57ac2d7",
+            "7783babb-c470-4763-80c7-8e6bd277ded8",
+            "780e8297-2cf1-4ac2-89bd-e9dd5ece6347",
+            "7b790eea-3a98-4741-9b30-c30e32fd3908",
+            "9357ea2e-af38-453d-9c2f-b828d5ccdfb6",
+            "9f05193d-1c9b-426c-b9b7-06281f9f887e",
+            "a10c88af-658f-4dbe-bb23-533f04cdfa24",
+            "a6fc8598-2a54-4bb6-bbe1-4501ff1cee61",
+            "ab63d4ea-e622-4b2d-8ad2-38b15679c94f",
+            "f3cb33ec-5288-4f97-8eff-fd9bba3516fc",
+            "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31",
+            "f99a3381-e709-4e72-a4f6-e9f96240c428"
+        ]
+    },
+    {
         "tournament_id": "d9d33f17-cbdc-47f8-86ed-754d793a50fa",
         "name": "LoTR w Dragonie #4",
         "date": "2026-04-11",
@@ -3785,37 +3905,6 @@
         ]
     },
     {
-        "tournament_id": "2abbffd5-d3c4-44c4-ac8e-607935ace5a0",
-        "name": "Turniej Liga Dolnośląska - 11.04.26 - Bolter",
-        "date": "2026-04-11",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 236,
-            "name": "Wrocław",
-            "country": "PL"
-        },
-        "player_ids": [
-            "0d619d4f-3ccd-4bb4-bac5-c953cb1fabbb",
-            "27e5fd8e-fc73-48f9-802e-3546fde22d25",
-            "337cf4cf-c3db-40f2-bccb-d9d98d3928b9",
-            "40eca01a-ba05-4c54-afa1-205dbb9e86dc",
-            "57cefe9a-fa1b-45a6-a166-3e94e0d12d49",
-            "5e87dc8e-aeb4-497b-8aa0-4f75b4c950ee",
-            "64a59e06-3985-4400-b26f-6528e57ac2d7",
-            "7783babb-c470-4763-80c7-8e6bd277ded8",
-            "780e8297-2cf1-4ac2-89bd-e9dd5ece6347",
-            "7b790eea-3a98-4741-9b30-c30e32fd3908",
-            "9357ea2e-af38-453d-9c2f-b828d5ccdfb6",
-            "9f05193d-1c9b-426c-b9b7-06281f9f887e",
-            "a10c88af-658f-4dbe-bb23-533f04cdfa24",
-            "a6fc8598-2a54-4bb6-bbe1-4501ff1cee61",
-            "ab63d4ea-e622-4b2d-8ad2-38b15679c94f",
-            "f3cb33ec-5288-4f97-8eff-fd9bba3516fc",
-            "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31",
-            "f99a3381-e709-4e72-a4f6-e9f96240c428"
-        ]
-    },
-    {
         "tournament_id": "681ad14d-ebee-4476-8f43-5167990192d8",
         "name": "MARCOWY Turniej Middle-Earth SBG w Rzeszowie",
         "date": "2026-03-29",
@@ -3858,30 +3947,6 @@
         ]
     },
     {
-        "tournament_id": "2826b1d4-e6f9-4f76-bb51-c8b79a60810c",
-        "name": "MirkŁodź Turniej Lokalny Middle-Earth SBG - Marzec 2026",
-        "date": "2026-03-28",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 226,
-            "name": "Łódź",
-            "country": "PL"
-        },
-        "player_ids": [
-            "19971c89-b3a4-42ef-99c8-c4892df70e0e",
-            "39e3a957-deb5-4bc2-bec3-8e584ea9b5b0",
-            "4a55491b-3a8e-47bb-8c61-85b9446dca01",
-            "4a654798-2e4f-4961-9daa-76818d5f169e",
-            "549399ee-ddad-4f74-a61d-02352b425f27",
-            "55b3019a-a7e5-4c3c-9c51-0643513d2296",
-            "73de21a8-323e-470e-8e98-8aba0d14d244",
-            "a487586e-54dd-4f57-bd18-2ab1f172ab7c",
-            "bb676a0a-ba29-4b0c-bfc4-cc5bc98995e6",
-            "c0c93d87-3a8b-4fd2-a654-f009b0226875",
-            "d49d9342-cc0c-46cc-83bf-ddd443b7aa8b"
-        ]
-    },
-    {
         "tournament_id": "301dafd1-8726-4a1c-817f-e8f2c37893dc",
         "name": "I Turniej Lokalny w Gralni u Tolkiena ",
         "date": "2026-03-28",
@@ -3918,6 +3983,30 @@
             "f405618d-668f-41b6-ad0a-41f72fa43cc9",
             "f99891d1-d482-4c43-b373-ff9a7faf530e",
             "fc60a35f-b85a-4f89-a673-8bd5a653504b"
+        ]
+    },
+    {
+        "tournament_id": "2826b1d4-e6f9-4f76-bb51-c8b79a60810c",
+        "name": "MirkŁodź Turniej Lokalny Middle-Earth SBG - Marzec 2026",
+        "date": "2026-03-28",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 226,
+            "name": "Łódź",
+            "country": "PL"
+        },
+        "player_ids": [
+            "19971c89-b3a4-42ef-99c8-c4892df70e0e",
+            "39e3a957-deb5-4bc2-bec3-8e584ea9b5b0",
+            "4a55491b-3a8e-47bb-8c61-85b9446dca01",
+            "4a654798-2e4f-4961-9daa-76818d5f169e",
+            "549399ee-ddad-4f74-a61d-02352b425f27",
+            "55b3019a-a7e5-4c3c-9c51-0643513d2296",
+            "73de21a8-323e-470e-8e98-8aba0d14d244",
+            "a487586e-54dd-4f57-bd18-2ab1f172ab7c",
+            "bb676a0a-ba29-4b0c-bfc4-cc5bc98995e6",
+            "c0c93d87-3a8b-4fd2-a654-f009b0226875",
+            "d49d9342-cc0c-46cc-83bf-ddd443b7aa8b"
         ]
     },
     {
@@ -4290,6 +4379,34 @@
         ]
     },
     {
+        "tournament_id": "9d52fc65-0334-40a7-b920-5b76492568f0",
+        "name": "Bydgoskie Starcia",
+        "date": "2026-02-28",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 224,
+            "name": "Bydgoszcz",
+            "country": "PL"
+        },
+        "player_ids": [
+            "0652fd22-7c47-4455-b080-7964135b2686",
+            "06e08db4-eeb0-41a3-9e0c-7a8d0203bc0e",
+            "14635bc2-1c4c-4902-b3cb-d4ddf5fde3f4",
+            "233d9d20-eb17-4b08-ab45-0a4a650a5b2a",
+            "6bbae723-3f56-4f46-b886-e4f179c50e93",
+            "774afb8c-8f87-46dc-823e-a82621336e4f",
+            "845884f6-55a1-45c5-99a4-83842b39aa8d",
+            "8c340f26-1543-4335-8b37-d814614b81f9",
+            "b00da356-e275-4986-a6a2-2faa1c1a9574",
+            "b9d4f4ba-0474-4f42-98c9-59207ab8dcb9",
+            "c41897f3-773e-463a-b718-819207dfd7e5",
+            "d9604cb1-9be4-4870-a49e-01dc101470ca",
+            "de165489-779b-4fe0-889e-cfa506ac6caf",
+            "dedfc2b9-4e69-452e-a9ae-35e131680cd5",
+            "fd9bb84b-6388-405b-a344-401356dab653"
+        ]
+    },
+    {
         "tournament_id": "cc952ec1-c39f-4f16-bf50-87dee47fc46e",
         "name": "SMOCZA LIGA 2026 - Turniej Middle-earth SBG - Kraków - Luty - Kuźnia",
         "date": "2026-02-28",
@@ -4339,34 +4456,6 @@
             "f9ef5a6b-7fb2-4b2f-aacb-7b10bdf4e06c",
             "fd60fbcb-36b7-4638-9d8f-4bce3e341ccf",
             "feae9d4e-3e5c-465a-ad1e-b165f644f16f"
-        ]
-    },
-    {
-        "tournament_id": "9d52fc65-0334-40a7-b920-5b76492568f0",
-        "name": "Bydgoskie Starcia",
-        "date": "2026-02-28",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 224,
-            "name": "Bydgoszcz",
-            "country": "PL"
-        },
-        "player_ids": [
-            "0652fd22-7c47-4455-b080-7964135b2686",
-            "06e08db4-eeb0-41a3-9e0c-7a8d0203bc0e",
-            "14635bc2-1c4c-4902-b3cb-d4ddf5fde3f4",
-            "233d9d20-eb17-4b08-ab45-0a4a650a5b2a",
-            "6bbae723-3f56-4f46-b886-e4f179c50e93",
-            "774afb8c-8f87-46dc-823e-a82621336e4f",
-            "845884f6-55a1-45c5-99a4-83842b39aa8d",
-            "8c340f26-1543-4335-8b37-d814614b81f9",
-            "b00da356-e275-4986-a6a2-2faa1c1a9574",
-            "b9d4f4ba-0474-4f42-98c9-59207ab8dcb9",
-            "c41897f3-773e-463a-b718-819207dfd7e5",
-            "d9604cb1-9be4-4870-a49e-01dc101470ca",
-            "de165489-779b-4fe0-889e-cfa506ac6caf",
-            "dedfc2b9-4e69-452e-a9ae-35e131680cd5",
-            "fd9bb84b-6388-405b-a344-401356dab653"
         ]
     },
     {
@@ -4430,6 +4519,74 @@
         ]
     },
     {
+        "tournament_id": "1228fb81-2355-45df-86f3-cdf1d75404a6",
+        "name": "MirkŁodź Turniej Lokalny Middle-Earth SBG - Luty 2026",
+        "date": "2026-02-21",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 226,
+            "name": "Łódź",
+            "country": "PL"
+        },
+        "player_ids": [
+            "19971c89-b3a4-42ef-99c8-c4892df70e0e",
+            "21066989-54d5-4f5b-b9f2-4ef34bb62943",
+            "24a8eb5a-5987-4821-9764-ddaaaff44824",
+            "2dcb6efc-305d-46f5-b777-32b6ba7307ce",
+            "39e3a957-deb5-4bc2-bec3-8e584ea9b5b0",
+            "3db82138-71b4-4c3b-8eae-8f6520a1408f",
+            "4090ee6d-f954-4a11-8b1e-e66c51988a85",
+            "4a55491b-3a8e-47bb-8c61-85b9446dca01",
+            "4a654798-2e4f-4961-9daa-76818d5f169e",
+            "549399ee-ddad-4f74-a61d-02352b425f27",
+            "55b3019a-a7e5-4c3c-9c51-0643513d2296",
+            "592e6817-d59d-4c9e-80b7-e9d8956362be",
+            "758ae748-3888-4bdf-b4f9-7972a8ac9948",
+            "97aa803e-6647-4017-bf90-64664159bb7a",
+            "bb676a0a-ba29-4b0c-bfc4-cc5bc98995e6",
+            "c0c93d87-3a8b-4fd2-a654-f009b0226875",
+            "d49d9342-cc0c-46cc-83bf-ddd443b7aa8b",
+            "d8c20013-b03c-48e4-bb24-3acb4aeb30e6"
+        ]
+    },
+    {
+        "tournament_id": "9178feff-f288-4692-a069-d6313d18a563",
+        "name": "Turniej Liga Dolnośląska - 21.02.26",
+        "date": "2026-02-21",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 236,
+            "name": "Wrocław",
+            "country": "PL"
+        },
+        "player_ids": [
+            "013435de-6dfa-4aa3-b660-b670b6a245e5",
+            "0d619d4f-3ccd-4bb4-bac5-c953cb1fabbb",
+            "18126e31-d169-4a78-b141-b61b9856d41c",
+            "27e5fd8e-fc73-48f9-802e-3546fde22d25",
+            "289932ee-6bb1-405e-b6d8-4ff67f3a7cbe",
+            "337cf4cf-c3db-40f2-bccb-d9d98d3928b9",
+            "40eca01a-ba05-4c54-afa1-205dbb9e86dc",
+            "57cefe9a-fa1b-45a6-a166-3e94e0d12d49",
+            "64a59e06-3985-4400-b26f-6528e57ac2d7",
+            "6f6ad631-bb1c-4478-9430-700ff7e8271c",
+            "7783babb-c470-4763-80c7-8e6bd277ded8",
+            "9357ea2e-af38-453d-9c2f-b828d5ccdfb6",
+            "9f05193d-1c9b-426c-b9b7-06281f9f887e",
+            "a5f615bb-a42a-4084-98e7-426a4b15d6ac",
+            "ab63d4ea-e622-4b2d-8ad2-38b15679c94f",
+            "ad4836af-7b5d-4389-a937-446249ae3deb",
+            "bae5de7f-387f-4f91-b62a-1ceafdaab07d",
+            "c451779b-6172-4e1a-acbd-1b387949849d",
+            "cd905d3f-c042-479b-81f6-61d3ffcc713f",
+            "d69a27be-2cfc-4695-9551-250b26795a4f",
+            "d96af431-77bb-4909-bb15-61df62e81b15",
+            "de5cbcdc-3bbc-430b-a716-53b4792437f9",
+            "f3cb33ec-5288-4f97-8eff-fd9bba3516fc",
+            "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31"
+        ]
+    },
+    {
         "tournament_id": "542270f6-037a-424d-a966-2608255f0d3a",
         "name": "Igrzyska Gier Bitewnych - turniej ME:SBG - Puławy",
         "date": "2026-02-21",
@@ -4469,37 +4626,6 @@
         ]
     },
     {
-        "tournament_id": "1228fb81-2355-45df-86f3-cdf1d75404a6",
-        "name": "MirkŁodź Turniej Lokalny Middle-Earth SBG - Luty 2026",
-        "date": "2026-02-21",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 226,
-            "name": "Łódź",
-            "country": "PL"
-        },
-        "player_ids": [
-            "19971c89-b3a4-42ef-99c8-c4892df70e0e",
-            "21066989-54d5-4f5b-b9f2-4ef34bb62943",
-            "24a8eb5a-5987-4821-9764-ddaaaff44824",
-            "2dcb6efc-305d-46f5-b777-32b6ba7307ce",
-            "39e3a957-deb5-4bc2-bec3-8e584ea9b5b0",
-            "3db82138-71b4-4c3b-8eae-8f6520a1408f",
-            "4090ee6d-f954-4a11-8b1e-e66c51988a85",
-            "4a55491b-3a8e-47bb-8c61-85b9446dca01",
-            "4a654798-2e4f-4961-9daa-76818d5f169e",
-            "549399ee-ddad-4f74-a61d-02352b425f27",
-            "55b3019a-a7e5-4c3c-9c51-0643513d2296",
-            "592e6817-d59d-4c9e-80b7-e9d8956362be",
-            "758ae748-3888-4bdf-b4f9-7972a8ac9948",
-            "97aa803e-6647-4017-bf90-64664159bb7a",
-            "bb676a0a-ba29-4b0c-bfc4-cc5bc98995e6",
-            "c0c93d87-3a8b-4fd2-a654-f009b0226875",
-            "d49d9342-cc0c-46cc-83bf-ddd443b7aa8b",
-            "d8c20013-b03c-48e4-bb24-3acb4aeb30e6"
-        ]
-    },
-    {
         "tournament_id": "d18f3a60-06fa-41ed-b7c4-2ebd6f02c259",
         "name": "Liga Śląska MESBG S26E02 - 21.02.2026 (PRE-IMP)",
         "date": "2026-02-21",
@@ -4534,43 +4660,6 @@
             "ef46c5bc-e9ab-450b-85f5-4b88323ef1b8",
             "f1de7376-0517-4de6-ae2c-953cb7ce4abe",
             "f5bcca05-14a2-4c47-8a81-379d5c4ee992"
-        ]
-    },
-    {
-        "tournament_id": "9178feff-f288-4692-a069-d6313d18a563",
-        "name": "Turniej Liga Dolnośląska - 21.02.26",
-        "date": "2026-02-21",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 236,
-            "name": "Wrocław",
-            "country": "PL"
-        },
-        "player_ids": [
-            "013435de-6dfa-4aa3-b660-b670b6a245e5",
-            "0d619d4f-3ccd-4bb4-bac5-c953cb1fabbb",
-            "18126e31-d169-4a78-b141-b61b9856d41c",
-            "27e5fd8e-fc73-48f9-802e-3546fde22d25",
-            "289932ee-6bb1-405e-b6d8-4ff67f3a7cbe",
-            "337cf4cf-c3db-40f2-bccb-d9d98d3928b9",
-            "40eca01a-ba05-4c54-afa1-205dbb9e86dc",
-            "57cefe9a-fa1b-45a6-a166-3e94e0d12d49",
-            "64a59e06-3985-4400-b26f-6528e57ac2d7",
-            "6f6ad631-bb1c-4478-9430-700ff7e8271c",
-            "7783babb-c470-4763-80c7-8e6bd277ded8",
-            "9357ea2e-af38-453d-9c2f-b828d5ccdfb6",
-            "9f05193d-1c9b-426c-b9b7-06281f9f887e",
-            "a5f615bb-a42a-4084-98e7-426a4b15d6ac",
-            "ab63d4ea-e622-4b2d-8ad2-38b15679c94f",
-            "ad4836af-7b5d-4389-a937-446249ae3deb",
-            "bae5de7f-387f-4f91-b62a-1ceafdaab07d",
-            "c451779b-6172-4e1a-acbd-1b387949849d",
-            "cd905d3f-c042-479b-81f6-61d3ffcc713f",
-            "d69a27be-2cfc-4695-9551-250b26795a4f",
-            "d96af431-77bb-4909-bb15-61df62e81b15",
-            "de5cbcdc-3bbc-430b-a716-53b4792437f9",
-            "f3cb33ec-5288-4f97-8eff-fd9bba3516fc",
-            "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31"
         ]
     },
     {
@@ -4757,27 +4846,6 @@
         ]
     },
     {
-        "tournament_id": "501e9e29-820c-4509-a261-9d0c1719391b",
-        "name": "LUTOWY Turniej Middle-Earth SBG w Rzeszowie",
-        "date": "2026-02-01",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 252,
-            "name": "Rzeszów",
-            "country": "PL"
-        },
-        "player_ids": [
-            "0117f017-2d2b-4322-910f-c7c1b3aae435",
-            "1857125d-c4f2-4a84-a26c-18ff4acbbcaf",
-            "396741ce-3694-4877-9603-fe19efd6284f",
-            "7508e7c6-6d9d-46a3-a29f-dc70f0917a46",
-            "b502a4f7-34cd-49e2-83c0-4a042153d032",
-            "b6f0e023-257d-472b-af43-78e56d559cae",
-            "b746219c-415e-46e0-8143-e8cbc9ae71d0",
-            "e2970df6-81f0-48df-89ac-2c66a06f30e7"
-        ]
-    },
-    {
         "tournament_id": "184acde0-bd31-423a-bb4a-7bcb247849f0",
         "name": "Turniej Middle-earth SBG - Kraków - Vanaheim - pre-IMW",
         "date": "2026-02-01",
@@ -4813,55 +4881,24 @@
         ]
     },
     {
-        "tournament_id": "7fe6de5d-b5aa-4700-b004-5dbf654d425a",
-        "name": "Bitwa o Bydgoszcz - lokalny turniej MESBG",
-        "date": "2026-01-31",
+        "tournament_id": "501e9e29-820c-4509-a261-9d0c1719391b",
+        "name": "LUTOWY Turniej Middle-Earth SBG w Rzeszowie",
+        "date": "2026-02-01",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 224,
-            "name": "Bydgoszcz",
+            "id": 252,
+            "name": "Rzeszów",
             "country": "PL"
         },
         "player_ids": [
-            "0652fd22-7c47-4455-b080-7964135b2686",
-            "06e08db4-eeb0-41a3-9e0c-7a8d0203bc0e",
-            "28c871c7-58c7-4a4c-95fb-609b8359d6c9",
-            "3d714876-1192-47cf-a91e-7158e7e6c608",
-            "774afb8c-8f87-46dc-823e-a82621336e4f",
-            "845884f6-55a1-45c5-99a4-83842b39aa8d",
-            "c0e5c936-b855-43d8-aa70-0fd1a8ab470e",
-            "c41897f3-773e-463a-b718-819207dfd7e5",
-            "d9604cb1-9be4-4870-a49e-01dc101470ca",
-            "f05d7ac4-d23a-42f6-9776-b213e9bc38e2"
-        ]
-    },
-    {
-        "tournament_id": "c8959a46-29ab-4606-9c5d-b46f1a72dfb4",
-        "name": "Middle-Earth SBG Turniej w STREFIE - 613 pkt",
-        "date": "2026-01-31",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 223,
-            "name": "Bielsko-biała",
-            "country": "PL"
-        },
-        "player_ids": [
-            "0d4776d9-63a3-4ffe-989f-ca6e8925fa18",
-            "0ea615d7-7285-47d5-a289-2923c695743c",
-            "26e6a6e5-8ef2-4c08-8e4f-b89566241f24",
-            "36fdf4fc-bc11-48ba-895e-fbee306a7dbe",
-            "4edd7b4a-f5e4-4136-9363-aa93d7e9b8e3",
-            "6445631f-8a0d-441f-873a-398d8e99ae86",
-            "83253c68-f02c-46cf-86c7-4e574c79154b",
-            "8cf73c83-a3a1-4dd6-8882-e8dd30912ab1",
-            "9aa518b2-55c0-4256-81fb-8a37c9451c39",
-            "afd30454-c10b-46ef-a6f0-ec1f300a8a6f",
-            "b443bdaf-6c91-40ca-a80f-57f61aefd0ac",
-            "bb2a8efe-f745-4f44-94ee-831d41404935",
-            "bcef8b98-d13e-41a3-a8d0-86063d765955",
-            "bddd8ac9-5247-4f0a-9a17-4ac7bea1812a",
-            "cdd350b4-460e-4cc2-abcf-11d0373f846f",
-            "e3be0c1a-33fa-4825-993f-8d84b55c47c0"
+            "0117f017-2d2b-4322-910f-c7c1b3aae435",
+            "1857125d-c4f2-4a84-a26c-18ff4acbbcaf",
+            "396741ce-3694-4877-9603-fe19efd6284f",
+            "7508e7c6-6d9d-46a3-a29f-dc70f0917a46",
+            "b502a4f7-34cd-49e2-83c0-4a042153d032",
+            "b6f0e023-257d-472b-af43-78e56d559cae",
+            "b746219c-415e-46e0-8143-e8cbc9ae71d0",
+            "e2970df6-81f0-48df-89ac-2c66a06f30e7"
         ]
     },
     {
@@ -4897,60 +4934,55 @@
         ]
     },
     {
-        "tournament_id": "c094e677-9e08-4f28-8358-1ad19f31e71e",
-        "name": "Turniej Middle-Earth SBG 485 pkt - 24.01.2025",
-        "date": "2026-01-24",
+        "tournament_id": "c8959a46-29ab-4606-9c5d-b46f1a72dfb4",
+        "name": "Middle-Earth SBG Turniej w STREFIE - 613 pkt",
+        "date": "2026-01-31",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 231,
-            "name": "Poznań",
+            "id": 223,
+            "name": "Bielsko-biała",
             "country": "PL"
         },
         "player_ids": [
-            "1ee45c59-1904-492a-816c-b21fdd702a2d",
-            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
-            "224b8d3d-7e1f-4095-853a-088883879195",
-            "2e43426e-f985-4550-b47b-6d881ac500f5",
-            "4a3551b3-8b11-4138-b084-2fce3aa5c9f7",
-            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
-            "4e25c78d-dec8-4398-9d7b-0a362ecd7a96",
-            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
-            "5d7fc271-b24c-4d21-a3c2-88794f879f3f",
-            "5f6a7ffa-1a94-4176-a2f0-42f18d04a39e",
-            "6fbfdbec-7d0c-4900-a4a5-7bdf560ca7a2",
-            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
-            "90833c00-49ca-4b47-9870-220cd7d349a5",
-            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
-            "93d647e6-e5b4-4797-8941-dcfb38fd8b6e",
-            "9e46a717-10cb-4554-92b7-a0dc972f3571",
-            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
-            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
-            "c6592721-9d53-40f9-b982-0b08fab710b9",
-            "e0392558-e263-4874-b380-e33152fcecbe",
-            "e6502515-9c26-4676-9470-1e0ed9cf34e8",
-            "e99aafd2-d310-49bd-b0d5-b12b6acd1600",
-            "ee9220cc-08cd-4cbe-be6d-1f510d91dfa6"
+            "0d4776d9-63a3-4ffe-989f-ca6e8925fa18",
+            "0ea615d7-7285-47d5-a289-2923c695743c",
+            "26e6a6e5-8ef2-4c08-8e4f-b89566241f24",
+            "36fdf4fc-bc11-48ba-895e-fbee306a7dbe",
+            "4edd7b4a-f5e4-4136-9363-aa93d7e9b8e3",
+            "6445631f-8a0d-441f-873a-398d8e99ae86",
+            "83253c68-f02c-46cf-86c7-4e574c79154b",
+            "8cf73c83-a3a1-4dd6-8882-e8dd30912ab1",
+            "9aa518b2-55c0-4256-81fb-8a37c9451c39",
+            "afd30454-c10b-46ef-a6f0-ec1f300a8a6f",
+            "b443bdaf-6c91-40ca-a80f-57f61aefd0ac",
+            "bb2a8efe-f745-4f44-94ee-831d41404935",
+            "bcef8b98-d13e-41a3-a8d0-86063d765955",
+            "bddd8ac9-5247-4f0a-9a17-4ac7bea1812a",
+            "cdd350b4-460e-4cc2-abcf-11d0373f846f",
+            "e3be0c1a-33fa-4825-993f-8d84b55c47c0"
         ]
     },
     {
-        "tournament_id": "bb79f6eb-437f-4de2-8228-8d540ad64eec",
-        "name": "Turniej Middle-earth SBG w Nowym Sączu ",
-        "date": "2026-01-24",
+        "tournament_id": "7fe6de5d-b5aa-4700-b004-5dbf654d425a",
+        "name": "Bitwa o Bydgoszcz - lokalny turniej MESBG",
+        "date": "2026-01-31",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 3175,
-            "name": "Nowy Sącz",
+            "id": 224,
+            "name": "Bydgoszcz",
             "country": "PL"
         },
         "player_ids": [
-            "24a267fb-e04e-436d-9858-d39a88afbabf",
-            "378171c3-39de-4dc7-b19a-e839e8825dd8",
-            "3a32d6af-eb5c-44e7-aa84-0e30d020bd7c",
-            "3dc0ab31-c999-4c4d-94c8-abd2cf96625f",
-            "47a7936d-530e-4e10-8518-5a51bbe3ff41",
-            "9730c0d9-6fc7-4ec3-b815-b6dd86d3a474",
-            "9bc82a93-64b4-4eaf-bb8e-8e56091839d2",
-            "d1dfe7f8-b83a-4e0b-8d34-45c1e7e2db4b"
+            "0652fd22-7c47-4455-b080-7964135b2686",
+            "06e08db4-eeb0-41a3-9e0c-7a8d0203bc0e",
+            "28c871c7-58c7-4a4c-95fb-609b8359d6c9",
+            "3d714876-1192-47cf-a91e-7158e7e6c608",
+            "774afb8c-8f87-46dc-823e-a82621336e4f",
+            "845884f6-55a1-45c5-99a4-83842b39aa8d",
+            "c0e5c936-b855-43d8-aa70-0fd1a8ab470e",
+            "c41897f3-773e-463a-b718-819207dfd7e5",
+            "d9604cb1-9be4-4870-a49e-01dc101470ca",
+            "f05d7ac4-d23a-42f6-9776-b213e9bc38e2"
         ]
     },
     {
@@ -4995,29 +5027,60 @@
         ]
     },
     {
-        "tournament_id": "4709f475-3af2-4c8f-8f24-bc3ec491c1b5",
-        "name": "TRÓJMIASTO MESBG LOKAL - 613 pkt",
-        "date": "2026-01-18",
+        "tournament_id": "bb79f6eb-437f-4de2-8228-8d540ad64eec",
+        "name": "Turniej Middle-earth SBG w Nowym Sączu ",
+        "date": "2026-01-24",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 234,
-            "name": "Trójmiasto",
+            "id": 3175,
+            "name": "Nowy Sącz",
             "country": "PL"
         },
         "player_ids": [
-            "06621509-feb2-4ef5-9a05-31adb11d942c",
-            "116f583a-1962-4cfe-8f7b-dc3fc001ea7a",
-            "20cda92d-c8f4-48b5-bfc5-b0fb09a52c38",
-            "33c02a77-8b2d-4cfc-a72f-bd991ce0c950",
-            "3c31c04c-a1ca-4b00-92dc-d33f3841073e",
-            "3d9c2b85-855a-4af5-9786-5280365b2d7d",
-            "470fc02d-690f-4bf0-8ea9-33a7fad1f0ed",
-            "63a607ad-0eeb-4438-a6f7-2a0e12bec850",
-            "6d76fd72-4dde-4033-a747-dbfcfaf62c81",
-            "708078fa-6770-4b38-a508-7bee7d0b95a2",
-            "7db60bf3-1d9f-4ce6-8b5d-32e66d16000d",
-            "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec",
-            "9d72f208-6933-4843-8bb1-074d485e0e76"
+            "24a267fb-e04e-436d-9858-d39a88afbabf",
+            "378171c3-39de-4dc7-b19a-e839e8825dd8",
+            "3a32d6af-eb5c-44e7-aa84-0e30d020bd7c",
+            "3dc0ab31-c999-4c4d-94c8-abd2cf96625f",
+            "47a7936d-530e-4e10-8518-5a51bbe3ff41",
+            "9730c0d9-6fc7-4ec3-b815-b6dd86d3a474",
+            "9bc82a93-64b4-4eaf-bb8e-8e56091839d2",
+            "d1dfe7f8-b83a-4e0b-8d34-45c1e7e2db4b"
+        ]
+    },
+    {
+        "tournament_id": "c094e677-9e08-4f28-8358-1ad19f31e71e",
+        "name": "Turniej Middle-Earth SBG 485 pkt - 24.01.2025",
+        "date": "2026-01-24",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 231,
+            "name": "Poznań",
+            "country": "PL"
+        },
+        "player_ids": [
+            "1ee45c59-1904-492a-816c-b21fdd702a2d",
+            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
+            "224b8d3d-7e1f-4095-853a-088883879195",
+            "2e43426e-f985-4550-b47b-6d881ac500f5",
+            "4a3551b3-8b11-4138-b084-2fce3aa5c9f7",
+            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
+            "4e25c78d-dec8-4398-9d7b-0a362ecd7a96",
+            "583da22c-2bcc-451a-9bd2-f1014dbbedc2",
+            "5d7fc271-b24c-4d21-a3c2-88794f879f3f",
+            "5f6a7ffa-1a94-4176-a2f0-42f18d04a39e",
+            "6fbfdbec-7d0c-4900-a4a5-7bdf560ca7a2",
+            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
+            "90833c00-49ca-4b47-9870-220cd7d349a5",
+            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
+            "93d647e6-e5b4-4797-8941-dcfb38fd8b6e",
+            "9e46a717-10cb-4554-92b7-a0dc972f3571",
+            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
+            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
+            "c6592721-9d53-40f9-b982-0b08fab710b9",
+            "e0392558-e263-4874-b380-e33152fcecbe",
+            "e6502515-9c26-4676-9470-1e0ed9cf34e8",
+            "e99aafd2-d310-49bd-b0d5-b12b6acd1600",
+            "ee9220cc-08cd-4cbe-be6d-1f510d91dfa6"
         ]
     },
     {
@@ -5131,6 +5194,32 @@
             "f1143858-3e87-4afe-807d-f33f21de6d7e",
             "f6f2e7ef-8125-4bd0-90cb-7e6220d6af31",
             "fe2829dd-d3d5-4397-9c63-f65a285aba6e"
+        ]
+    },
+    {
+        "tournament_id": "4709f475-3af2-4c8f-8f24-bc3ec491c1b5",
+        "name": "TRÓJMIASTO MESBG LOKAL - 613 pkt",
+        "date": "2026-01-18",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 234,
+            "name": "Trójmiasto",
+            "country": "PL"
+        },
+        "player_ids": [
+            "06621509-feb2-4ef5-9a05-31adb11d942c",
+            "116f583a-1962-4cfe-8f7b-dc3fc001ea7a",
+            "20cda92d-c8f4-48b5-bfc5-b0fb09a52c38",
+            "33c02a77-8b2d-4cfc-a72f-bd991ce0c950",
+            "3c31c04c-a1ca-4b00-92dc-d33f3841073e",
+            "3d9c2b85-855a-4af5-9786-5280365b2d7d",
+            "470fc02d-690f-4bf0-8ea9-33a7fad1f0ed",
+            "63a607ad-0eeb-4438-a6f7-2a0e12bec850",
+            "6d76fd72-4dde-4033-a747-dbfcfaf62c81",
+            "708078fa-6770-4b38-a508-7bee7d0b95a2",
+            "7db60bf3-1d9f-4ce6-8b5d-32e66d16000d",
+            "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec",
+            "9d72f208-6933-4843-8bb1-074d485e0e76"
         ]
     },
     {
@@ -5265,29 +5354,6 @@
         ]
     },
     {
-        "tournament_id": "93fe1a4b-1bd7-4f1e-b2b8-6b3be2f511c4",
-        "name": "STYCZNIOWY Turniej Middle-Earth SBG w Rzeszowie",
-        "date": "2026-01-04",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 252,
-            "name": "Rzeszów",
-            "country": "PL"
-        },
-        "player_ids": [
-            "0117f017-2d2b-4322-910f-c7c1b3aae435",
-            "02e912fd-a2c2-4725-a3a6-e9d4fea52a31",
-            "1857125d-c4f2-4a84-a26c-18ff4acbbcaf",
-            "1e4b9bdf-6062-4736-aef3-52bc568f8803",
-            "2f93e352-e82d-44fc-9695-523112d5471e",
-            "7508e7c6-6d9d-46a3-a29f-dc70f0917a46",
-            "9f838a1a-8b9b-4c57-9faa-251f6768a5e9",
-            "b1bfbaa2-786c-45b9-ae49-2d3958b91304",
-            "b746219c-415e-46e0-8143-e8cbc9ae71d0",
-            "e2970df6-81f0-48df-89ac-2c66a06f30e7"
-        ]
-    },
-    {
         "tournament_id": "69f505f4-dcae-43db-a98b-acfb29241ecf",
         "name": "TRÓJMIASTO MISTRZOSTWA PÓŁNOCY - 725 pkt NIRNAETH ARNOEDIAD",
         "date": "2026-01-04",
@@ -5332,6 +5398,29 @@
         ]
     },
     {
+        "tournament_id": "93fe1a4b-1bd7-4f1e-b2b8-6b3be2f511c4",
+        "name": "STYCZNIOWY Turniej Middle-Earth SBG w Rzeszowie",
+        "date": "2026-01-04",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 252,
+            "name": "Rzeszów",
+            "country": "PL"
+        },
+        "player_ids": [
+            "0117f017-2d2b-4322-910f-c7c1b3aae435",
+            "02e912fd-a2c2-4725-a3a6-e9d4fea52a31",
+            "1857125d-c4f2-4a84-a26c-18ff4acbbcaf",
+            "1e4b9bdf-6062-4736-aef3-52bc568f8803",
+            "2f93e352-e82d-44fc-9695-523112d5471e",
+            "7508e7c6-6d9d-46a3-a29f-dc70f0917a46",
+            "9f838a1a-8b9b-4c57-9faa-251f6768a5e9",
+            "b1bfbaa2-786c-45b9-ae49-2d3958b91304",
+            "b746219c-415e-46e0-8143-e8cbc9ae71d0",
+            "e2970df6-81f0-48df-89ac-2c66a06f30e7"
+        ]
+    },
+    {
         "tournament_id": "1ad9f034-ed6a-41f0-a8d8-86dd4be90d69",
         "name": "TRÓJMIASTO MESBG TURNIEJ LOKALNY 450 PKT",
         "date": "2025-12-28",
@@ -5354,41 +5443,6 @@
             "708078fa-6770-4b38-a508-7bee7d0b95a2",
             "7db60bf3-1d9f-4ce6-8b5d-32e66d16000d",
             "7e2ec8ee-a77d-46c4-952a-aa8f006ba9ec"
-        ]
-    },
-    {
-        "tournament_id": "75c98ac6-00cb-4183-86c3-4275f59437ab",
-        "name": "ostatni turniej Middle Earth Strategy Battle game w roku 2025",
-        "date": "2025-12-27",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 224,
-            "name": "Bydgoszcz",
-            "country": "PL"
-        },
-        "player_ids": [
-            "04157463-fdd9-444e-9746-c3e42e688e80",
-            "0652fd22-7c47-4455-b080-7964135b2686",
-            "06bd3500-012a-4f24-b8f5-058fd54364af",
-            "06e08db4-eeb0-41a3-9e0c-7a8d0203bc0e",
-            "1d0e1a17-738b-4e64-8c0a-1bf6625a6987",
-            "3d714876-1192-47cf-a91e-7158e7e6c608",
-            "4d057d0a-bf12-4fbc-af54-24d0e7959cd0",
-            "6bbae723-3f56-4f46-b886-e4f179c50e93",
-            "745394b8-b635-4bfa-8ac6-44534e32a648",
-            "774afb8c-8f87-46dc-823e-a82621336e4f",
-            "8160bffd-9a46-406a-bd50-0f2208cc2c79",
-            "845884f6-55a1-45c5-99a4-83842b39aa8d",
-            "8c340f26-1543-4335-8b37-d814614b81f9",
-            "a7f6afd7-7e8e-4a00-a3ba-fc637ca964fd",
-            "aeb64f70-9113-4def-9783-a8baac87ee39",
-            "c0e5c936-b855-43d8-aa70-0fd1a8ab470e",
-            "d77ff50e-bfae-4794-8794-8ed0b0092b57",
-            "d9604cb1-9be4-4870-a49e-01dc101470ca",
-            "de165489-779b-4fe0-889e-cfa506ac6caf",
-            "dedfc2b9-4e69-452e-a9ae-35e131680cd5",
-            "f05d7ac4-d23a-42f6-9776-b213e9bc38e2",
-            "fd9bb84b-6388-405b-a344-401356dab653"
         ]
     },
     {
@@ -5463,61 +5517,38 @@
         ]
     },
     {
-        "tournament_id": "ea0efc38-66ab-4dc0-95a4-a3ffbf35bf31",
-        "name": "I Oxfordzki Szkolny Turniej w Middle-earth SBG! ",
-        "date": "2025-12-20",
+        "tournament_id": "75c98ac6-00cb-4183-86c3-4275f59437ab",
+        "name": "ostatni turniej Middle Earth Strategy Battle game w roku 2025",
+        "date": "2025-12-27",
         "tournament_type": "LOKAL",
         "city": {
-            "id": 223,
-            "name": "Bielsko-biała",
+            "id": 224,
+            "name": "Bydgoszcz",
             "country": "PL"
         },
         "player_ids": [
-            "0d4776d9-63a3-4ffe-989f-ca6e8925fa18",
-            "26e6a6e5-8ef2-4c08-8e4f-b89566241f24",
-            "3c04607e-c9ba-4842-a2d4-11817bdc5927",
-            "414fda48-9033-4287-8354-97a00a0f05f7",
-            "7129c934-aacc-4988-9527-976c04e381ac",
-            "7918000f-f66c-4750-b2c6-3277bc3bfcd3",
-            "83253c68-f02c-46cf-86c7-4e574c79154b",
-            "869300c0-1611-4a41-84e8-bb7e3afa22f9",
-            "b443bdaf-6c91-40ca-a80f-57f61aefd0ac",
-            "bb2a8efe-f745-4f44-94ee-831d41404935",
-            "cac86e2c-37c8-48e2-a085-c23de0f1bee2",
-            "cdd350b4-460e-4cc2-abcf-11d0373f846f",
-            "e3be0c1a-33fa-4825-993f-8d84b55c47c0",
-            "f389357a-f3f0-4aca-b121-e0e809448b29"
-        ]
-    },
-    {
-        "tournament_id": "f6b13f80-166e-4934-a18b-7169acd36019",
-        "name": "Turniej Middle-earth SBG - Kraków - Grudzień - Vanaheim - parowy",
-        "date": "2025-12-20",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 228,
-            "name": "Kraków",
-            "country": "PL"
-        },
-        "player_ids": [
-            "081b732c-68ef-4404-bf2c-b56519b96acd",
-            "0ad1e880-3db6-4577-84e8-1f7bb3702572",
-            "18bc28b3-714d-4a11-972d-514a54145413",
-            "22a23162-8fd8-4dcc-833c-430aafa67491",
-            "24a267fb-e04e-436d-9858-d39a88afbabf",
-            "2a392470-f47d-4fff-a8b9-37d9cbbe2361",
-            "3095fe86-18e4-4b0b-a307-f5b638304cb5",
-            "4c85220b-667f-4d0b-b719-9c9ae145792d",
-            "5ff049eb-83e0-4597-8f28-9294cd0f1b9b",
-            "6e8fd6ad-52e1-4877-84dc-2fce2d7ab7da",
-            "7825ed24-d5e7-4e12-b627-23c81c278c00",
-            "7fa5ba4b-28df-44e8-a4f2-d87072e98a2b",
-            "9da2af4f-72f3-41ac-94ab-f4d0f86de13d",
-            "a1809942-e6cc-45fe-a56a-7cd147c2d690",
-            "a812e910-ff41-480d-bf0d-9324ca8c9dbe",
-            "c70f135f-cff3-481e-b4de-25725df57a2c",
-            "f9ef5a6b-7fb2-4b2f-aacb-7b10bdf4e06c",
-            "feae9d4e-3e5c-465a-ad1e-b165f644f16f"
+            "04157463-fdd9-444e-9746-c3e42e688e80",
+            "0652fd22-7c47-4455-b080-7964135b2686",
+            "06bd3500-012a-4f24-b8f5-058fd54364af",
+            "06e08db4-eeb0-41a3-9e0c-7a8d0203bc0e",
+            "1d0e1a17-738b-4e64-8c0a-1bf6625a6987",
+            "3d714876-1192-47cf-a91e-7158e7e6c608",
+            "4d057d0a-bf12-4fbc-af54-24d0e7959cd0",
+            "6bbae723-3f56-4f46-b886-e4f179c50e93",
+            "745394b8-b635-4bfa-8ac6-44534e32a648",
+            "774afb8c-8f87-46dc-823e-a82621336e4f",
+            "8160bffd-9a46-406a-bd50-0f2208cc2c79",
+            "845884f6-55a1-45c5-99a4-83842b39aa8d",
+            "8c340f26-1543-4335-8b37-d814614b81f9",
+            "a7f6afd7-7e8e-4a00-a3ba-fc637ca964fd",
+            "aeb64f70-9113-4def-9783-a8baac87ee39",
+            "c0e5c936-b855-43d8-aa70-0fd1a8ab470e",
+            "d77ff50e-bfae-4794-8794-8ed0b0092b57",
+            "d9604cb1-9be4-4870-a49e-01dc101470ca",
+            "de165489-779b-4fe0-889e-cfa506ac6caf",
+            "dedfc2b9-4e69-452e-a9ae-35e131680cd5",
+            "f05d7ac4-d23a-42f6-9776-b213e9bc38e2",
+            "fd9bb84b-6388-405b-a344-401356dab653"
         ]
     },
     {
@@ -5555,6 +5586,64 @@
         ]
     },
     {
+        "tournament_id": "f6b13f80-166e-4934-a18b-7169acd36019",
+        "name": "Turniej Middle-earth SBG - Kraków - Grudzień - Vanaheim - parowy",
+        "date": "2025-12-20",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 228,
+            "name": "Kraków",
+            "country": "PL"
+        },
+        "player_ids": [
+            "081b732c-68ef-4404-bf2c-b56519b96acd",
+            "0ad1e880-3db6-4577-84e8-1f7bb3702572",
+            "18bc28b3-714d-4a11-972d-514a54145413",
+            "22a23162-8fd8-4dcc-833c-430aafa67491",
+            "24a267fb-e04e-436d-9858-d39a88afbabf",
+            "2a392470-f47d-4fff-a8b9-37d9cbbe2361",
+            "3095fe86-18e4-4b0b-a307-f5b638304cb5",
+            "4c85220b-667f-4d0b-b719-9c9ae145792d",
+            "5ff049eb-83e0-4597-8f28-9294cd0f1b9b",
+            "6e8fd6ad-52e1-4877-84dc-2fce2d7ab7da",
+            "7825ed24-d5e7-4e12-b627-23c81c278c00",
+            "7fa5ba4b-28df-44e8-a4f2-d87072e98a2b",
+            "9da2af4f-72f3-41ac-94ab-f4d0f86de13d",
+            "a1809942-e6cc-45fe-a56a-7cd147c2d690",
+            "a812e910-ff41-480d-bf0d-9324ca8c9dbe",
+            "c70f135f-cff3-481e-b4de-25725df57a2c",
+            "f9ef5a6b-7fb2-4b2f-aacb-7b10bdf4e06c",
+            "feae9d4e-3e5c-465a-ad1e-b165f644f16f"
+        ]
+    },
+    {
+        "tournament_id": "ea0efc38-66ab-4dc0-95a4-a3ffbf35bf31",
+        "name": "I Oxfordzki Szkolny Turniej w Middle-earth SBG! ",
+        "date": "2025-12-20",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 223,
+            "name": "Bielsko-biała",
+            "country": "PL"
+        },
+        "player_ids": [
+            "0d4776d9-63a3-4ffe-989f-ca6e8925fa18",
+            "26e6a6e5-8ef2-4c08-8e4f-b89566241f24",
+            "3c04607e-c9ba-4842-a2d4-11817bdc5927",
+            "414fda48-9033-4287-8354-97a00a0f05f7",
+            "7129c934-aacc-4988-9527-976c04e381ac",
+            "7918000f-f66c-4750-b2c6-3277bc3bfcd3",
+            "83253c68-f02c-46cf-86c7-4e574c79154b",
+            "869300c0-1611-4a41-84e8-bb7e3afa22f9",
+            "b443bdaf-6c91-40ca-a80f-57f61aefd0ac",
+            "bb2a8efe-f745-4f44-94ee-831d41404935",
+            "cac86e2c-37c8-48e2-a085-c23de0f1bee2",
+            "cdd350b4-460e-4cc2-abcf-11d0373f846f",
+            "e3be0c1a-33fa-4825-993f-8d84b55c47c0",
+            "f389357a-f3f0-4aca-b121-e0e809448b29"
+        ]
+    },
+    {
         "tournament_id": "137e4312-73c0-4cc5-864d-2129c0e07cbb",
         "name": "Turniej Middle-Earth SBG w Rzeszowie",
         "date": "2025-12-14",
@@ -5579,83 +5668,6 @@
             "b746219c-415e-46e0-8143-e8cbc9ae71d0",
             "c835422a-30a3-4c32-b3c7-e4adf534f128",
             "e98a4dbf-6472-4198-b6b7-1b672e759927"
-        ]
-    },
-    {
-        "tournament_id": "cf572200-c28e-4ddb-bbbd-faf7cf2f24dd",
-        "name": "Turniej Middle-Earth SBG - 702 p. 13.12.2025 ",
-        "date": "2025-12-13",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 231,
-            "name": "Poznań",
-            "country": "PL"
-        },
-        "player_ids": [
-            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
-            "224b8d3d-7e1f-4095-853a-088883879195",
-            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
-            "4e25c78d-dec8-4398-9d7b-0a362ecd7a96",
-            "5d7fc271-b24c-4d21-a3c2-88794f879f3f",
-            "6fbfdbec-7d0c-4900-a4a5-7bdf560ca7a2",
-            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
-            "88eff5e1-e5fa-40df-ac60-dd5cb0c71bad",
-            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
-            "97c5e5bc-7502-4f16-9c1b-53ead4fab5b2",
-            "9c7ddcbf-c6ea-49a5-929a-58dfc77250b8",
-            "9e5a191c-e93a-436d-b7b0-95d223dd6e2e",
-            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
-            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
-            "e0392558-e263-4874-b380-e33152fcecbe",
-            "ee9220cc-08cd-4cbe-be6d-1f510d91dfa6"
-        ]
-    },
-    {
-        "tournament_id": "e95d4b5b-a7c3-4f10-ba2f-3be124d9cf7e",
-        "name": "LOTR/ME SBG wraca do Dragona",
-        "date": "2025-12-13",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 235,
-            "name": "Warszawa",
-            "country": "PL"
-        },
-        "player_ids": [
-            "4312b892-eb2e-491a-b14a-6f7cff1ab128",
-            "49fc7527-e872-4d16-ae41-bcf212832c63",
-            "567ef85f-784a-4f4e-90b3-852f005c8308",
-            "6f641816-8973-4f1f-b906-3b33d5710be9",
-            "71f045ad-ce24-4e8b-865a-1dc0f634a42d",
-            "7ca2b5ee-c648-4e98-bcba-50d159612ecc",
-            "7d79e669-7010-4328-bbf5-3f7203dddd9a",
-            "b03d290f-0f50-4b79-a0e7-a6bad8e16b2f",
-            "eacb0c29-8302-462e-9e47-c61d95ce5ff3",
-            "f99891d1-d482-4c43-b373-ff9a7faf530e"
-        ]
-    },
-    {
-        "tournament_id": "ac481e37-5906-4ebd-a8c8-3520347742a5",
-        "name": "MirkŁódź Turniej Lokalny DOUBLES Middle-Earth SBG - Grudzień 2025",
-        "date": "2025-12-13",
-        "tournament_type": "LOKAL",
-        "city": {
-            "id": 226,
-            "name": "Łódź",
-            "country": "PL"
-        },
-        "player_ids": [
-            "2dcb6efc-305d-46f5-b777-32b6ba7307ce",
-            "4a654798-2e4f-4961-9daa-76818d5f169e",
-            "549399ee-ddad-4f74-a61d-02352b425f27",
-            "55b3019a-a7e5-4c3c-9c51-0643513d2296",
-            "592e6817-d59d-4c9e-80b7-e9d8956362be",
-            "6bbae723-3f56-4f46-b886-e4f179c50e93",
-            "758ae748-3888-4bdf-b4f9-7972a8ac9948",
-            "774afb8c-8f87-46dc-823e-a82621336e4f",
-            "7c58612c-6b48-4ed3-b175-7f04a5269ff0",
-            "a7f6afd7-7e8e-4a00-a3ba-fc637ca964fd",
-            "a845e769-f18f-406a-b246-1e6462a8f370",
-            "bb676a0a-ba29-4b0c-bfc4-cc5bc98995e6"
         ]
     },
     {
@@ -5686,6 +5698,83 @@
             "cd36b01c-87a1-47c9-b877-a65940b24b12",
             "ef46c5bc-e9ab-450b-85f5-4b88323ef1b8",
             "f1143858-3e87-4afe-807d-f33f21de6d7e"
+        ]
+    },
+    {
+        "tournament_id": "ac481e37-5906-4ebd-a8c8-3520347742a5",
+        "name": "MirkŁódź Turniej Lokalny DOUBLES Middle-Earth SBG - Grudzień 2025",
+        "date": "2025-12-13",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 226,
+            "name": "Łódź",
+            "country": "PL"
+        },
+        "player_ids": [
+            "2dcb6efc-305d-46f5-b777-32b6ba7307ce",
+            "4a654798-2e4f-4961-9daa-76818d5f169e",
+            "549399ee-ddad-4f74-a61d-02352b425f27",
+            "55b3019a-a7e5-4c3c-9c51-0643513d2296",
+            "592e6817-d59d-4c9e-80b7-e9d8956362be",
+            "6bbae723-3f56-4f46-b886-e4f179c50e93",
+            "758ae748-3888-4bdf-b4f9-7972a8ac9948",
+            "774afb8c-8f87-46dc-823e-a82621336e4f",
+            "7c58612c-6b48-4ed3-b175-7f04a5269ff0",
+            "a7f6afd7-7e8e-4a00-a3ba-fc637ca964fd",
+            "a845e769-f18f-406a-b246-1e6462a8f370",
+            "bb676a0a-ba29-4b0c-bfc4-cc5bc98995e6"
+        ]
+    },
+    {
+        "tournament_id": "e95d4b5b-a7c3-4f10-ba2f-3be124d9cf7e",
+        "name": "LOTR/ME SBG wraca do Dragona",
+        "date": "2025-12-13",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 235,
+            "name": "Warszawa",
+            "country": "PL"
+        },
+        "player_ids": [
+            "4312b892-eb2e-491a-b14a-6f7cff1ab128",
+            "49fc7527-e872-4d16-ae41-bcf212832c63",
+            "567ef85f-784a-4f4e-90b3-852f005c8308",
+            "6f641816-8973-4f1f-b906-3b33d5710be9",
+            "71f045ad-ce24-4e8b-865a-1dc0f634a42d",
+            "7ca2b5ee-c648-4e98-bcba-50d159612ecc",
+            "7d79e669-7010-4328-bbf5-3f7203dddd9a",
+            "b03d290f-0f50-4b79-a0e7-a6bad8e16b2f",
+            "eacb0c29-8302-462e-9e47-c61d95ce5ff3",
+            "f99891d1-d482-4c43-b373-ff9a7faf530e"
+        ]
+    },
+    {
+        "tournament_id": "cf572200-c28e-4ddb-bbbd-faf7cf2f24dd",
+        "name": "Turniej Middle-Earth SBG - 702 p. 13.12.2025 ",
+        "date": "2025-12-13",
+        "tournament_type": "LOKAL",
+        "city": {
+            "id": 231,
+            "name": "Poznań",
+            "country": "PL"
+        },
+        "player_ids": [
+            "21c12fb0-4289-4df3-8bad-f18c2a49fd0d",
+            "224b8d3d-7e1f-4095-853a-088883879195",
+            "4a511f44-0b5e-4f86-b9ea-6db298859c11",
+            "4e25c78d-dec8-4398-9d7b-0a362ecd7a96",
+            "5d7fc271-b24c-4d21-a3c2-88794f879f3f",
+            "6fbfdbec-7d0c-4900-a4a5-7bdf560ca7a2",
+            "7fad5775-4390-4bca-bc5b-80a73e76ee1c",
+            "88eff5e1-e5fa-40df-ac60-dd5cb0c71bad",
+            "93cda88b-c976-4e61-8f65-9a5a5f1ecf7b",
+            "97c5e5bc-7502-4f16-9c1b-53ead4fab5b2",
+            "9c7ddcbf-c6ea-49a5-929a-58dfc77250b8",
+            "9e5a191c-e93a-436d-b7b0-95d223dd6e2e",
+            "bd51334f-700f-46ea-9801-7fa43e9c53d0",
+            "beec30f8-4a47-431b-b7ed-e7f37e95bbbc",
+            "e0392558-e263-4874-b380-e33152fcecbe",
+            "ee9220cc-08cd-4cbe-be6d-1f510d91dfa6"
         ]
     },
     {

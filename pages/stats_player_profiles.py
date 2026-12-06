@@ -469,6 +469,51 @@ TEN_STAGE_COLORS = (
     "#d4b04c", TROPHY_BRONZE, "#94a3b8", TROPHY_SILVER, TROPHY_GOLD,
 )
 
+# Visual scale within the fixed 64px achievement icon space.
+ACHIEVEMENT_ICON_SCALES = {
+    "achievement.png": 1.0,
+    "adults_only.png": 0.95,
+    "age_of_coal_is_over.png": 0.95,
+    "beat_unbeatable.png": 0.85,
+    "beer.png": 0.9,
+    "broom.png": 1.05,
+    "capital_punishment.png": 1.05,
+    "challenge.png": 1.2,
+    "champion.png": 1.05,
+    "cold_reception.png": 0.95,
+    "cookie.png": 1.05,
+    "discord.png": 0.9,
+    "dragon_slayer.png": 1.0,
+    "drunken_sailor.png": 1.0,
+    "eggplant.png": 1.2,
+    "eye_sore.png": 1.15,
+    "fish.png": 1.2,
+    "friendship.png": 1.2,
+    "frontman.png": 1.05,
+    "graduation.png": 1.05,
+    "jack.png": 1.0,
+    "join_them.png": 1.15,
+    "local.png": 1.05,
+    "master_tactician.png": 1.1,
+    "negotiator.png": 1.15,
+    "one_man_army.png": 1.1,
+    "online.png": 0.95,
+    "orku_slayer.png": 1.1,
+    "poland.png": 1.0,
+    "potato.png": 1.2,
+    "prize.png": 1.05,
+    "rat.png": 0.95,
+    "shapeshifter.png": 0.85,
+    "shoes_required.png": 0.9,
+    "sniper.png": 0.9,
+    "strider.png": 0.95,
+    "there_is_no_light.png": 0.9,
+    "treasure.png": 1.1,
+    "trimmer.png": 1.2,
+    "vox_populi.png": 1.1,
+    "war_veteran.png": 0.95,
+}
+
 
 def _stage_color(stage, total):
     if not stage:
@@ -549,11 +594,13 @@ def _achievements_section(unlocked_achievements, sort_by="default", progress_by_
             keyword_class="tag-keyword achievement-tag-keyword",
         )
         accessible_achievement_text = text_with_tag_descriptions(description)
+        icon = _asset_icon(achievement.icon, color, 64)
+        icon.style["transform"] = f"scale({ACHIEVEMENT_ICON_SCALES.get(achievement.icon, 1)})"
         cards.append(
             dmc.Paper(
                 dmc.Stack(
                     [
-                        _asset_icon(achievement.icon, color, 42),
+                        icon,
                         dmc.Text(title, fw=700, size="lg", ta="center"),
                         dmc.Text(
                             achievement_text, size="sm", ta="center",
@@ -584,17 +631,29 @@ def _achievements_section(unlocked_achievements, sort_by="default", progress_by_
                                 "fontSize": "1.5rem",
                             },
                         ),
-                        *([dmc.Stack([
+                        *([dmc.Box([
                             dmc.Progress(
                                 value=progress_value,
-                                color="cyan", size="sm",
+                                color="cyan", size="24px",
                                 attributes={"aria-label": f"{achievement.name} progress: {progress_label}"},
                             ),
                             dmc.Text(
-                                progress_label, fw=700, c="#9ca3af", ta="center",
-                                style={"fontSize": "1.5rem"},
+                                progress_label, fw=700, c="#f8fafc", ta="center",
+                                style={
+                                    "position": "absolute",
+                                    "top": "50%",
+                                    "left": "50%",
+                                    "transform": "translate(-50%, -50%)",
+                                    "backgroundColor": "#1a1b2e",
+                                    "borderRadius": "4px",
+                                    "padding": "0 8px",
+                                    "fontSize": "0.875rem",
+                                    "lineHeight": "1.25rem",
+                                    "whiteSpace": "nowrap",
+                                    "pointerEvents": "none",
+                                },
                             ),
-                        ], gap=4, style={"width": "100%", "marginTop": "auto"})] if progress else []),
+                        ], style={"width": "100%", "marginTop": "auto", "position": "relative"})] if progress else []),
                     ],
                     align="center",
                     gap="xs",

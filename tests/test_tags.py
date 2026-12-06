@@ -30,28 +30,39 @@ class TagTests(unittest.TestCase):
         tag = tags.get_tag("players", "coordinators")
         self.assertEqual(tag.name, "Coordinators")
         self.assertEqual(tag.items, (
-            "7fa5ba4b-28df-44e8-a4f2-d87072e98a2b",
-            "55b3019a-a7e5-4c3c-9c51-0643513d2296", "708078fa-6770-4b38-a508-7bee7d0b95a2",
-            "396741ce-3694-4877-9603-fe19efd6284f", "dd081a04-8bbb-4409-aed7-f6ceedf4d7d0",
+            "88a0792c-284c-4c37-927d-76b33a4b87e3",
+            "396741ce-3694-4877-9603-fe19efd6284f",
+            "d0cc3137-fab5-4977-bfac-cf0a791bd9b0",
+            "d46af0a2-c60d-45ef-9286-540bdc4ee510",
+            "610dd47d-893e-4d57-965f-8f813c4f235c",
+            "dd081a04-8bbb-4409-aed7-f6ceedf4d7d0",
+            "224b8d3d-7e1f-4095-853a-088883879195",
         ))
         tooltip = tags.render_tagged_text("[[tag:players:coordinators]]").children[0].label
         self.assertEqual([line.children for line in tooltip.children[1].children if line.children],
-                         ["Bakson", "FishPriest", "Gadii", "Kacik", "Shogun"])
+                         ["Babull", "Kacik", "Karolczi", "Leni", "Maszrumisko", "Shogun", "Żaba Boży"])
 
     def test_representatives_tag_contains_members_and_lists_them_in_tooltip(self):
         tag = tags.get_tag("players", "representatives")
         self.assertEqual(tag.items, (
+            "88a0792c-284c-4c37-927d-76b33a4b87e3",
+            "20a238b0-37e6-400b-a2a1-20935ab4cc00",
+            "708078fa-6770-4b38-a508-7bee7d0b95a2",
+            "fe2829dd-d3d5-4397-9c63-f65a285aba6e",
             "1857125d-c4f2-4a84-a26c-18ff4acbbcaf",
             "d0cc3137-fab5-4977-bfac-cf0a791bd9b0",
             "06e08db4-eeb0-41a3-9e0c-7a8d0203bc0e",
+            "63c2331e-0577-4bdc-a5fa-98ec6d23cbc5",
             "610dd47d-893e-4d57-965f-8f813c4f235c",
             "4a654798-2e4f-4961-9daa-76818d5f169e",
             "780e8297-2cf1-4ac2-89bd-e9dd5ece6347",
+            "3723b773-cadb-46d3-8758-e1260476e981",
             "224b8d3d-7e1f-4095-853a-088883879195",
         ))
         tooltip = tags.render_tagged_text("[[tag:players:representatives]]").children[0].label
         self.assertEqual([line.children for line in tooltip.children[1].children],
-                         ["Kajoj", "Karolczi", "Krell", "Maszrumisko", "Szczepan", "Waluś", "Żaba Boży"])
+                         ["Babull", "Emsikej", "Gadii", "Jacenty41", "Kajoj", "Karolczi", "Krell",
+                          "Manyy", "Maszrumisko", "Szczepan", "Waluś", "Zack_BB", "Żaba Boży"])
 
     def test_tagged_text_renders_focusable_tooltip_and_keeps_plain_text(self):
         rendered = tags.render_tagged_text("Lists: [[tag:army_lists:rohan]]!")

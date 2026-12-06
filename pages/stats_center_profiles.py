@@ -7,11 +7,11 @@ from dash import Input, Output, callback, ctx, dcc, no_update
 from center_profile_components import center_sections, centers, select_center
 
 
-dash.register_page(__name__, path="/stats/center_profiles", name="Center Profiles")
+dash.register_page(__name__, path="/stats/center_profiles", name="Centers Profiles")
 
 layout = dmc.Box([
     dcc.Location(id="center-profile-location", refresh=False),
-    dmc.Title("Center Profiles", order=2, mb="md"),
+    dmc.Title("Centers Profiles", order=2, mb="md"),
     dmc.Box(select_center("center-profile-select", "Center"), style={"maxWidth": "400px"}),
     dmc.Box(id="center-profile-output", mt="lg"),
 ], style={"padding": "40px"})

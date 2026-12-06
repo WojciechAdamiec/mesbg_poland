@@ -1,6 +1,23 @@
 {
-  "description": "Entries here replace automatic parsing for that tournament. List only the individual pairings to keep; each battle is identified by table_id and may override player_1_id/name, army_1_id/name, player_2_id/name, army_2_id/name, and result [p1_vp, p2_vp].",
+  "description": "Individual battles replace automatic parsing for that tournament. Doubles army overrides identify a pairing table and team and replace only that team's army for that match; other matches remain automatic.",
   "tournaments": {
+    "51f56f40-e647-4a2e-96ed-a67cbdb3a3b6": {
+      "name": "FINAŁ SMOCZEJ LIGI 2026",
+      "doubles_armies": [
+        {
+          "table_id": "76375d04-1109-46f9-902b-504e5a90a4a2",
+          "team_id": "c283535d-709a-48b1-8dde-7d3387e9b15c",
+          "army_id": 375,
+          "army_name": "Host of the Witch-King"
+        },
+        {
+          "table_id": "2631d6ef-5c8e-41dc-8203-e5013f090e6a",
+          "team_id": "c283535d-709a-48b1-8dde-7d3387e9b15c",
+          "army_id": 461,
+          "army_name": "Fields of Celebrant"
+        }
+      ]
+    },
     "475d3cd0-79e5-41a2-babb-ffe5d82f179c": {
       "name": "Marauder Grill and Chill - Challenger Middle-Earth SBG w Łodzi",
       "battles": [

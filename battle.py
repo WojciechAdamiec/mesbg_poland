@@ -2,6 +2,15 @@ from dataclasses import dataclass
 from enum import Enum
 
 
+def doubles_player_game_key(battle: dict, player_id: str | int):
+    if battle.get("format") != "DOUBLES":
+        return None
+    tournament_id, round_id = battle.get("tournament_id"), battle.get("round_id")
+    if not tournament_id or not round_id:
+        raise ValueError("Doubles battle lacks tournament or round ID; regenerate battle data")
+    return tournament_id, round_id, player_id
+
+
 @dataclass(frozen=True)
 class Points:
     value: int
@@ -71,11 +80,16 @@ class Battle:
     tournament_type: TournamentType | None = None
     format: str = "INDIVIDUAL"
     season: int = 2026
+    round_id: str | None = None
+    team_1_id: str | None = None
+    team_2_id: str | None = None
 
     def to_dict(self) -> dict:
         return {
             "format": self.format,
             "season": self.season,
+            **({"round_id": self.round_id, "team_1_id": self.team_1_id, "team_2_id": self.team_2_id}
+               if self.format == "DOUBLES" else {}),
             "points": {
                 "value": self.points.value,
                 "doubled": self.points.doubled,
@@ -115,6 +129,9 @@ class Battle:
             tournament_type=TournamentType[data["tournament_type"]] if data.get("tournament_type") else None,
             format=data.get("format", "INDIVIDUAL"),
             season=data.get("season", 2026),
+            round_id=data.get("round_id"),
+            team_1_id=data.get("team_1_id"),
+            team_2_id=data.get("team_2_id"),
             player_1_id=data["player_1_id"],
             player_2_id=data["player_2_id"],
             player_1_name=data["player_1_name"],

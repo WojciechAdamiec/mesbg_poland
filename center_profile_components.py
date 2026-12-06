@@ -1,3 +1,4 @@
+import logging
 from urllib.parse import urlencode
 
 import dash_mantine_components as dmc
@@ -10,6 +11,8 @@ from center_stats import event_season, hosted_event_counts, load_center_stats
 
 
 centers, missing_results = load_center_stats()
+if missing_results:
+    logging.getLogger(__name__).warning("Tournament results are unavailable for %d qualifying events.", missing_results)
 center_options = [{"label": center, "value": center} for center in centers]
 SELECT_STYLES = {
     "input": {"color": "#111827", "backgroundColor": "#ffffff"},
@@ -209,11 +212,7 @@ def center_section_blocks(name, data):
                    distribution_chart(data, name, 2026)], gap="sm"),
         dmc.Stack([dmc.Title("Ranking Distribution 2027", order=4),
                    distribution_chart(data, name, 2027)], gap="sm"),
-        dmc.Stack([
-            dmc.Title("Tournament Trophies 2026", order=4),
-            dmc.Alert(f"Results are unavailable for {missing_results} qualifying events.", color="yellow")
-            if missing_results else None,
-        ], gap="sm"),
+        dmc.Stack([dmc.Title("Tournament Trophies 2026", order=4)], gap="sm"),
         trophy_row([t for t in data["trophies"] if event_season(t) == 2026], "MASTER", "Masters:"),
         trophy_row([t for t in data["trophies"] if event_season(t) == 2026], "CHALLENGER", "Challengers:"),
         dmc.Stack([dmc.Title("Tournament Trophies 2027", order=4)], gap="sm"),

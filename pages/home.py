@@ -32,9 +32,9 @@ FEATURES = [
         "icon": "tabler:flag",
     },
     {
-        "title": "Community centers",
+        "title": "Locations",
         "description": "Find local clubs, players, and places to play.",
-        "href": "/centers",
+        "href": "/locations",
         "icon": "tabler:map-pin",
     },
     {
@@ -79,7 +79,7 @@ CHANGELOG = [
     (
         "0.4",
         "The community map",
-        "Explore MESBG centers around Poland, with richer profiles for local communities and clubs.",
+        "Explore MESBG locations around Poland, with information about local communities and clubs.",
     ),
     (
         "0.3",

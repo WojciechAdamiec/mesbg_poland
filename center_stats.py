@@ -3,6 +3,7 @@ from datetime import date
 from functools import lru_cache
 from pathlib import Path
 
+from battle import doubles_player_game_key
 from battle_parser import CSV_FILE, JSON_FILE, tournament_input_id
 from center_mapping import center_for_city, center_for_ranked_player, load_center_mapping
 from download_data import SEASON_2027_START, START_DATE, _winrate
@@ -164,15 +165,24 @@ def build_center_stats(centers, city_to_center, player_cities, ranking, tourname
         data["trophies"].sort(key=lambda item: item.get("date") or "", reverse=True)
 
     faction_by_army = {army["army_id"]: army.get("faction") for army in armies}
+    seen_doubles = set()
     for battle in battles:
         center = event_centers.get(battle.get("tournament_id"))
         result = battle.get("result")
-        if center is None or battle.get("format") == "DOUBLES" or not result or len(result) != 2:
+        if center is None or not result or len(result) != 2:
             continue
         for index in (0, 1):
             army_id = battle.get(f"army_{index + 1}_id")
             if army_id is None:
                 continue
+            if battle.get("format") == "DOUBLES":
+                team_id = battle.get(f"team_{index + 1}_id")
+                if not team_id:
+                    raise ValueError("Doubles battle lacks team ID; regenerate battle data")
+                game_key = doubles_player_game_key(battle, team_id)
+                if game_key in seen_doubles:
+                    continue
+                seen_doubles.add(game_key)
             army = stats[center]["armies"].setdefault(army_id, {
                 "name": battle.get(f"army_{index + 1}_name") or "Unknown",
                 "faction": {"GOOD": "Good", "EVIL": "Evil"}.get(faction_by_army.get(army_id)),
