@@ -47,6 +47,16 @@ FEATURES = [
 
 CHANGELOG = [
     (
+        "0.12",
+        "Tournaments Hall of Fame",
+        "Added pages for master and challenger tournaments results.",
+    ),
+    (
+        "0.11",
+        "Centers Profiles",
+        "Added profiles for centers and comparison tool for them.",
+    ),
+    (
         "0.10",
         "Optimization and Season 2027",
         "Optimized various pages and views. Added support for Season 2027.",

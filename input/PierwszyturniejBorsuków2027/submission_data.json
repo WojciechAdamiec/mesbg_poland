@@ -1,0 +1,759 @@
+{
+    "people": [
+        {
+            "id": "3974b36a-7fb8-4cda-bb38-b3b8a0a05b57",
+            "createdAt": "2026-11-26T22:37:28.653Z",
+            "user": {
+                "id": "fe2829dd-d3d5-4397-9c63-f65a285aba6e",
+                "avatar": "1740771618803.jpg",
+                "displayName": "Jacenty41",
+                "firstName": "Jacek",
+                "lastName": "Pl",
+                "city": {
+                    "id": 3152,
+                    "name": "Lublin",
+                    "country": "PL"
+                },
+                "country": "PL",
+                "discordUsername": null
+            },
+            "listApproved": true,
+            "listAdded": true,
+            "listHidden": false,
+            "lunchApproved": false,
+            "payApproved": false,
+            "status": "APPROVED",
+            "army": {
+                "id": 447,
+                "name": "Grand Army of the South",
+                "subfraction": null,
+                "code": "MESBG2_GAotS",
+                "metadata": {
+                    "mesbgType": "EVIL"
+                }
+            },
+            "secondaryArmy": null,
+            "listTitle": null,
+            "secondaryListTitle": null,
+            "teamId": null,
+            "pointsModification": null,
+            "pointsModificationDescription": null,
+            "metadata": null,
+            "secondaryMetadata": null,
+            "eventPoolId": null,
+            "primaryPointsSos": 58,
+            "primaryPointsPoolSos": 0,
+            "travelGroup": {
+                "id": 11765,
+                "name": "Lublin"
+            },
+            "poolResult": null,
+            "finalResult": {
+                "stageId": 7076,
+                "place": 5,
+                "poolPlace": null,
+                "singlePlace": null,
+                "wins": 1,
+                "draws": 1,
+                "loss": 1,
+                "primaryPoints": 8,
+                "secondaryPoints": 17,
+                "tertiaryPoints": 0,
+                "sos": 58,
+                "path": "DWL",
+                "standingKeys": [
+                    {
+                        "key": {
+                            "of": "primary",
+                            "kind": "total"
+                        },
+                        "value": 8
+                    },
+                    {
+                        "key": {
+                            "of": "secondary",
+                            "kind": "total"
+                        },
+                        "value": 17
+                    },
+                    {
+                        "key": {
+                            "of": "tertiary",
+                            "kind": "total"
+                        },
+                        "value": 0
+                    }
+                ],
+                "teamStandingKeys": null
+            }
+        },
+        {
+            "id": "31365959-6c19-4cff-a87b-890cdac41317",
+            "createdAt": "2026-11-26T22:38:22.876Z",
+            "user": {
+                "id": "f48752fd-e96a-49e3-bb78-8c12475d82ae",
+                "avatar": "1778836741385.png",
+                "displayName": "Piotras",
+                "firstName": "Piotr",
+                "lastName": "B\u0105k",
+                "city": {
+                    "id": 3152,
+                    "name": "Lublin",
+                    "country": "PL"
+                },
+                "country": "PL",
+                "discordUsername": null
+            },
+            "listApproved": true,
+            "listAdded": true,
+            "listHidden": false,
+            "lunchApproved": false,
+            "payApproved": false,
+            "status": "APPROVED",
+            "army": {
+                "id": 323,
+                "name": "Breaking of the Fellowship",
+                "subfraction": null,
+                "code": "MESBG2_BtF",
+                "metadata": {
+                    "mesbgType": "GOOD"
+                }
+            },
+            "secondaryArmy": null,
+            "listTitle": null,
+            "secondaryListTitle": null,
+            "teamId": null,
+            "pointsModification": 3,
+            "pointsModificationDescription": "Rozpiska na czas",
+            "metadata": null,
+            "secondaryMetadata": null,
+            "eventPoolId": null,
+            "primaryPointsSos": 58,
+            "primaryPointsPoolSos": 0,
+            "travelGroup": {
+                "id": 11765,
+                "name": "Lublin"
+            },
+            "poolResult": null,
+            "finalResult": {
+                "stageId": 7076,
+                "place": 2,
+                "poolPlace": null,
+                "singlePlace": null,
+                "wins": 2,
+                "draws": 0,
+                "loss": 1,
+                "primaryPoints": 14,
+                "secondaryPoints": 27,
+                "tertiaryPoints": 0,
+                "sos": 58,
+                "path": "WLW",
+                "standingKeys": [
+                    {
+                        "key": {
+                            "of": "primary",
+                            "kind": "total"
+                        },
+                        "value": 14
+                    },
+                    {
+                        "key": {
+                            "of": "secondary",
+                            "kind": "total"
+                        },
+                        "value": 27
+                    },
+                    {
+                        "key": {
+                            "of": "tertiary",
+                            "kind": "total"
+                        },
+                        "value": 0
+                    }
+                ],
+                "teamStandingKeys": null
+            }
+        },
+        {
+            "id": "2e78efa0-dd08-4639-8d00-c228ffeeb0c5",
+            "createdAt": "2026-11-26T22:56:53.028Z",
+            "user": {
+                "id": "f45e23b0-3f14-4eb8-81ca-98c70ba5931c",
+                "avatar": "2aed265f-0098-4143-980d-56e6c85f0a48.jpeg",
+                "displayName": "Rebelus",
+                "firstName": "Robert ",
+                "lastName": "Pleskot",
+                "city": {
+                    "id": 3152,
+                    "name": "Lublin",
+                    "country": "PL"
+                },
+                "country": "PL",
+                "discordUsername": null
+            },
+            "listApproved": true,
+            "listAdded": true,
+            "listHidden": false,
+            "lunchApproved": false,
+            "payApproved": false,
+            "status": "APPROVED",
+            "army": {
+                "id": 333,
+                "name": "Garrison of Ithilien",
+                "subfraction": null,
+                "code": "MESBG2_GoI",
+                "metadata": {
+                    "mesbgType": "GOOD"
+                }
+            },
+            "secondaryArmy": null,
+            "listTitle": null,
+            "secondaryListTitle": null,
+            "teamId": null,
+            "pointsModification": 2,
+            "pointsModificationDescription": "Malarka",
+            "metadata": null,
+            "secondaryMetadata": null,
+            "eventPoolId": null,
+            "primaryPointsSos": 42,
+            "primaryPointsPoolSos": 0,
+            "travelGroup": {
+                "id": 11765,
+                "name": "Lublin"
+            },
+            "poolResult": null,
+            "finalResult": {
+                "stageId": 7076,
+                "place": 4,
+                "poolPlace": null,
+                "singlePlace": null,
+                "wins": 1,
+                "draws": 0,
+                "loss": 2,
+                "primaryPoints": 9,
+                "secondaryPoints": 16,
+                "tertiaryPoints": 0,
+                "sos": 42,
+                "path": "WLL",
+                "standingKeys": [
+                    {
+                        "key": {
+                            "of": "primary",
+                            "kind": "total"
+                        },
+                        "value": 9
+                    },
+                    {
+                        "key": {
+                            "of": "secondary",
+                            "kind": "total"
+                        },
+                        "value": 16
+                    },
+                    {
+                        "key": {
+                            "of": "tertiary",
+                            "kind": "total"
+                        },
+                        "value": 0
+                    }
+                ],
+                "teamStandingKeys": null
+            }
+        },
+        {
+            "id": "b1a32606-abaa-400d-bf04-557bbf97f8d9",
+            "createdAt": "2026-11-27T07:14:42.922Z",
+            "user": {
+                "id": "6bec13b2-87d9-4e6d-b7ca-06b9e90bf3ba",
+                "avatar": null,
+                "displayName": "Jawor",
+                "firstName": "Piotr",
+                "lastName": "Jaworski",
+                "city": {
+                    "id": 3152,
+                    "name": "Lublin",
+                    "country": "PL"
+                },
+                "country": "PL",
+                "discordUsername": null
+            },
+            "listApproved": true,
+            "listAdded": true,
+            "listHidden": false,
+            "lunchApproved": false,
+            "payApproved": false,
+            "status": "APPROVED",
+            "army": {
+                "id": 329,
+                "name": "Erebor Reclaimed",
+                "subfraction": null,
+                "code": "MESBG2_ER",
+                "metadata": {
+                    "mesbgType": "GOOD"
+                }
+            },
+            "secondaryArmy": null,
+            "listTitle": null,
+            "secondaryListTitle": null,
+            "teamId": null,
+            "pointsModification": 3,
+            "pointsModificationDescription": "Rozpiska na czas",
+            "metadata": null,
+            "secondaryMetadata": null,
+            "eventPoolId": null,
+            "primaryPointsSos": 81,
+            "primaryPointsPoolSos": 0,
+            "travelGroup": {
+                "id": 11765,
+                "name": "Lublin"
+            },
+            "poolResult": null,
+            "finalResult": {
+                "stageId": 7076,
+                "place": 1,
+                "poolPlace": null,
+                "singlePlace": null,
+                "wins": 3,
+                "draws": 0,
+                "loss": 0,
+                "primaryPoints": 21,
+                "secondaryPoints": 37,
+                "tertiaryPoints": 0,
+                "sos": 81,
+                "path": "WWW",
+                "standingKeys": [
+                    {
+                        "key": {
+                            "of": "primary",
+                            "kind": "total"
+                        },
+                        "value": 21
+                    },
+                    {
+                        "key": {
+                            "of": "secondary",
+                            "kind": "total"
+                        },
+                        "value": 37
+                    },
+                    {
+                        "key": {
+                            "of": "tertiary",
+                            "kind": "total"
+                        },
+                        "value": 0
+                    }
+                ],
+                "teamStandingKeys": null
+            }
+        },
+        {
+            "id": "8c7e0d82-ca58-4a2a-9bdf-c2d8afe47a0e",
+            "createdAt": "2026-11-27T11:35:46.325Z",
+            "user": {
+                "id": "6732875f-9e3b-44e5-b4a1-5ce209a9b359",
+                "avatar": "1763833029166.jpg",
+                "displayName": "Mikruk",
+                "firstName": "Karol",
+                "lastName": "Czerwonka",
+                "city": {
+                    "id": 3152,
+                    "name": "Lublin",
+                    "country": "PL"
+                },
+                "country": "PL",
+                "discordUsername": null
+            },
+            "listApproved": true,
+            "listAdded": true,
+            "listHidden": false,
+            "lunchApproved": false,
+            "payApproved": false,
+            "status": "APPROVED",
+            "army": {
+                "id": 437,
+                "name": "Army of Erebor",
+                "subfraction": null,
+                "code": "MESBG2_AoEr",
+                "metadata": {
+                    "mesbgType": "GOOD"
+                }
+            },
+            "secondaryArmy": null,
+            "listTitle": null,
+            "secondaryListTitle": null,
+            "teamId": null,
+            "pointsModification": null,
+            "pointsModificationDescription": null,
+            "metadata": null,
+            "secondaryMetadata": null,
+            "eventPoolId": null,
+            "primaryPointsSos": 42,
+            "primaryPointsPoolSos": 0,
+            "travelGroup": {
+                "id": 11765,
+                "name": "Lublin"
+            },
+            "poolResult": null,
+            "finalResult": {
+                "stageId": 7076,
+                "place": 7,
+                "poolPlace": null,
+                "singlePlace": null,
+                "wins": 0,
+                "draws": 2,
+                "loss": 1,
+                "primaryPoints": 5,
+                "secondaryPoints": 5,
+                "tertiaryPoints": 0,
+                "sos": 42,
+                "path": "DDL",
+                "standingKeys": [
+                    {
+                        "key": {
+                            "of": "primary",
+                            "kind": "total"
+                        },
+                        "value": 5
+                    },
+                    {
+                        "key": {
+                            "of": "secondary",
+                            "kind": "total"
+                        },
+                        "value": 5
+                    },
+                    {
+                        "key": {
+                            "of": "tertiary",
+                            "kind": "total"
+                        },
+                        "value": 0
+                    }
+                ],
+                "teamStandingKeys": null
+            }
+        },
+        {
+            "id": "6772f55f-72ef-4f33-9309-23cb0baf9daa",
+            "createdAt": "2026-12-01T18:47:51.825Z",
+            "user": {
+                "id": "08415651-02b1-4f99-92db-758e55efce47",
+                "avatar": "1765108493384.jpeg",
+                "displayName": "Jelon",
+                "firstName": "Micha\u0142",
+                "lastName": "Jaworski",
+                "city": {
+                    "id": 3152,
+                    "name": "Lublin",
+                    "country": "PL"
+                },
+                "country": "PL",
+                "discordUsername": null
+            },
+            "listApproved": true,
+            "listAdded": true,
+            "listHidden": false,
+            "lunchApproved": false,
+            "payApproved": false,
+            "status": "APPROVED",
+            "army": {
+                "id": 324,
+                "name": "Defenders of Helm's Deep",
+                "subfraction": null,
+                "code": "MESBG2_DoHD",
+                "metadata": {
+                    "mesbgType": "GOOD"
+                }
+            },
+            "secondaryArmy": null,
+            "listTitle": null,
+            "secondaryListTitle": null,
+            "teamId": null,
+            "pointsModification": 3,
+            "pointsModificationDescription": "Rozpiska na czas",
+            "metadata": null,
+            "secondaryMetadata": null,
+            "eventPoolId": null,
+            "primaryPointsSos": 58,
+            "primaryPointsPoolSos": 0,
+            "travelGroup": {
+                "id": 11765,
+                "name": "Lublin"
+            },
+            "poolResult": null,
+            "finalResult": {
+                "stageId": 7076,
+                "place": 3,
+                "poolPlace": null,
+                "singlePlace": null,
+                "wins": 2,
+                "draws": 0,
+                "loss": 1,
+                "primaryPoints": 13,
+                "secondaryPoints": 9,
+                "tertiaryPoints": 0,
+                "sos": 58,
+                "path": "LWW",
+                "standingKeys": [
+                    {
+                        "key": {
+                            "of": "primary",
+                            "kind": "total"
+                        },
+                        "value": 13
+                    },
+                    {
+                        "key": {
+                            "of": "secondary",
+                            "kind": "total"
+                        },
+                        "value": 9
+                    },
+                    {
+                        "key": {
+                            "of": "tertiary",
+                            "kind": "total"
+                        },
+                        "value": 0
+                    }
+                ],
+                "teamStandingKeys": null
+            }
+        },
+        {
+            "id": "d6c55604-bf9a-4f6b-b907-f46c5b6a754f",
+            "createdAt": "2026-12-04T08:50:14.539Z",
+            "user": {
+                "id": "2ad82dea-7cae-44b7-8c06-3065d274514b",
+                "avatar": null,
+                "displayName": "Mordor1",
+                "firstName": null,
+                "lastName": null,
+                "city": {
+                    "id": 3152,
+                    "name": "Lublin",
+                    "country": "PL"
+                },
+                "country": "PL",
+                "discordUsername": null
+            },
+            "listApproved": true,
+            "listAdded": true,
+            "listHidden": false,
+            "lunchApproved": false,
+            "payApproved": false,
+            "status": "APPROVED",
+            "army": {
+                "id": 318,
+                "name": "Arnor",
+                "subfraction": null,
+                "code": "MESBG2_A",
+                "metadata": {
+                    "mesbgType": "GOOD"
+                }
+            },
+            "secondaryArmy": null,
+            "listTitle": null,
+            "secondaryListTitle": null,
+            "teamId": null,
+            "pointsModification": null,
+            "pointsModificationDescription": null,
+            "metadata": null,
+            "secondaryMetadata": null,
+            "eventPoolId": null,
+            "primaryPointsSos": 19,
+            "primaryPointsPoolSos": 0,
+            "travelGroup": {
+                "id": 11765,
+                "name": "Lublin"
+            },
+            "poolResult": null,
+            "finalResult": {
+                "stageId": 7076,
+                "place": 8,
+                "poolPlace": null,
+                "singlePlace": null,
+                "wins": 0,
+                "draws": 2,
+                "loss": 1,
+                "primaryPoints": 4,
+                "secondaryPoints": 5,
+                "tertiaryPoints": 0,
+                "sos": 19,
+                "path": "LDD",
+                "standingKeys": [
+                    {
+                        "key": {
+                            "of": "primary",
+                            "kind": "total"
+                        },
+                        "value": 4
+                    },
+                    {
+                        "key": {
+                            "of": "secondary",
+                            "kind": "total"
+                        },
+                        "value": 5
+                    },
+                    {
+                        "key": {
+                            "of": "tertiary",
+                            "kind": "total"
+                        },
+                        "value": 0
+                    }
+                ],
+                "teamStandingKeys": null
+            }
+        },
+        {
+            "id": "c0a519aa-8be0-497e-a621-7fb3956c8c39",
+            "createdAt": "2026-12-06T12:45:03.064Z",
+            "user": {
+                "id": "a43e135c-662d-4e69-949c-62fde10d866d",
+                "avatar": null,
+                "displayName": "P4lmi",
+                "firstName": "Jan",
+                "lastName": "Palmi",
+                "city": {
+                    "id": 3152,
+                    "name": "Lublin",
+                    "country": "PL"
+                },
+                "country": "PL",
+                "discordUsername": null
+            },
+            "listApproved": true,
+            "listAdded": true,
+            "listHidden": false,
+            "lunchApproved": false,
+            "payApproved": false,
+            "status": "APPROVED",
+            "army": {
+                "id": 346,
+                "name": "Reclamation of Osgiliath",
+                "subfraction": null,
+                "code": "MESBG2_RoO",
+                "metadata": {
+                    "mesbgType": "GOOD"
+                }
+            },
+            "secondaryArmy": null,
+            "listTitle": null,
+            "secondaryListTitle": null,
+            "teamId": null,
+            "pointsModification": 5,
+            "pointsModificationDescription": "Rozpiska na czas + malarka",
+            "metadata": null,
+            "secondaryMetadata": null,
+            "eventPoolId": null,
+            "primaryPointsSos": 42,
+            "primaryPointsPoolSos": 0,
+            "travelGroup": {
+                "id": 11765,
+                "name": "Lublin"
+            },
+            "poolResult": null,
+            "finalResult": {
+                "stageId": 7076,
+                "place": 6,
+                "poolPlace": null,
+                "singlePlace": null,
+                "wins": 0,
+                "draws": 1,
+                "loss": 2,
+                "primaryPoints": 8,
+                "secondaryPoints": 5,
+                "tertiaryPoints": 0,
+                "sos": 42,
+                "path": "LLD",
+                "standingKeys": [
+                    {
+                        "key": {
+                            "of": "primary",
+                            "kind": "total"
+                        },
+                        "value": 8
+                    },
+                    {
+                        "key": {
+                            "of": "secondary",
+                            "kind": "total"
+                        },
+                        "value": 5
+                    },
+                    {
+                        "key": {
+                            "of": "tertiary",
+                            "kind": "total"
+                        },
+                        "value": 0
+                    }
+                ],
+                "teamStandingKeys": null
+            }
+        },
+        {
+            "id": "fda809dd-7d34-4359-b46e-384643a5b646",
+            "createdAt": "2026-12-11T16:02:50.533Z",
+            "user": {
+                "id": "dd590de0-2e3d-412d-94fa-46084e78b05c",
+                "avatar": null,
+                "displayName": "UngaBunga",
+                "firstName": null,
+                "lastName": null,
+                "city": {
+                    "id": 3152,
+                    "name": "Lublin",
+                    "country": "PL"
+                },
+                "country": "PL",
+                "discordUsername": null
+            },
+            "listApproved": false,
+            "listAdded": true,
+            "listHidden": false,
+            "lunchApproved": false,
+            "payApproved": false,
+            "status": "DECLINED",
+            "army": {
+                "id": 341,
+                "name": "Minas Tirith",
+                "subfraction": null,
+                "code": "MESBG2_MT",
+                "metadata": {
+                    "mesbgType": "GOOD"
+                }
+            },
+            "secondaryArmy": null,
+            "listTitle": null,
+            "secondaryListTitle": null,
+            "teamId": null,
+            "pointsModification": null,
+            "pointsModificationDescription": null,
+            "metadata": null,
+            "secondaryMetadata": null,
+            "eventPoolId": null,
+            "primaryPointsSos": 0,
+            "primaryPointsPoolSos": 0,
+            "travelGroup": {
+                "id": 11765,
+                "name": "Lublin"
+            },
+            "poolResult": null,
+            "finalResult": {
+                "stageId": 7076,
+                "sos": 0
+            }
+        }
+    ],
+    "teams": [],
+    "points": "549",
+    "patch": "NIGHTLINGS",
+    "tournament_type": "LOKAL",
+    "season": 2027,
+    "tournament_id": "92d839f6-1290-4f93-9d82-3cf8b82b048c"
+}

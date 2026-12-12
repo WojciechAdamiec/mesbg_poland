@@ -152,8 +152,18 @@ nav = dmc.Box([
                 active="exact-with-search",
             ),
             dmc.NavLink(
+                label="2026 Tournaments",
+                href="/hall_of_fame/2026_tournaments",
+                active="exact-with-search",
+            ),
+            dmc.NavLink(
                 label="2027 Nations Cup",
                 href="/hall_of_fame/nations_cup_2027",
+                active="exact-with-search",
+            ),
+            dmc.NavLink(
+                label="2027 Tournaments",
+                href="/hall_of_fame/2027_tournaments",
                 active="exact-with-search",
             ),
         ],

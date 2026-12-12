@@ -14,19 +14,22 @@ from army_stats_table import army_stats_table
 
 
 class CenterStatsTests(unittest.TestCase):
-    def test_ranking_distribution_has_nonoverlapping_bands_and_includes_all_ranked_players(self):
+    def test_ranking_distribution_shows_cumulative_top_counts_and_rest(self):
         ranking = [{"place": place} for place in (
-            1, 10, 11, 30, 31, 50, 51, 70, 71, 100, 101, 150,
-            151, 200, 201, 300, 301, 1001, None, 0,
+            1, 10, 11, 30, 31, 50, 51, 100, 101, 200,
+            201, 300, 301, 400, 401, 1001, None, 0,
         )]
-        self.assertEqual(ranking_distribution(ranking), [
-            ("1–10", 2), ("11–30", 2), ("31–50", 2),
-            ("51–70", 2), ("71–100", 2), ("101–150", 2),
-            ("151–200", 2), ("201–300", 2), ("301+", 2),
+        top, overall, total = ranking_distribution(ranking)
+        self.assertEqual(top, [("Top 10", 2), ("Top 30", 4), ("Top 50", 6), ("Top 100", 8)])
+        self.assertEqual(overall, [
+            ("Top 100", 8), ("Top 200", 10), ("Top 300", 12), ("Top 400", 14), ("Rest", 2),
         ])
-        chart = distribution_chart({"ranking": ranking}, "A", 2026)
-        self.assertEqual(list(chart.figure.data[0].customdata), [2] * 9)
-        self.assertEqual(list(chart.figure.data[0].text), ["2 (11.1%)"] * 9)
+        self.assertEqual(total, 16)
+        charts = distribution_chart({"ranking": ranking}, "A", 2026).children
+        self.assertEqual(list(charts[0].children.figure.data[0].text),
+                         ["2 (12.5%)", "4 (25.0%)", "6 (37.5%)", "8 (50.0%)"])
+        self.assertEqual(list(charts[1].children.figure.data[0].customdata), [8, 10, 12, 14, 2])
+        self.assertNotEqual(charts[0].children.id, charts[1].children.id)
         empty = distribution_chart({"ranking_2027": []}, "A", 2027)
         self.assertEqual(empty.children, "No ranking data available for this center.")
 

@@ -49,50 +49,49 @@ def table(headers, rows, empty, separators=()):
 
 
 def ranking_distribution(ranking):
-    bands = [
-        ("1–10", 10), ("11–30", 30), ("31–50", 50), ("51–70", 70),
-        ("71–100", 100), ("101–150", 150), ("151–200", 200),
-        ("201–300", 300), ("301+", None),
-    ]
-    counts = [0] * len(bands)
-    for row in ranking:
-        place = row.get("place")
-        if not isinstance(place, int) or place < 1:
-            continue
-        for index, (_, upper) in enumerate(bands):
-            if upper is None or place <= upper:
-                counts[index] += 1
-                break
-    return [(label, count) for (label, _), count in zip(bands, counts)]
+    places = [row["place"] for row in ranking if type(row.get("place")) is int and row["place"] > 0]
+    counts = {limit: sum(place <= limit for place in places) for limit in (10, 30, 50, 100, 200, 300, 400)}
+    return (
+        [(f"Top {limit}", counts[limit]) for limit in (10, 30, 50, 100)],
+        [(f"Top {limit}", counts[limit]) for limit in (100, 200, 300, 400)]
+        + [("Rest", sum(place > 400 for place in places))],
+        len(places),
+    )
 
 
 def distribution_chart(data, name, season):
     ranking = data["ranking" if season == 2026 else "ranking_2027"]
-    bands = ranking_distribution(ranking)
-    total = sum(count for _, count in bands)
+    top_bands, all_bands, total = ranking_distribution(ranking)
     if not total:
         return dmc.Text("No ranking data available for this center.", c="dimmed")
-    percentages = [count * 100 / total for _, count in bands]
-    figure = go.Figure(go.Bar(
-        x=percentages,
-        y=[label for label, _ in bands],
-        orientation="h",
-        marker_color="#00bcd4",
-        customdata=[count for _, count in bands],
-        text=[f"{count} ({percentage:.1f}%)" for (_, count), percentage in zip(bands, percentages)],
-        textposition="outside",
-        cliponaxis=False,
-        hovertemplate="Rank %{y}<br>%{customdata} players (%{x:.1f}%)<extra></extra>",
-    ))
-    figure.update_layout(
-        height=400, margin={"l": 85, "r": 100, "t": 15, "b": 50},
-        paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
-        font={"color": "white"},
-        xaxis={"title": "Share of ranked players", "rangemode": "tozero", "ticksuffix": "%"},
-        yaxis={"type": "category", "autorange": "reversed"}, showlegend=False,
-    )
-    return dcc.Graph(figure=figure, config={"displayModeBar": False},
-                     id={"type": "center-distribution", "center": name, "season": season})
+
+    def chart(bands, group):
+        percentages = [count * 100 / total for _, count in bands]
+        figure = go.Figure(go.Bar(
+            x=percentages,
+            y=[label for label, _ in bands],
+            orientation="h",
+            marker_color="#00bcd4",
+            customdata=[count for _, count in bands],
+            text=[f"{count} ({percentage:.1f}%)" for (_, count), percentage in zip(bands, percentages)],
+            textposition="outside",
+            cliponaxis=False,
+            hovertemplate="%{y}<br>%{customdata} players (%{x:.1f}%)<extra></extra>",
+        ))
+        figure.update_layout(
+            height=280, margin={"l": 85, "r": 100, "t": 15, "b": 50},
+            paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+            font={"color": "white"},
+            xaxis={"title": "Share of ranked players", "rangemode": "tozero", "ticksuffix": "%"},
+            yaxis={"type": "category", "autorange": "reversed"}, showlegend=False,
+        )
+        return dcc.Graph(figure=figure, config={"displayModeBar": False},
+                         id={"type": "center-distribution", "center": name, "season": season, "group": group})
+
+    return dmc.Grid([
+        dmc.GridCol(chart(top_bands, "top"), span={"base": 12, "xl": 6}),
+        dmc.GridCol(chart(all_bands, "overall"), span={"base": 12, "xl": 6}),
+    ])
 
 
 def trophy_row(trophies, kind, label):
